@@ -2,6 +2,8 @@
 
 Release Tracking is Media Centarr's "what's coming" feature. It monitors TMDB daily for upcoming movies and new TV seasons tied to the shows in your library, and surfaces them in the UI before you notice they've dropped.
 
+![Release tracking](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/release-tracking.png)
+
 ## What it tracks
 
 - **Upcoming movies** linked to a movie series you already own (next Dune, next Mission: Impossible, etc.).

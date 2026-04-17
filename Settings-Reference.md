@@ -2,6 +2,8 @@
 
 Most of Media Centarr is configured inside the app on the **Settings** page. Changes apply immediately and persist to the SQLite database — no restart needed.
 
+![Settings overview](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-overview.png)
+
 > For the handful of settings that must live in the TOML file (watch directories, etc.), see [Configuration File](Configuration-File).
 
 ## Settings sections

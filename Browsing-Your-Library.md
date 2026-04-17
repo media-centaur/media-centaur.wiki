@@ -2,6 +2,8 @@
 
 The Library page is the front door of the UI — a grid of posters, keyboard- and gamepad-navigable, designed to drive a TV from across the room.
 
+![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)
+
 ## The grid
 
 Each card is a top-level entity: a movie, a TV series, or a movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
