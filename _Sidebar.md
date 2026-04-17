@@ -1,0 +1,42 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo.png" alt="Media Centarr" width="80">
+  <br>
+  <strong>Media Centarr</strong>
+</p>
+
+---
+
+### Getting Started
+
+- [Home](Home)
+- [Installation](Installation)
+- [First Run](First-Run)
+- [Adding Your Library](Adding-Your-Library)
+
+### Using Media Centarr
+
+- [Browsing Your Library](Browsing-Your-Library)
+- [Playback](Playback)
+- [Keyboard & Gamepad](Keyboard-and-Gamepad)
+- [Review Queue](Review-Queue)
+- [Release Tracking](Release-Tracking)
+
+### Setup Guides
+
+- [TMDB API Key](TMDB-API-Key)
+- [Configuration File](Configuration-File)
+- [Prowlarr Integration](Prowlarr-Integration)
+- [Download Clients](Download-Clients)
+- [Backup & Restore](Backup-and-Restore)
+- [Running as a Service](Running-as-a-Service)
+
+### Reference
+
+- [Settings Reference](Settings-Reference)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
+
+---
+
+[GitHub](https://github.com/media-centarr/media-centarr) · [Website](https://media-centarr.github.io/media-centarr/) · [Issues](https://github.com/media-centarr/media-centarr/issues)

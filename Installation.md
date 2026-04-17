@@ -1,0 +1,123 @@
+# Installation
+
+Media Centarr ships as a self-contained Linux release. Erlang/Elixir are bundled — you do not need to install them yourself.
+
+**Supported platform:** Linux x86_64 with glibc. musl (Alpine), aarch64, macOS, and Windows are not supported by the official build. To run on those, build from source (see the [repository README](https://github.com/media-centarr/media-centarr#for-contributors)).
+
+## Install
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh
+```
+
+The bootstrap script:
+
+1. Verifies you're on Linux x86_64 (glibc).
+2. Resolves the latest GitHub Release.
+3. Downloads the release tarball and `SHA256SUMS`.
+4. Verifies the checksum.
+5. Hands off to the installer bundled inside the tarball.
+
+The bundled installer then:
+
+1. Stages the release at `~/.local/lib/media-centarr/releases/<version>/`.
+2. Seeds `~/.config/media-centarr/media-centarr.toml` (only on first install — never overwrites your edits).
+3. Generates `~/.config/media-centarr/secrets.env` with a random `SECRET_KEY_BASE` (only on first install — `chmod 0600`).
+4. Installs the systemd user unit at `~/.config/systemd/user/media-centarr.service`.
+5. Runs database migrations against the new release.
+6. Atomically flips `~/.local/lib/media-centarr/current` to point at the new version.
+7. Restarts the service if it was already running.
+
+If migrations fail at step 5, the symlink does **not** flip. The previous install (if any) keeps serving — the new release directory is left behind for inspection.
+
+After a first-time install, enable and start the service:
+
+```sh
+systemctl --user enable --now media-centarr.service
+```
+
+The service listens on `http://127.0.0.1:4000`.
+
+Next: **[First Run](First-Run)**.
+
+## System packages
+
+Media Centarr relies on three tools being installed at the OS level:
+
+| Tool | Purpose |
+|---|---|
+| **SQLite3** | Database engine |
+| **mpv** | Video playback |
+| **inotify-tools** | File-system watching |
+
+Install them before running Media Centarr:
+
+- **Arch:** `sudo pacman -S sqlite mpv inotify-tools`
+- **Debian/Ubuntu:** `sudo apt install sqlite3 mpv inotify-tools`
+- **Fedora:** `sudo dnf install sqlite mpv inotify-tools`
+
+You'll also need a free [TMDB API key](https://www.themoviedb.org/settings/api) — see [TMDB API Key](TMDB-API-Key).
+
+## Update
+
+From inside an installed environment:
+
+```sh
+~/.local/lib/media-centarr/current/bin/media-centarr-install --update
+```
+
+This resolves the latest release tag, downloads it, verifies the checksum, and runs the same atomic install flow as a fresh install.
+
+There is no auto-update — you control when updates happen.
+
+To install a specific version instead of latest, re-run the bootstrap with `--version`:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh -s -- --version v0.3.0
+```
+
+## Uninstall
+
+```sh
+~/.local/lib/media-centarr/current/bin/media-centarr-install --uninstall
+```
+
+This stops and disables the systemd unit, removes the install directory, and removes the unit file.
+
+**Config and data are preserved:**
+
+- `~/.config/media-centarr/`
+- `~/.local/share/media-centarr/` (database, downloaded images)
+
+Delete those by hand if you want a full wipe.
+
+## Directory layout
+
+```
+~/.local/lib/media-centarr/
+    releases/
+        0.3.0/
+            bin/media_centarr
+            bin/media-centarr-install
+            share/systemd/media-centarr.service
+            share/defaults/media-centarr.toml
+            erts-15.x/, lib/, releases/
+        0.4.0/
+            ...
+    current -> releases/0.4.0
+~/.config/media-centarr/
+    media-centarr.toml
+    secrets.env
+~/.config/systemd/user/
+    media-centarr.service   (pinned to current/, never edited per-version)
+~/.local/share/media-centarr/
+    database, image cache, persistent state
+```
+
+The systemd unit references `current/bin/media_centarr`, so version flips never require editing the unit. Old release directories under `releases/` are kept until you remove them by hand — useful for rolling back by changing the symlink:
+
+```sh
+ln -sfn releases/0.3.0 ~/.local/lib/media-centarr/current.new
+mv -Tf ~/.local/lib/media-centarr/current.new ~/.local/lib/media-centarr/current
+systemctl --user restart media-centarr.service
+```

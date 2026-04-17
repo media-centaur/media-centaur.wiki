@@ -1,0 +1,109 @@
+# Running as a Service
+
+The recommended way to run Media Centarr long-term is as a **systemd user service** — it starts automatically at login, survives terminal closes, writes logs to journald, and restarts cleanly if it crashes.
+
+The [installer](Installation) sets all of this up for you. This page covers the details and dev-time variations.
+
+## Production (the recommended path)
+
+After running the installer:
+
+```sh
+systemctl --user enable --now media-centarr.service
+```
+
+That's it. The service:
+
+- Listens on `http://127.0.0.1:4000`.
+- Starts at login via `systemctl --user enable`.
+- Restarts automatically on crash.
+- Logs to journald.
+
+### Check status
+
+```sh
+systemctl --user status media-centarr.service
+```
+
+### View logs
+
+```sh
+journalctl --user -u media-centarr.service -f
+```
+
+### Restart (to pick up TOML config changes)
+
+```sh
+systemctl --user restart media-centarr.service
+```
+
+(Settings edited in the UI take effect immediately — only TOML edits need a restart.)
+
+### Stop / disable
+
+```sh
+systemctl --user stop media-centarr.service
+systemctl --user disable media-centarr.service
+```
+
+### Service file location
+
+`~/.config/systemd/user/media-centarr.service` — pinned to `~/.local/lib/media-centarr/current/`, so new installs don't require editing the unit.
+
+## Remote shell (release)
+
+To attach an IEx REPL to the running release:
+
+```sh
+~/.local/lib/media-centarr/current/bin/media_centarr remote
+```
+
+Disconnect with `Ctrl+\` (the server keeps running).
+
+## Development
+
+If you're building from source and want the same persistent-service experience:
+
+```sh
+scripts/install-dev
+```
+
+This installs a second systemd unit named `media-centarr-dev.service` that runs `mix phx.server` via `mise exec` (picking up the correct Erlang/Elixir versions from `.tool-versions`), and starts a named BEAM node for REPL access.
+
+```sh
+systemctl --user start media-centarr-dev     # start
+systemctl --user stop media-centarr-dev      # stop
+journalctl --user -u media-centarr-dev -f    # logs
+```
+
+Connect a REPL to the running dev server:
+
+```sh
+iex --name repl@127.0.0.1 --remsh media_centarr_dev@127.0.0.1
+```
+
+Disconnect with `Ctrl+\`.
+
+## Enabling linger (run without being logged in)
+
+By default, systemd user services stop when your session ends. To keep Media Centarr running when you're not logged in:
+
+```sh
+loginctl enable-linger $USER
+```
+
+This is a one-time setup. Check with `loginctl show-user $USER | grep Linger`.
+
+## Reverse proxy (optional)
+
+Media Centarr binds to `127.0.0.1:4000` — localhost only. If you want to access it over the LAN or from another room, put a reverse proxy (nginx, Caddy, Traefik) in front of it.
+
+Basic Caddy example:
+
+```
+mediacentarr.lan {
+  reverse_proxy 127.0.0.1:4000
+}
+```
+
+There is **no built-in authentication**. If exposing beyond localhost, layer HTTP basic auth or a network-level control (VPN, LAN-only firewall rule) on top of the reverse proxy.

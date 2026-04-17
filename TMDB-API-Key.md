@@ -1,0 +1,43 @@
+# TMDB API Key
+
+Media Centarr uses [The Movie Database](https://www.themoviedb.org/) for all its metadata — titles, cast, synopses, artwork, release dates. You need a free API key.
+
+## Get one
+
+1. Create an account at [themoviedb.org](https://www.themoviedb.org/signup). No payment required.
+2. Go to **Settings → API** at [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api).
+3. Click **Request an API Key** and pick **Developer**.
+4. Fill in the short form. "Type of use" can be *Personal* / *Media centre for personal use*. "Application URL" can be any URL you control (or even `http://localhost`) — TMDB approves most requests instantly.
+5. Copy the **API Read Access Token** (v4 auth) or the shorter v3 key. Media Centarr accepts the v3 key.
+
+## Add it to Media Centarr
+
+In the app: **Settings → TMDB → API Key**. Paste and save.
+
+The key takes effect immediately. The first Pipeline run will use it to match files and download artwork.
+
+## Alternative: environment variable
+
+If you'd rather keep the key outside the database, set it via the environment:
+
+```sh
+# ~/.config/media-centarr/secrets.env
+TMDB_API_KEY=your-key-here
+```
+
+The installed systemd unit sources this file automatically. Restart the service to pick up changes.
+
+## How Media Centarr uses it
+
+- Searches for each file by parsed title/year.
+- Fetches full metadata for auto-approved matches (cast, synopses, air dates, etc.).
+- Downloads artwork (poster, backdrop, logo, thumb) directly from TMDB's image CDN.
+- Checks for upcoming releases and new seasons once a day for Release Tracking.
+
+## Rate limits
+
+TMDB's rate limit is 50 requests per second per key — well above anything Media Centarr generates. No action needed on your side.
+
+## Attribution
+
+This product uses the TMDB API but is not endorsed or certified by TMDB. Artwork is downloaded from TMDB's CDN for local cache; remember their terms of use if you redistribute.

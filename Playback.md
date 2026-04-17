@@ -1,0 +1,64 @@
+# Playback
+
+Media Centarr plays videos locally on the machine it's running on, using [mpv](https://mpv.io/) as the player. The browser UI is the remote control — you don't watch videos in the browser.
+
+## Why mpv
+
+mpv renders every subtitle format correctly (ASS typesetting, SRT, PGS/SUP image subs, external or embedded), plays virtually every container and codec at full fidelity, and exposes a scripting surface Media Centarr uses to track progress and drive overlays. Delegating to mpv is how Media Centarr stays a library manager instead of a half-baked player. [Full rationale →](FAQ#why-mpv)
+
+## Starting playback
+
+From any entity — movie, episode, movie series, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). An mpv window opens fullscreen on the local display.
+
+Media Centarr figures out *what* to play for you:
+
+| You press Play on | What plays |
+|---|---|
+| A movie | The movie itself, resuming where you left off |
+| A completed movie | The movie, restarting from 0 |
+| A TV series | The next episode you haven't finished |
+| A TV series where every episode is watched | Episode 1, Season 1 (restart) |
+| An individual episode | That episode, resuming where you left off |
+| A movie series | The next unwatched entry, or the first one if all are watched |
+
+## Resume
+
+Progress is saved as you watch:
+
+- Every 60 seconds during continuous playback.
+- On pause, stop, or end-of-file.
+- Not during seeks — jumps larger than 3 seconds reset the "actively watching" timer.
+
+An item is marked **complete** at 90% of duration. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
+
+## Next episode
+
+When you finish an episode (90% watched), Media Centarr quietly marks the next episode as the resume target. Press **Play** on the series card and the next episode starts.
+
+## Multiple concurrent playback
+
+Media Centarr can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.
+
+## Controls
+
+While mpv is running, you drive playback from the keyboard / remote / gamepad directly. See **[Keyboard & Gamepad](Keyboard-and-Gamepad)** for the full list.
+
+The highlights:
+
+| Key | Action |
+|---|---|
+| `SPACE` | Play / pause |
+| `LEFT` / `RIGHT` | Seek −5s / +5s |
+| `DOWN` / `UP` | Seek −30s / +30s |
+| `TAB` | Audio / subtitle track selector |
+| `f` | Toggle fullscreen |
+| `ESC` / `Q` | Quit and save position |
+| `q` | Quit without saving |
+
+## After mpv closes
+
+When mpv exits (end-of-file or manual quit), Media Centarr saves the final position and returns you to the browser. If auto-advance is enabled and you just finished an episode, the next episode becomes the new resume target.
+
+## Recovery
+
+If you restart Media Centarr while mpv is still playing, Media Centarr reconnects to the running mpv process on startup and resumes observing — no interruption, no lost progress.

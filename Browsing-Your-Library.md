@@ -1,0 +1,37 @@
+# Browsing Your Library
+
+The Library page is the front door of the UI — a grid of posters, keyboard- and gamepad-navigable, designed to drive a TV from across the room.
+
+## The grid
+
+Each card is a top-level entity: a movie, a TV series, or a movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
+
+Newly-added and newly-scraped entries appear live via Phoenix LiveView — no refresh needed.
+
+## Selecting and opening
+
+Use keyboard or gamepad (see [Keyboard & Gamepad](Keyboard-and-Gamepad)) or click with a mouse. Selecting a card opens an info panel; activating it a second time begins playback at the correct resume point (see [Playback](Playback)).
+
+## Search and filters
+
+The search bar filters the grid by title. Year, type, and watched-state filters live in the top bar.
+
+## Entity pages
+
+Opening a TV series drills into its seasons and episodes. Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
+
+From an entity page, you can:
+
+- **Play** — start playback with resume handled automatically.
+- **Mark watched** / **mark unwatched** — manually adjust progress.
+- **View identifiers** — the TMDB ID and any other linked external IDs.
+
+## Real-time updates
+
+Everything the backend does is pushed to the UI live. New file detected, metadata fetched, artwork downloaded, playback started on another client — all appear in real time, no refresh needed.
+
+## Related
+
+- **[Playback](Playback)** — what happens when you hit Play.
+- **[Keyboard & Gamepad](Keyboard-and-Gamepad)** — full input reference.
+- **[Review Queue](Review-Queue)** — files that couldn't be matched confidently.

@@ -1,0 +1,130 @@
+# Prowlarr Integration
+
+[Prowlarr](https://prowlarr.com/) is an indexer aggregator that connects search sources (torrent / usenet indexers) to your download client. Media Centarr integrates with Prowlarr to add manual search, automated acquisition, and release-grab buttons to the UI.
+
+**Prowlarr is entirely optional** — Media Centarr is a full library manager without it. If you don't need to search or download, skip this page.
+
+## Architecture
+
+```
+Media Centarr  →  Prowlarr  →  Download client  →  watch directory  →  Media Centarr
+  (search)       (indexers)   (qBit/Deluge/etc)   (Watcher picks up)
+```
+
+The critical link: **your download client must save completed downloads to a directory that Media Centarr is watching.** Otherwise the file downloads but never reaches the library.
+
+## What you unlock
+
+- **Manual search** — search any title across all configured indexers, see results ranked by quality, send a grab directly from the UI.
+- **Automated acquisition** — Release Tracking grabs new releases automatically as they become available (4K preferred, 1080p accepted).
+- **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
+
+## Required infrastructure
+
+1. A running Prowlarr with at least one indexer configured.
+2. A download client that Prowlarr is configured to use.
+
+Without both, the Search page stays hidden and acquisition controls don't appear — no errors, just graceful degradation.
+
+## Install Prowlarr
+
+### Docker Compose (recommended)
+
+```yaml
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:latest
+    container_name: prowlarr
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/New_York
+    volumes:
+      - ./config/prowlarr:/config
+    ports:
+      - 9696:9696
+    restart: unless-stopped
+```
+
+Start with `docker compose up -d prowlarr`. Prowlarr is then at `http://localhost:9696`.
+
+### System package
+
+Prowlarr publishes packages for major Linux distributions. See [prowlarr.com](https://prowlarr.com/) for installation steps.
+
+## Configure Prowlarr
+
+### 1. Add indexers
+
+**Indexers → Add Indexer.** Add your preferred torrent and/or usenet indexers. Public trackers work without accounts; private trackers need credentials.
+
+For best 4K coverage, add indexers that carry remux and UHD releases.
+
+### 2. Add a download client
+
+**Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
+
+### 3. Set the completion directory
+
+In your download client, set the completed-download location to a directory Media Centarr is watching. For example:
+
+```
+/mnt/media/
+  Movies/              ← in watch_dirs
+  TV/                  ← in watch_dirs
+  Downloads/
+    complete/          ← in watch_dirs (download client saves here)
+      Movies/
+      TV/
+    incomplete/        ← not watched (in-progress downloads live here)
+```
+
+### 4. Verify
+
+In Prowlarr, click the search icon next to any indexer to confirm it returns results. Then click the download icon on a result to confirm the grab routes to your client and the file lands in the completion directory.
+
+## Configure Media Centarr
+
+Open **Settings → Prowlarr** in the UI and enter:
+
+- **URL** — e.g. `http://localhost:9696`
+- **API Key** — Prowlarr's **Settings → General → Security → API Key**
+
+Click **Test connection**. If it's green, save.
+
+### Alternative: TOML
+
+You can also put the URL and key in `~/.config/media-centarr/media-centarr.toml`:
+
+```toml
+[prowlarr]
+url = "http://localhost:9696"
+api_key = "your-api-key-here"
+```
+
+Then restart: `systemctl --user restart media-centarr.service`.
+
+## Once it's working
+
+- The **Search** link appears in the top nav.
+- Release Tracking shows **Grab** buttons on released items.
+- `/download` shows live queue status (qBittorrent only today).
+
+## Graceful degradation
+
+When Prowlarr is not configured:
+
+- Search page and nav link are hidden.
+- Release Tracking cards show no grab buttons.
+- All other features (library, playback, metadata) work normally.
+
+No warnings — acquisition is simply inactive.
+
+## Troubleshooting
+
+- **Search returns no results** — verify at least one indexer is configured and returns results inside Prowlarr itself.
+- **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
+- **Download completes but doesn't appear in library** — the completion directory isn't inside a watch directory. Fix the download client's save path.
+- **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centarr host.
+
+More: [Troubleshooting](Troubleshooting).
