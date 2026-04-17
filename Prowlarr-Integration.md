@@ -19,6 +19,23 @@ The critical link: **your download client must save completed downloads to a dir
 - **Automated acquisition** — Release Tracking grabs new releases automatically as they become available (4K preferred, 1080p accepted).
 - **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
+## Quickest start: the contrib stack
+
+If you want a working **Prowlarr + qBittorrent + FlareSolverr** stack in a few commands, grab the template from the [media-centarr/contrib](https://github.com/media-centarr/contrib/tree/main/prowlarr-stack) repo:
+
+```bash
+git clone https://github.com/media-centarr/contrib
+cp -r contrib/prowlarr-stack ~/prowlarr-stack
+cd ~/prowlarr-stack
+cp .env.example .env           # edit paths if you like
+docker compose up -d
+./scripts/link                 # prints settings to paste into Media Centarr
+```
+
+The `link` script waits for the stack to report healthy, sets a known qBittorrent password, registers qBittorrent as a download client in Prowlarr, and prints a copy-paste block of values for Media Centarr's Settings page. It ships no tracker definitions, credentials, or baked-in paths — it's a clean starting template you fork and modify.
+
+Prefer rolling your own? Keep reading.
+
 ## Required infrastructure
 
 1. A running Prowlarr with at least one indexer configured.

@@ -44,6 +44,10 @@ Each client has its own set of fields in Prowlarr's **Settings → Download Clie
 
 In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside your Media Centarr `watch_dirs`.
 
+#### Running qBittorrent in Docker
+
+If you don't have qBittorrent installed yet, the fastest path is the bundled [prowlarr-stack template](https://github.com/media-centarr/contrib/tree/main/prowlarr-stack). It brings up Prowlarr + qBittorrent + FlareSolverr in one `docker compose up -d` and auto-registers qBittorrent with Prowlarr via its `scripts/link` helper. See the [Quickest start](Prowlarr-Integration#quickest-start-the-contrib-stack) section of the Prowlarr Integration page.
+
 ### Transmission
 
 | Field | Value |
