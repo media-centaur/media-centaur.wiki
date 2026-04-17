@@ -1,9 +1,9 @@
+# Media Centarr Documentation
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo-light.png">
   <img src="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo.png" alt="Media Centarr" width="140" align="right">
 </picture>
-
-# Media Centarr Documentation
 
 Welcome. Media Centarr is a self-hosted Linux media centre — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
 
