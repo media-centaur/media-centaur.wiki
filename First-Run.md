@@ -1,6 +1,6 @@
 # First Run
 
-Once [Installation](Installation) is complete, you have a service listening on `http://127.0.0.1:4000` (release) or `http://localhost:4001` (dev). Here's what to do next.
+Once [Installation](Installation) is complete, you have a service listening on `http://localhost:2160` (release) or `http://localhost:1080` (dev). Here's what to do next.
 
 ## 1. Open the UI
 
@@ -14,30 +14,9 @@ See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 
 ## 3. Tell Media Centarr where your videos live
 
-This is the one setting that lives in a config file rather than the Settings page, because the file watcher needs to know before the app boots.
+Go to **Settings → Library → Watch Directories** and click **Add directory**. Type or paste the path to your video folder (e.g. `/mnt/media/Movies`) and save. Repeat for each top-level directory you want watched. Changes take effect immediately — no restart required.
 
-```sh
-mkdir -p ~/.config/media-centarr
-cp ~/.local/lib/media-centarr/current/share/defaults/media-centarr.toml \
-   ~/.config/media-centarr/media-centarr.toml
-```
-
-Edit `~/.config/media-centarr/media-centarr.toml` and set `watch_dirs`:
-
-```toml
-watch_dirs = [
-  { dir = "/mnt/media/Movies" },
-  { dir = "/mnt/media/TV" },
-]
-```
-
-Then restart:
-
-```sh
-systemctl --user restart media-centarr.service
-```
-
-More detail: **[Adding Your Library](Adding-Your-Library)** and **[Configuration File](Configuration-File)**.
+More detail: **[Adding Your Library](Adding-Your-Library)**.
 
 ## 4. Enable the Watcher and Pipeline
 

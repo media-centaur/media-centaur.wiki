@@ -13,13 +13,13 @@ journalctl --user -u media-centarr.service -n 100 --no-pager
 
 Common causes:
 
-- **`Port 4000 already in use`** — another service is on port 4000. Stop it or change the port via the unit file.
+- **`Port already in use`** — another service is on the configured port (default 2160). Stop it, or change `port` in `~/.config/media-centarr/media-centarr.toml` and restart.
 - **`No such file or directory: ~/.config/media-centarr/media-centarr.toml`** — config wasn't seeded. Copy the default: `cp ~/.local/lib/media-centarr/current/share/defaults/media-centarr.toml ~/.config/media-centarr/media-centarr.toml`.
 - **`SECRET_KEY_BASE not set`** — regenerate it: `mix phx.gen.secret` → paste into `~/.config/media-centarr/secrets.env`.
 
 ## The Watcher isn't detecting my files
 
-- Confirm `watch_dirs` in the TOML points to the right path.
+- Confirm the directory is listed in **Settings → Library → Watch Directories**.
 - Confirm the Watcher toggle is **on** in **Settings → Watcher**.
 - Confirm the file is actually *inside* a watch directory (not a symlink into one — inotify doesn't follow symlinks reliably).
 - Check **Settings → Watcher → Statistics** — it shows files seen and last-scan time.

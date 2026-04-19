@@ -1,8 +1,6 @@
 # Configuration File
 
-Most of Media Centarr is configured inside the app, on the **Settings** page. A small number of *structural* settings have to be in a TOML file because they're needed before the app boots.
-
-**The setting you almost certainly need to edit is `watch_dirs`**. See [Adding Your Library](Adding-Your-Library) for the dedicated walk-through.
+As of v0.14.0, Media Centarr is configured almost entirely inside the app on the **Settings** page. The TOML file is now **minimal** — it holds only the two keys that must exist before the database can be opened.
 
 ## Location
 
@@ -18,96 +16,42 @@ A complete template ships with the release at `~/.local/lib/media-centarr/curren
 
 | Key | Type | Default | Purpose |
 |---|---|---|---|
-| `watch_dirs` | array | `[]` | Directories to watch for video files |
-| `exclude_dirs` | array | `[]` | Directories to skip during watching |
+| `port` | integer | `2160` | TCP port the HTTP server listens on |
 | `database_path` | string | `~/.local/share/media-centarr/media-centarr.db` | SQLite file |
-| per-watch-dir `images_dir` | string | `{dir}/.media-centarr/images` | Artwork cache location |
-| `file_absence_ttl_days` | integer | `30` | How many days to retain records for files on disconnected drives |
 
-Everything else (TMDB, Prowlarr, download client, playback, pipeline tuning, release tracking) is editable in **Settings** while the app is running.
+Everything else — watch directories, excluded directories, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
 
-**The download-client password is the only setting that is never read from TOML by design** — it must be set in the UI, so it can't be accidentally committed to dotfiles or included in config backups.
-
-## Full template
+## Minimal TOML example
 
 ```toml
+# TCP port the web interface listens on.
+port = 2160
+
 # Path to the SQLite database file.
 database_path = "~/.local/share/media-centarr/media-centarr.db"
-
-# Directories containing video/media files. Watched for additions and
-# removals. May be on removable or network drives. Add multiple entries
-# to watch across drives.
-#
-# Each watch directory can specify its own images_dir for artwork
-# caching. If omitted, defaults to {dir}/.media-centarr/images.
-watch_dirs = [
-  { dir = "/mnt/videos/Videos" },
-]
-
-# Directories to exclude from watching. Files inside these directories
-# (and their subdirectories) are ignored by both inotify and manual
-# scans. Paths are expanded (~ resolved). Must be absolute paths.
-exclude_dirs = []
-
-# Number of days to retain database records for files on disconnected /
-# unmounted drives before cleaning them up. Explicitly deleted files are
-# cleaned up immediately regardless of this setting.
-file_absence_ttl_days = 30
-
-[tmdb]
-# TMDB API key. Alternatively set TMDB_API_KEY in secrets.env, or
-# paste into Settings → TMDB → API Key.
-api_key = ""
-
-[pipeline]
-# Confidence threshold (0.0–1.0). Matches at or above go to the library
-# automatically; below go to the Review Queue.
-auto_approve_threshold = 0.85
-
-# Directory names (case-insensitive) treated as bonus-feature containers.
-# Files inside are linked to the parent movie as extras.
-extras_dirs = [
-  "Extras", "Featurettes", "Special Features",
-  "Behind The Scenes", "Bonus", "Deleted Scenes",
-]
-
-[playback]
-mpv_path = "/usr/bin/mpv"
-socket_dir = "/tmp"
-socket_timeout_ms = 5000
 ```
 
-## Watch-directory forms
+That's it. There is nothing else to put here.
 
-Three equivalent ways to express watch dirs:
+## Migrating from an older TOML (v0.13.x and earlier)
 
-```toml
-# Plain string — uses default images directory
-watch_dirs = ["/mnt/media"]
+Older versions kept watch directories, excluded directories, TMDB key, pipeline settings, and playback settings in the TOML file. **You do not need to clean these up manually.**
 
-# Inline table — custom images directory per entry
-watch_dirs = [
-  { dir = "/mnt/media", images_dir = "/mnt/media/.cache/images" },
-  { dir = "/mnt/videos" }
-]
+On first boot after upgrading to v0.14.0 or later, Media Centarr reads any runtime keys it finds in the TOML file, imports them into the Settings database, and then ignores those keys going forward. Your existing configuration is preserved exactly.
 
-# Legacy single directory (converted to watch_dirs internally)
-media_dir = "/mnt/media"
-```
-
-All paths support `~` expansion.
+After migration, editing the imported keys in the TOML file has no effect. Use the Settings UI instead.
 
 ## Applying changes
 
-After editing the TOML file:
+Changes to `port` or `database_path` require a restart:
 
 ```sh
 systemctl --user restart media-centarr.service
 ```
 
-Changes via the in-app Settings page apply immediately — no restart required.
+All other settings (managed in the UI) apply immediately — no restart needed.
 
 ## Related
 
-- **[Adding Your Library](Adding-Your-Library)** — the walk-through.
-- **[Settings Reference](Settings-Reference)** — the in-app settings page.
+- **[Adding Your Library](Adding-Your-Library)** — adding watch directories in Settings → Library.
+- **[Settings Reference](Settings-Reference)** — all in-app settings.

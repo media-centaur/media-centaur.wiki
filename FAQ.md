@@ -66,7 +66,7 @@ See [Prowlarr Integration](Prowlarr-Integration).
 
 ## What about backups?
 
-See [Backup & Restore](Backup-and-Restore). Short version: back up the SQLite database, the TOML config, and the `.media-centarr/images/` directories, and you can restore to a new machine.
+See [Backup & Restore](Backup-and-Restore). Short version: back up the SQLite database, the TOML config file (`~/.config/media-centarr/media-centarr.toml`), and the `.media-centarr/images/` directories, and you can restore to a new machine.
 
 ## How do I update?
 

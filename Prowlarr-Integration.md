@@ -109,18 +109,6 @@ Open **Settings → Prowlarr** in the UI and enter:
 
 Click **Test connection**. If it's green, save.
 
-### Alternative: TOML
-
-You can also put the URL and key in `~/.config/media-centarr/media-centarr.toml`:
-
-```toml
-[prowlarr]
-url = "http://localhost:9696"
-api_key = "your-api-key-here"
-```
-
-Then restart: `systemctl --user restart media-centarr.service`.
-
 ## Once it's working
 
 - The **Search** link appears in the top nav.

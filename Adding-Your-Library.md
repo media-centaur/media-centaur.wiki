@@ -2,31 +2,11 @@
 
 Media Centarr watches directories you point it at. It never moves, renames, or modifies your files — only reads them and stores metadata in its own database.
 
-## Where to put the setting
+## Where to add watch directories
 
-Watch directories live in the TOML config file (not the Settings page), because the file watcher needs to know before the app boots.
+Watch directories are managed in **Settings → Library → Watch Directories**. Click **Add directory** to open the dialog, type or paste the path, and save. The new directory is picked up immediately — no restart required.
 
-```
-~/.config/media-centarr/media-centarr.toml
-```
-
-Three forms are accepted:
-
-```toml
-# Plain string — uses the default images directory
-watch_dirs = ["/mnt/media"]
-
-# Inline table — you can override the images directory per entry
-watch_dirs = [
-  { dir = "/mnt/media/Movies" },
-  { dir = "/mnt/media/TV" },
-  { dir = "/mnt/media/Downloads/complete", images_dir = "/mnt/cache/images" },
-]
-```
-
-Paths support `~` expansion.
-
-Default images directory for each watch dir: `{dir}/.media-centarr/images`.
+You can also set an optional **display name** (shown in the UI instead of the raw path) and a custom **images directory** (where artwork is cached; defaults to `{dir}/.media-centarr/images`).
 
 ## What a watch directory should contain
 
@@ -47,32 +27,27 @@ Organised sub-folders (one per title, one per season) produce the best matches, 
 
 ## Excluding folders
 
-Some folders are worth skipping entirely:
+Some folders are worth skipping entirely. Go to **Settings → Library → Excluded Directories** and add any path you want the watcher to ignore. Files inside excluded directories (and their subdirectories) are skipped by both inotify and manual scans.
 
-```toml
-exclude_dirs = [
-  "/mnt/media/Downloads/incomplete",
-  "/mnt/media/personal-videos",
-]
-```
-
-Files inside excluded directories (and their subdirectories) are ignored by both inotify and manual scans. Paths must be absolute.
+Common candidates: incomplete-download directories, personal videos, behind-the-scenes extras you don't want catalogued.
 
 ## Removable and network drives
 
-Watch directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centarr keeps the library entries for `file_absence_ttl_days` (default 30). Re-plug the drive within that window and everything resumes — no re-scraping needed.
+Watch directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centarr keeps the library entries for the **File absence TTL** you've configured in Settings → Library (default 30 days). Re-plug the drive within that window and everything resumes — no re-scraping needed.
 
 Files that are explicitly deleted are removed from the library immediately regardless of this TTL.
 
-## After editing the config
+## After adding a directory
 
-```sh
-systemctl --user restart media-centarr.service
-```
+The Watcher starts scanning the new directory immediately. To check progress:
 
-Then turn the Watcher and Pipeline on in **Settings** (if not already) and watch the library fill up in real time.
+- **Settings → Watcher → Statistics** shows files seen and last-scan time.
+- Press **Scan now** to force a full re-scan of all directories.
+- Open the Console (`` ` ``) and filter to `:watcher` to watch events in real time.
+
+Library cards appear as the Pipeline identifies each file. No page refresh needed — updates push live via Phoenix LiveView.
 
 ## Related
 
-- **[Configuration File](Configuration-File)** — full TOML reference.
+- **[Configuration File](Configuration-File)** — the minimal TOML file (port + database path only).
 - **[Review Queue](Review-Queue)** — for low-confidence matches that need a human decision.

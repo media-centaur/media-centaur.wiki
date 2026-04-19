@@ -42,7 +42,7 @@ Each client has its own set of fields in Prowlarr's **Settings → Download Clie
 | Password | your qBittorrent password |
 | Category | `media-centarr` (optional, for organisation) |
 
-In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside your Media Centarr `watch_dirs`.
+In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centarr watch directories (Settings → Library → Watch Directories).
 
 #### Running qBittorrent in Docker
 
