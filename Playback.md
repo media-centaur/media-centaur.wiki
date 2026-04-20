@@ -35,6 +35,18 @@ An item is marked **complete** at 90% of duration. Completion is monotonic — o
 
 When you finish an episode (90% watched), Media Centarr quietly marks the next episode as the resume target. Press **Play** on the series card and the next episode starts.
 
+## Offline storage
+
+If a watch directory is on a removable or network drive that's currently unavailable, the **Play** button is replaced with a muted **Offline** indicator on every card and detail panel for files in that directory. The indicator clears automatically as soon as the drive comes back; you don't need to refresh.
+
+This avoids the older silent-failure mode where pressing Play on an unmounted file did nothing.
+
+## When playback fails
+
+If mpv refuses to open a file (bad codec, stale mount, unreadable file), Media Centarr surfaces the actual error in a flash message — for example *"Failed to recognize file format."* or *"Error opening input file"* — instead of silently doing nothing. When the error looks like a missing file, the message includes a hint to check that the underlying drive is mounted.
+
+mpv's full diagnostic output is also captured to the **Console** drawer (filter to `:playback`) and the systemd journal, so you can investigate after the fact without re-running.
+
 ## Multiple concurrent playback
 
 Media Centarr can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.

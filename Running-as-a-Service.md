@@ -14,7 +14,7 @@ systemctl --user enable --now media-centarr.service
 
 That's it. The service:
 
-- Listens on `http://127.0.0.1:4000`.
+- Listens on `http://127.0.0.1:2160`.
 - Starts at login via `systemctl --user enable`.
 - Restarts automatically on crash.
 - Logs to journald.
@@ -37,7 +37,7 @@ journalctl --user -u media-centarr.service -f
 systemctl --user restart media-centarr.service
 ```
 
-(Settings edited in the UI take effect immediately — only TOML edits need a restart.)
+Settings edited in the UI take effect immediately — only TOML edits (`port`, `database_path`) need a restart. The **Settings → System → Service** card also exposes **Restart** and **Stop** buttons for the same operations without a terminal.
 
 ### Stop / disable
 
@@ -96,13 +96,13 @@ This is a one-time setup. Check with `loginctl show-user $USER | grep Linger`.
 
 ## Reverse proxy (optional)
 
-Media Centarr binds to `127.0.0.1:4000` — localhost only. If you want to access it over the LAN or from another room, put a reverse proxy (nginx, Caddy, Traefik) in front of it.
+Media Centarr binds to `127.0.0.1:2160` — localhost only. If you want to access it over the LAN or from another room, put a reverse proxy (nginx, Caddy, Traefik) in front of it.
 
 Basic Caddy example:
 
 ```
 mediacentarr.lan {
-  reverse_proxy 127.0.0.1:4000
+  reverse_proxy 127.0.0.1:2160
 }
 ```
 

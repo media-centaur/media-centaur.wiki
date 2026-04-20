@@ -23,6 +23,7 @@
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)
 - [Review Queue](Review-Queue)
 - [Release Tracking](Release-Tracking)
+- [Watch History](Watch-History)
 
 ### Setup Guides
 

@@ -36,7 +36,7 @@ After a first-time install, enable and start the service:
 systemctl --user enable --now media-centarr.service
 ```
 
-The service listens on `http://127.0.0.1:4000`.
+The service listens on `http://127.0.0.1:2160`.
 
 Next: **[First Run](First-Run)**.
 
@@ -60,7 +60,9 @@ You'll also need a free [TMDB API key](https://www.themoviedb.org/settings/api) 
 
 ## Update
 
-From inside an installed environment:
+The easiest way to update is **from inside the app**: open **Settings → System → Update now**. Media Centarr downloads and verifies the new release, runs migrations, and restarts the service for you. This is the recommended path.
+
+Equivalent from the command line:
 
 ```sh
 ~/.local/lib/media-centarr/current/bin/media-centarr-install --update
@@ -73,7 +75,7 @@ There is no auto-update — you control when updates happen.
 To install a specific version instead of latest, re-run the bootstrap with `--version`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh -s -- --version v0.3.0
+curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh -s -- --version v0.21.0
 ```
 
 ## Uninstall
@@ -96,15 +98,15 @@ Delete those by hand if you want a full wipe.
 ```
 ~/.local/lib/media-centarr/
     releases/
-        0.3.0/
+        0.20.2/
             bin/media_centarr
             bin/media-centarr-install
             share/systemd/media-centarr.service
             share/defaults/media-centarr.toml
             erts-15.x/, lib/, releases/
-        0.4.0/
+        0.21.0/
             ...
-    current -> releases/0.4.0
+    current -> releases/0.21.0
 ~/.config/media-centarr/
     media-centarr.toml
     secrets.env
@@ -117,7 +119,7 @@ Delete those by hand if you want a full wipe.
 The systemd unit references `current/bin/media_centarr`, so version flips never require editing the unit. Old release directories under `releases/` are kept until you remove them by hand — useful for rolling back by changing the symlink:
 
 ```sh
-ln -sfn releases/0.3.0 ~/.local/lib/media-centarr/current.new
+ln -sfn releases/0.20.2 ~/.local/lib/media-centarr/current.new
 mv -Tf ~/.local/lib/media-centarr/current.new ~/.local/lib/media-centarr/current
 systemctl --user restart media-centarr.service
 ```

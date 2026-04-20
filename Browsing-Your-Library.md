@@ -4,19 +4,31 @@ The Library page is the front door of the UI — a grid of posters, keyboard- an
 
 ![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)
 
-## The grid
+## Page layout
 
-Each card is a top-level entity: a movie, a TV series, or a movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
+The Library page is split into three zones, top to bottom:
+
+1. **Continue Watching** — anything you've started but not finished. Cards use a horizontal "backdrop" layout instead of the standard poster, so it's obvious at a glance what's mid-stream.
+2. **Library** — the main grid of every top-level entity in your library: movies, TV series, and movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
+3. **Upcoming** — release-tracking results for follow-ups to titles you already own. See [Release Tracking](Release-Tracking).
 
 Newly-added and newly-scraped entries appear live via Phoenix LiveView — no refresh needed.
 
 ## Selecting and opening
 
-Use keyboard or gamepad (see [Keyboard & Gamepad](Keyboard-and-Gamepad)) or click with a mouse. Selecting a card opens an info panel; activating it a second time begins playback at the correct resume point (see [Playback](Playback)).
+Use keyboard or gamepad (see [Keyboard & Gamepad](Keyboard-and-Gamepad)) or click with a mouse. Selecting a card opens its detail panel; press Play (`p` / Start) from there to begin playback at the correct resume point (see [Playback](Playback)).
 
 ## Search and filters
 
-The search bar filters the grid by title. Year, type, and watched-state filters live in the top bar.
+The toolbar above the grid filters by title and other facets. Press `Backspace` (or Y on the gamepad) to clear the active filter and return focus to the grid.
+
+## Spoiler-free mode
+
+If you'd rather not see episode titles, descriptions, or thumbnails for unwatched episodes, turn on **Settings → Preferences → Spoiler-free mode**. Hidden details reveal once you start watching the episode (or the season).
+
+## Watch History
+
+Open **Status → Watch History** (or navigate to `/history`) to see a heatmap of your viewing activity over time, with a chronological list of every play, pause, and completion. The page is keyboard- and gamepad-navigable; per-event delete is available on focus.
 
 ## Entity pages
 

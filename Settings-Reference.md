@@ -8,61 +8,93 @@ Most of Media Centarr is configured inside the app on the **Settings** page. Cha
 
 ## Settings sections
 
-The Settings page is organised by subsystem:
+The Settings page is organised into three groups in the sidebar:
+
+- **System** — version, update check, database, service control.
+- **General** — Services, Preferences, Controls.
+- **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Release Tracking.
+- **Infrastructure** — Danger Zone.
+
+Open each section by clicking the corresponding sidebar entry. The URL updates with `?section=<id>` so you can link directly to any tab (e.g. `/settings?section=system`).
+
+### System
+
+Version / build info, update check, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
+
+> **Note for dev builds:** The update check is inactive in dev builds. Upgrade dev builds by rebuilding from source. The Updates card is hidden.
+
+### Services
+
+- **Watchers** — enable / disable the file watcher across all watch directories.
+- **Pipeline** — enable / disable the identification pipeline.
+- **Image Pipeline** — enable / disable the background artwork downloader.
+- **Scan now** — force a full re-scan of every watch directory. Useful after bulk file moves.
+
+Each toggle takes effect immediately and persists across restarts.
+
+### Preferences
+
+- **Spoiler-free mode** — hide episode titles, descriptions, and thumbnails for unwatched episodes (and season 2+ episodes of shows you haven't started). Toggle on/off anytime.
+
+### Controls
+
+Remap every keyboard and gamepad binding. Each row has separate KEY and PAD columns — click the pencil icon to listen for a new key or pad button, click the X to clear a binding. Choose **Xbox** or **PlayStation** glyph style at the top. Reset per-category or all at once. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
 
 ### Library
 
 - **Watch Directories** — directories Media Centarr monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
-- **Excluded Directories** — directories (and their subdirectories) that the watcher ignores entirely. Add or remove via the dialog.
+- **Excluded Directories** — paths (and their subtrees) inside a watch directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
-- **Recent changes** — how many days back the "Recently added" view looks.
-
-### System
-
-Health check — every subsystem's status at a glance. Green = good, amber = degraded, red = broken. Click any row for detail.
-
-Also shows version / build info, update check, and database stats. The Settings → System URL is `/settings?section=system`.
-
-> **Note for dev builds:** The update check is inactive in dev builds. Upgrade dev builds by rebuilding from source.
+- **Recent changes window (days)** — how many days back the "Recently added" view considers.
 
 ### TMDB
 
-- **API Key** — paste your key here. Test with the **Test connection** button. See [TMDB API Key](TMDB-API-Key).
+- **API Key** — paste your key here. Get one at [themoviedb.org](https://www.themoviedb.org/settings/api). See [TMDB API Key](TMDB-API-Key).
+- **Test connection** — verifies reachability and the key. A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
+- **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which matches go to the library automatically. Lower = more permissive. See [Review Queue](Review-Queue).
 
-### Watcher
+### Acquisition
 
-- **Enable / disable** — turn the file watcher on/off.
-- **Scan now** — force a full re-scan of all watch directories. Useful after bulk file moves.
-- **Statistics** — files seen, files pending, last scan time.
+Two subforms live under one section:
+
+**Prowlarr**
+- **URL** — e.g. `http://localhost:9696`.
+- **API Key** — Prowlarr → Settings → General → Security → API Key.
+- **Test connection** — verifies reachability and the key. The Download sidebar link and Release Tracking's grab buttons stay hidden until this passes.
+
+**Download Client**
+- **Type** — qBittorrent today; more drivers can be added.
+- **URL, username, password** — credentials for the queue-view integration.
+- **Detect from Prowlarr** — auto-fills the URL, username, and password from Prowlarr's configured download client. Handy when Prowlarr already knows how to reach qBittorrent.
+- **Test connection** — verifies the download client is reachable. The downloads queue panel stays hidden until this passes.
+
+See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 
 ### Pipeline
 
-- **Enable / disable** — turn the identification pipeline on/off.
-- **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which matches go to the library automatically. Lower = more permissive. See [Review Queue](Review-Queue).
 - **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
+- **Skip directories** — folder names the pipeline ignores entirely.
+
+The enable/disable toggle for the pipeline lives under **Services**, not here.
 
 ### Playback
 
 - **mpv path** — absolute path to your mpv binary (default `/usr/bin/mpv`).
 - **Socket directory** — where mpv IPC sockets live (default `/tmp`).
-- **Socket timeout** — how long to wait for mpv to open its IPC socket on launch.
+- **Socket timeout** — how long to wait for mpv to open its IPC socket on launch (default 5000 ms).
 
 ### Release Tracking
 
-- **Enable / disable** — turn the daily release check on/off.
-- **Region** — which regional release date to use when determining "available now."
-- **Automated acquisition** — if Prowlarr is configured, whether to auto-grab available items.
+- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 24).
 
-### Prowlarr
+### Danger Zone
 
-- **URL** — e.g. `http://localhost:9696`.
-- **API Key** — Prowlarr → Settings → General → Security → API Key.
-- **Test connection** — verifies reachability and the key.
+Destructive actions with a confirmation prompt:
 
-### Download Client
+- **Clear database** — permanently deletes every entity, file, image, and watch progress record.
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries.
 
-- **Type** — qBittorrent today; more drivers are incoming.
-- **URL, username, password** — credentials for the queue-view integration. See [Download Clients](Download-Clients).
+Both actions cannot be undone.
 
 ## Settings edited outside the UI
 
@@ -75,4 +107,4 @@ See [Configuration File](Configuration-File) for the full TOML reference.
 
 ## Passwords are UI-only
 
-One category of setting is **never** read from the TOML file, by design: the download-client password. It must be set in the Settings page. This prevents accidental commits to dotfiles or inclusion in config backups.
+The download-client password is **never** read from the TOML file, by design. It must be set in the Settings page. This prevents accidental commits to dotfiles or inclusion in config backups.

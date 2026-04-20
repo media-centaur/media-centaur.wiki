@@ -8,7 +8,7 @@ Open the listed URL in any browser. You'll land on the library page — empty on
 
 ## 2. Set your TMDB API key
 
-Click **Settings** in the top bar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and save. The key takes effect immediately — no restart required.
+Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and save. Click **Test connection** to confirm the key works — TMDB-dependent features (Rematch, Track New Releases, Review → Search TMDB) only appear once the test passes.
 
 See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 
@@ -18,9 +18,9 @@ Go to **Settings → Library → Watch Directories** and click **Add directory**
 
 More detail: **[Adding Your Library](Adding-Your-Library)**.
 
-## 4. Enable the Watcher and Pipeline
+## 4. Enable the Services
 
-Back in **Settings**, find the **Watcher** and **Pipeline** toggles and turn both on. The Watcher scans your `watch_dirs` for video files. The Pipeline identifies them via TMDB and downloads artwork.
+Open **Settings → Services**. Turn on **Watchers**, **Pipeline**, and **Image Pipeline**. The Watcher scans your watch directories for video files. The Pipeline identifies them via TMDB. The Image Pipeline downloads artwork.
 
 Give it a minute. Library cards will start to appear in real time as the Pipeline processes your files. No refresh needed — Phoenix LiveView pushes updates live.
 

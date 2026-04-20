@@ -6,9 +6,9 @@ Your library data lives in three places. Back up all three and you can restore a
 
 | Path | What's in it |
 |---|---|
-| `~/.local/share/media-centarr/media-centarr.db` | The SQLite database — library entities, watch progress, watch history, settings edited in the UI (TMDB key, Prowlarr credentials, etc.), release tracking, acquisition grabs. **This is the single most important file.** |
-| `<watch_dir>/.media-centarr/images/` | Downloaded artwork (posters, backdrops, logos, thumbs). One such directory lives inside **each** of your `watch_dirs`. Losing these means re-downloading from TMDB — bandwidth and time, not catastrophic. |
-| `~/.config/media-centarr/media-centarr.toml` | The TOML config — watch directories, exclude directories, optional custom database path. Small and easy to regenerate by hand, but backing it up avoids the retyping. |
+| `~/.local/share/media-centarr/media-centarr.db` | The SQLite database — library entities, watch progress, watch history, watch directories, excluded directories, all settings edited in the UI (TMDB key, Prowlarr credentials, mpv paths, etc.), release tracking, acquisition grabs. **This is by far the most important file** — virtually everything you've configured lives here. |
+| `<watch_dir>/.media-centarr/images/` | Downloaded artwork (posters, backdrops, logos, thumbs). One such directory lives inside **each** of your watch directories (override-able per-directory in Settings). Losing these means re-downloading from TMDB — bandwidth and time, not catastrophic. |
+| `~/.config/media-centarr/media-centarr.toml` | Tiny config file — only `port` and an optional `database_path` live here. Trivially easy to recreate by hand, but backing it up avoids retyping. |
 
 ## Notes
 

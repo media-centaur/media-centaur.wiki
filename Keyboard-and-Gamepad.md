@@ -2,32 +2,59 @@
 
 Media Centarr's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
 
+## Customizing bindings
+
+Every keyboard key and gamepad button listed below can be customized at **Settings → Controls**. The Controls page doubles as a cheat sheet — every binding is visible there regardless of whether you're editing.
+
+To rebind:
+
+1. Open Settings → Controls
+2. Hover the binding you want to change
+3. Click the pencil icon on the Key (or Pad) slot
+4. Press the new key (or gamepad button) you want to bind
+5. If the key was already used, the two bindings swap automatically
+
+Press Escape during listening mode to cancel. Click the X icon to clear a binding (leave it unbound).
+
+Gamepad glyphs (A/B/X/Y vs ✕/○/□/△) are display-only — toggle between Xbox and PlayStation style at the top of the Controls page.
+
 ## Universal remotes count as keyboards
 
 Most universal remotes can send keyboard events to the PC, either natively over Bluetooth (e.g. a Harmony paired as a Bluetooth keyboard) or via a receiver like [Flirc USB](https://flirc.tv/), which translates IR button presses into standard keystrokes. Anything that arrives as a keyboard event — from a $15 Flirc dongle to a $200 Harmony setup — drives Media Centarr exactly the same way as a keyboard plugged into the USB port.
 
-In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Backspace, Space, `, etc.), and never touch the machine running Media Centarr.
+In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Esc, Backspace, `p`, `[`, `]`, `` ` ``, etc.), and never touch the machine running Media Centarr.
 
 ## In the browser UI
+
+All bindings shown here are **defaults**. Every one of them can be remapped at **Settings → Controls** — see the section above.
 
 ### Navigation
 
 | Keyboard | Gamepad | Action |
 |---|---|---|
 | Arrow keys | D-pad / Left stick | Move focus |
-| `Enter` | A | Activate (open, play) |
-| `Backspace` / `Esc` | B | Back / close modal |
+| `Enter` | A (button 0) | Select — confirm or activate the focused item |
+| `Esc` | B (button 1) | Back — return to the previous zone or close a modal |
+| `Backspace` | Y (button 3) | Clear — clear the current search or filter |
 | `Tab` / `Shift+Tab` | — | Walk focus through the page (web default) |
-| `/` | — | Focus search |
 | `` ` `` | — | Toggle the Console drawer |
 
-### Context-specific
+### Zones
+
+Zones are the major regions of a page (sidebar, toolbar, grid, detail). Use these to jump between regions instead of arrow-key-walking through every item.
 
 | Keyboard | Gamepad | Action |
 |---|---|---|
-| `Enter` on a card | A on a card | Open entity page (or Play if it's the resume action) |
-| `Space` on a card | Y on a card | Play directly (skip the entity page) |
-| `R` on a card | X on a card | Mark watched / unwatched toggle |
+| `[` | LB / L1 (button 4) | Previous zone |
+| `]` | RB / R1 (button 5) | Next zone |
+
+### Playback
+
+| Keyboard | Gamepad | Action |
+|---|---|---|
+| `p` | Start / Menu (button 9) | Play the focused item |
+
+`Enter` / A on a card opens its detail view; press Play (`p` / Menu) from the grid or detail view to start playback directly.
 
 The focus context is aware of which page you're on — the input system's nav graph routes the key/button to the right behaviour for that screen.
 

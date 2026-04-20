@@ -74,13 +74,15 @@ If you don't have qBittorrent installed yet, the fastest path is the bundled [pr
 
 ## Configuring the in-app queue view (qBittorrent only)
 
-If you want the `/download` page's live queue and in-app cancel, give Media Centarr direct credentials for qBittorrent in **Settings → Download Client**:
+If you want the `/download` page's live queue and in-app cancel, give Media Centarr direct credentials for qBittorrent in **Settings → Acquisition**, in the **Download Client** subform:
 
 - **Type:** qBittorrent
 - **URL:** e.g. `http://localhost:8080`
 - **Username / Password:** your qBittorrent Web UI credentials
 
-The Settings UI can pre-fill these by querying Prowlarr's configured clients, saving you the second typing.
+Press **Detect from Prowlarr** to auto-fill the URL, username, and password from Prowlarr's configured download client — saves you the second typing if Prowlarr already knows where qBittorrent lives.
+
+Click **Test connection** when you're done. The `/download` page (Download link in the sidebar) only appears once the test passes.
 
 ### Why passwords are UI-only
 

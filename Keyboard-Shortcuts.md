@@ -4,15 +4,35 @@ Quick reference. For the full walk-through (gamepad bindings, mpv controls, univ
 
 ## In the browser UI
 
-| Key | Action |
-|---|---|
-| Arrow keys | Move focus |
-| `Enter` | Activate (open / play) |
-| `Space` on a card | Play directly |
-| `Backspace` / `Esc` | Back / close modal |
-| `/` | Focus search |
-| `` ` `` | Toggle the Console drawer |
-| `R` on a card | Mark watched / unwatched |
+> **The authoritative list lives in the app** at Settings → Controls.
+> The defaults below are for reference only.
+
+### Navigation
+| Action | Key | Gamepad |
+|---|---|---|
+| Move up | ↑ | D-Pad ↑ |
+| Move down | ↓ | D-Pad ↓ |
+| Move left | ← | D-Pad ← |
+| Move right | → | D-Pad → |
+| Select | Enter | A / ✕ |
+| Back | Esc | B / ○ |
+| Clear | Backspace | Y / △ |
+
+### Zones
+| Action | Key | Gamepad |
+|---|---|---|
+| Next zone | ] | RB / R1 |
+| Previous zone | [ | LB / L1 |
+
+### Playback
+| Action | Key | Gamepad |
+|---|---|---|
+| Play | P | Menu / Options |
+
+### System
+| Action | Key | Gamepad |
+|---|---|---|
+| Toggle console | `` ` `` | (unset) |
 
 ## In mpv (during playback)
 

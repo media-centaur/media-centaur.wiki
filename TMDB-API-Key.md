@@ -14,7 +14,11 @@ Media Centarr uses [The Movie Database](https://www.themoviedb.org/) for all its
 
 In the app: **Settings → TMDB → API Key**. Paste and save.
 
+Then click **Test connection** to verify the key works. **TMDB-dependent UI surfaces only appear once the test passes** — Track New Releases, Rematch in detail view, and Review's Search TMDB button all stay hidden until you have a green test result. Saving a new key automatically clears the prior test, so re-test after any change.
+
 The key takes effect immediately. The first Pipeline run will use it to match files and download artwork.
+
+The auto-approve confidence threshold (default 0.85) lives in this same section — see [Review Queue](Review-Queue) for what it controls.
 
 ## Alternative: environment variable
 

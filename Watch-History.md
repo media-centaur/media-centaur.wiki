@@ -1,0 +1,30 @@
+# Watch History
+
+The Watch History page (`/history`) is a chronological record of everything you've watched in Media Centarr — every play, pause, completion, and resume. It's open it from the **Status** page, or navigate directly to `/history`.
+
+## What you'll see
+
+- **Stats bar** — totals for the selected period: hours watched, items finished, sessions started.
+- **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover (or focus with the keyboard) any cell to see that day's totals.
+- **Filter pills** — narrow the list by event type (started / completed / etc.) or by date.
+- **Search** — free-text filter across titles in the visible window.
+- **Event list** — every event in reverse-chronological order. Each row links back to the entity it concerns and includes a per-event delete button when focused.
+
+## Keyboard and gamepad navigation
+
+Every control on the page — filter pills, search input, date badge, event list, pagination — responds to arrow keys and the gamepad d-pad. The per-event delete button reveals itself when its row takes focus, so you can prune a mis-recorded watch without reaching for a mouse.
+
+## Pruning history
+
+To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row, press Enter / A on the delete affordance, and confirm.
+
+There is currently no bulk-delete; the page is meant for review and ad-hoc cleanup, not mass editing.
+
+## What feeds the history
+
+Watch History is populated by mpv playback sessions. A session writes events at start, on pause/resume, every 60 seconds during continuous playback, and at end-of-file or quit-with-save. See [Playback](Playback) for the underlying lifecycle.
+
+## Related
+
+- **[Playback](Playback)** — what generates each event.
+- **[Browsing Your Library](Browsing-Your-Library)** — the Continue Watching zone is the live counterpart to Watch History.

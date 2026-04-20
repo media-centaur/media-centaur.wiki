@@ -1,6 +1,6 @@
 # Release Tracking
 
-Release Tracking is Media Centarr's "what's coming" feature. It monitors TMDB daily for upcoming movies and new TV seasons tied to the shows in your library, and surfaces them in the UI before you notice they've dropped.
+Release Tracking is Media Centarr's "what's coming" feature. It periodically checks TMDB for upcoming movies and new TV seasons tied to the shows in your library, and surfaces them in the UI before you notice they've dropped.
 
 ![Release tracking](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/release-tracking.png)
 
@@ -10,27 +10,30 @@ Release Tracking is Media Centarr's "what's coming" feature. It monitors TMDB da
 - **New TV seasons** for any TV series in your library (next season of anything you follow).
 - **Release dates** as TMDB knows them — which sometimes shift; tracking updates automatically.
 
-## Enabling it
+## Where it appears
 
-Release Tracking is on by default. If you've turned it off, flip it back on in **Settings → Release Tracking**. The schedule (daily check) and preferences (which regions to consider a "released" date) live there too.
+Tracked items appear on the Library page in the **Upcoming** zone — alongside Continue Watching and the main library grid. Each card shows what's coming, when, and (if Prowlarr is configured) a Grab button when a release becomes available.
 
-## The Releases page
+There is no separate "Releases" page or sidebar entry — the upcoming view is part of the Library page itself.
 
-**Releases** in the top nav shows a calendar-style list:
+## Tuning the schedule
 
-- **Available now** — items TMDB has marked released. If Prowlarr is configured, each card shows a grab button (see [Prowlarr Integration](Prowlarr-Integration)). If not, the card is informational.
-- **Upcoming** — items with a future release date. Sorted by date.
-- **Status unclear** — items TMDB is inconsistent about (no global release date set, or regional variance). You can manually confirm or dismiss these.
+Tracking is enabled by default. Adjust how often Media Centarr refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 24). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
 
-## Automated acquisition
+## Adding and removing tracked items
 
-If Prowlarr is configured, Release Tracking can search for and grab new releases automatically as they become available:
+A new tracked item is created automatically when:
 
-- **4K preferred, 1080p accepted** — releases below 1080p are never grabbed automatically.
-- **Retry on miss** — if nothing is available, it re-checks every 4 hours.
-- **Per-item opt-out** — individual tracked items can be muted if you don't want them auto-acquired.
+- A new movie is added to a movie series you already own.
+- TMDB announces a new season of a TV series in your library.
 
-Manual grabs from the Search page always show all qualities so you can choose.
+To stop tracking an item, focus its row in the Upcoming zone and press Enter (or A on the gamepad) to open the stop-tracking confirmation. The item is removed and won't be re-added unless TMDB drops it and re-adds it later.
+
+## Grabbing a release
+
+When a tracked release becomes available *and* Prowlarr + a download client are both configured and tested green, a **Grab** button appears on the row. Pressing Grab routes the request through Prowlarr to your download client. See [Prowlarr Integration](Prowlarr-Integration).
+
+If Prowlarr is not configured (or its connection test hasn't passed), the row is informational only.
 
 ## What it doesn't do
 
@@ -40,5 +43,5 @@ Manual grabs from the Search page always show all qualities so you can choose.
 
 ## Related
 
-- **[Prowlarr Integration](Prowlarr-Integration)** — required for automated grabs.
-- **[Settings Reference](Settings-Reference)** — tuning the schedule and region preferences.
+- **[Prowlarr Integration](Prowlarr-Integration)** — required for grab buttons.
+- **[Settings Reference](Settings-Reference)** — tuning the refresh interval.

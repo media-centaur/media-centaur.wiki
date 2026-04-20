@@ -20,10 +20,10 @@ Common causes:
 ## The Watcher isn't detecting my files
 
 - Confirm the directory is listed in **Settings → Library → Watch Directories**.
-- Confirm the Watcher toggle is **on** in **Settings → Watcher**.
+- Confirm the **Watchers** toggle is on in **Settings → Services**.
 - Confirm the file is actually *inside* a watch directory (not a symlink into one — inotify doesn't follow symlinks reliably).
-- Check **Settings → Watcher → Statistics** — it shows files seen and last-scan time.
-- Press **Scan now** in the Watcher settings to force a full re-scan.
+- Check the **Status** page (`/status`) — it shows per-directory file counts and last-scan time.
+- Press **Scan now** in **Settings → Services** to force a full re-scan of every watch directory.
 - Open the Console (`` ` ``), filter to `:watcher`, and watch for events as you drop a file in.
 
 Linux kernel limits can bite large libraries. If inotify reports "watch limit reached", raise it:
@@ -54,20 +54,19 @@ Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf
 - Quitting with `q` skips the save (that's the point of `q` vs `Q`). Use `Q` or `Esc` to quit-and-save.
 - Completion is locked at 90% of duration; once complete, it never regresses.
 
-## Search / Prowlarr not working
+## Acquisition (Prowlarr / Download client) not working
 
-- **No Search link in the nav** — Prowlarr isn't configured. Fill in **Settings → Prowlarr** and use **Test connection**.
-- **Search returns no results** — check Prowlarr's **Indexers** page. If Prowlarr returns results there but not via Media Centarr, it's an API-key or URL issue.
+- **No Download link in the sidebar** — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
+- **Test connection fails** — confirm the URL is reachable from the Media Centarr host (`curl -sf <url>`), and the API key / credentials are correct.
 - **Grab succeeds but download never starts** — Prowlarr → download client hop is broken. Check Prowlarr's **System → Logs**.
-- **Download completes but doesn't appear in library** — download client's save directory isn't inside a watch directory. Fix the client's completion path.
+- **Download completes but doesn't appear in library** — the download client's save directory isn't inside a watch directory. Fix the client's completion path.
 
-See **[Prowlarr Integration](Prowlarr-Integration)**.
+See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Download-Clients)**.
 
 ## Release Tracking isn't showing anything
 
 - Release Tracking only tracks *follow-ups* to titles already in your library. If you haven't added anything yet, it's empty by design.
-- Check **Settings → Release Tracking → Region**. A European release-date window won't show US-only titles as "available."
-- Filter the Console to `:release_tracking` and wait for the daily check to fire (or force a refresh in the Releases page).
+- Filter the Console to `:release_tracking` and wait for the next refresh (default 24h) — or restart the service to trigger a fresh refresh on boot.
 
 ## The UI feels stale
 

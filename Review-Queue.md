@@ -18,7 +18,7 @@ Rather than pollute your library with wrong guesses, low-confidence matches (con
 
 ## Working the queue
 
-Open **Review** in the top nav. You'll see each pending file with:
+Open **Review** in the sidebar. You'll see each pending file with:
 
 - The filename as detected.
 - The parser's best guess at title, year, type, season, episode.
@@ -44,7 +44,7 @@ The queue also fills up when you tweak the confidence threshold downward, or whe
 
 ## Adjusting auto-approve sensitivity
 
-The threshold lives in **Settings → Pipeline** or the TOML file as `pipeline.auto_approve_threshold`. Higher means stricter (more items go to review); lower means looser (more auto-approvals, more chance of wrong matches). Default 0.85 works well for most libraries.
+The threshold lives in **Settings → TMDB → Auto-approve threshold** (it's a TMDB confidence-score field, so it sits with the rest of the TMDB config). Higher means stricter (more items go to review); lower means looser (more auto-approvals, more chance of wrong matches). Default 0.85 works well for most libraries.
 
 ## Related
 

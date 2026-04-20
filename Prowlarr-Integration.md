@@ -15,9 +15,8 @@ The critical link: **your download client must save completed downloads to a dir
 
 ## What you unlock
 
-- **Manual search** — search any title across all configured indexers, see results ranked by quality, send a grab directly from the UI.
-- **Automated acquisition** — Release Tracking grabs new releases automatically as they become available (4K preferred, 1080p accepted).
-- **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
+- **Release-tracking grab buttons** — tracked shows and movies expose a **Grab** button on each available release, sending the chosen result through Prowlarr to your download client.
+- **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
 ## Quickest start: the contrib stack
 
@@ -41,7 +40,7 @@ Prefer rolling your own? Keep reading.
 1. A running Prowlarr with at least one indexer configured.
 2. A download client that Prowlarr is configured to use.
 
-Without both, the Search page stays hidden and acquisition controls don't appear — no errors, just graceful degradation.
+Without both, the Download sidebar link and grab buttons stay hidden — no errors, just graceful degradation.
 
 ## Install Prowlarr
 
@@ -102,24 +101,33 @@ In Prowlarr, click the search icon next to any indexer to confirm it returns res
 
 ## Configure Media Centarr
 
-Open **Settings → Prowlarr** in the UI and enter:
+Open **Settings → Acquisition** in the UI and, in the **Prowlarr** subform, enter:
 
 - **URL** — e.g. `http://localhost:9696`
 - **API Key** — Prowlarr's **Settings → General → Security → API Key**
 
 Click **Test connection**. If it's green, save.
 
+## Capability gating
+
+Acquisition features stay hidden until two conditions are met for each integration:
+
+1. The credentials are filled in.
+2. The most recent **Test connection** for that integration passed.
+
+Saving any field in a section clears the stored test result, so you have to re-test after any change. The Download sidebar link, the queue panel, and the per-release Grab buttons all follow this rule. If something doesn't appear after configuring it, run the test.
+
 ## Once it's working
 
-- The **Search** link appears in the top nav.
+- The **Download** link appears in the sidebar.
 - Release Tracking shows **Grab** buttons on released items.
 - `/download` shows live queue status (qBittorrent only today).
 
 ## Graceful degradation
 
-When Prowlarr is not configured:
+When Prowlarr (or the download client) is not configured or its test failed:
 
-- Search page and nav link are hidden.
+- The Download sidebar link is hidden.
 - Release Tracking cards show no grab buttons.
 - All other features (library, playback, metadata) work normally.
 
