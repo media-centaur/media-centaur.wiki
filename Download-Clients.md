@@ -6,6 +6,10 @@ Media Centarr talks to your download client via Prowlarr for the *grab* step —
 
 ![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)
 
+Once Prowlarr and your download client are configured, the **Download** page gives you brace-expansion search syntax (`Title S01E{01-10}` fans out into ten parallel searches) and — for supported clients — a live queue of active grabs.
+
+![Download page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download.png)
+
 ## Clients that work today
 
 | Client | Grabs (via Prowlarr) | Live queue view |

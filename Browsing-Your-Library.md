@@ -38,6 +38,10 @@ Opening a TV series drills into its seasons and episodes. Opening a movie series
 
 ![TV series detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv.png)
 
+Indie and public-domain content that TMDB doesn't carry episode stills for still renders cleanly — Media Centarr falls back to tasteful placeholder tiles that match the dark theme instead of broken-image boxes.
+
+![Indie TV detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv-pioneer.png)
+
 From an entity page, you can:
 
 - **Play** — start playback with resume handled automatically.
