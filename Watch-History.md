@@ -2,6 +2,8 @@
 
 The Watch History page (`/history`) is a chronological record of everything you've watched in Media Centarr — every play, pause, completion, and resume. It's open it from the **Status** page, or navigate directly to `/history`.
 
+![Watch history](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/history.png)
+
 ## What you'll see
 
 - **Stats bar** — totals for the selected period: hours watched, items finished, sessions started.

@@ -4,6 +4,8 @@ Media Centarr talks to your download client via Prowlarr for the *grab* step —
 
 **Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your watch directory, and the library ingests them. The only thing missing is the live queue view.
 
+![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)
+
 ## Clients that work today
 
 | Client | Grabs (via Prowlarr) | Live queue view |

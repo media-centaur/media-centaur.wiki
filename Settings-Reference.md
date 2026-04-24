@@ -42,12 +42,16 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 ### Library
 
+![Library settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-library.png)
+
 - **Watch Directories** — directories Media Centarr monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
 - **Excluded Directories** — paths (and their subtrees) inside a watch directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
 
 ### TMDB
+
+![TMDB settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-tmdb.png)
 
 - **API Key** — paste your key here. Get one at [themoviedb.org](https://www.themoviedb.org/settings/api). See [TMDB API Key](TMDB-API-Key).
 - **Test connection** — verifies reachability and the key. A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
@@ -58,11 +62,17 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 Two subforms live under one section:
 
 **Prowlarr**
+
+![Prowlarr settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-prowlarr.png)
+
 - **URL** — e.g. `http://localhost:9696`.
 - **API Key** — Prowlarr → Settings → General → Security → API Key.
 - **Test connection** — verifies reachability and the key. The Download sidebar link and Release Tracking's grab buttons stay hidden until this passes.
 
 **Download Client**
+
+![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)
+
 - **Type** — qBittorrent today; more drivers can be added.
 - **URL, username, password** — credentials for the queue-view integration.
 - **Detect from Prowlarr** — auto-fills the URL, username, and password from Prowlarr's configured download client. Handy when Prowlarr already knows how to reach qBittorrent.

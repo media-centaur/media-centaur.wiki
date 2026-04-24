@@ -2,6 +2,8 @@
 
 Media Centarr uses [The Movie Database](https://www.themoviedb.org/) for all its metadata — titles, cast, synopses, artwork, release dates. You need a free API key.
 
+![TMDB API key setting](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-tmdb.png)
+
 ## Get one
 
 1. Create an account at [themoviedb.org](https://www.themoviedb.org/signup). No payment required.

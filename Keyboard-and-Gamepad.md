@@ -2,6 +2,8 @@
 
 Media Centarr's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
 
+![Keyboard focus ring](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/keyboard-focus.png)
+
 ## Customizing bindings
 
 Every keyboard key and gamepad button listed below can be customized at **Settings → Controls**. The Controls page doubles as a cheat sheet — every binding is visible there regardless of whether you're editing.

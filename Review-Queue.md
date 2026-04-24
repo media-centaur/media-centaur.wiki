@@ -16,6 +16,8 @@ Automatic matching is great for well-named files. It's unreliable for:
 
 Rather than pollute your library with wrong guesses, low-confidence matches (confidence score below the auto-approve threshold, default 0.85) are held for human review.
 
+![Review detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-detail.png)
+
 ## Working the queue
 
 Open **Review** in the sidebar. You'll see each pending file with:

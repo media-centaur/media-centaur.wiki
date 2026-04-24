@@ -4,6 +4,8 @@
 
 **Prowlarr is entirely optional** — Media Centarr is a full library manager without it. If you don't need to search or download, skip this page.
 
+![Prowlarr settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-prowlarr.png)
+
 ## Architecture
 
 ```

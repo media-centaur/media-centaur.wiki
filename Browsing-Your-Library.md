@@ -34,6 +34,10 @@ Open **Status → Watch History** (or navigate to `/history`) to see a heatmap o
 
 Opening a TV series drills into its seasons and episodes. Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
 
+![Movie detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-movie.png)
+
+![TV series detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv.png)
+
 From an entity page, you can:
 
 - **Play** — start playback with resume handled automatically.

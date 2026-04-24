@@ -2,6 +2,8 @@
 
 Media Centarr watches directories you point it at. It never moves, renames, or modifies your files — only reads them and stores metadata in its own database.
 
+![Library settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-library.png)
+
 ## Where to add watch directories
 
 Watch directories are managed in **Settings → Library → Watch Directories**. Click **Add directory** to open the dialog, type or paste the path, and save. The new directory is picked up immediately — no restart required.
