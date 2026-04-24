@@ -2,7 +2,7 @@
 
 When Media Centarr can't confidently match a file to a TMDB title, it holds the file in the **Review Queue** instead of guessing. You decide what it is — or mark it as unidentifiable — and the library stays clean.
 
-![Review queue](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-queue.png)
+[![Review queue](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-queue.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/review-queue.png)
 
 ## Why the queue exists
 
@@ -16,7 +16,7 @@ Automatic matching is great for well-named files. It's unreliable for:
 
 Rather than pollute your library with wrong guesses, low-confidence matches (confidence score below the auto-approve threshold, default 0.85) are held for human review.
 
-![Review detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-detail.png)
+[![Review detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-detail.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/review-detail.png)
 
 ## Working the queue
 

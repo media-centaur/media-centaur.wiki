@@ -2,7 +2,7 @@
 
 Media Centarr's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
 
-![Keyboard focus ring](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/keyboard-focus.png)
+[![Keyboard focus ring](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/keyboard-focus.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/keyboard-focus.png)
 
 ## Customizing bindings
 
