@@ -10,6 +10,10 @@ Once Prowlarr and your download client are configured, the **Download** page giv
 
 ![Download page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download.png)
 
+Searches surface results grouped by query — each expansion runs in parallel — with per-result indexer, size, seeder/leecher counts, and one-click selection before grabbing.
+
+![Download search results](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download-search.png)
+
 ## Clients that work today
 
 | Client | Grabs (via Prowlarr) | Live queue view |
