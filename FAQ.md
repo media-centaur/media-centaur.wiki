@@ -83,3 +83,11 @@ There is no auto-update â€” you control when updates happen. See [Installation â
 ```
 
 Config and data are preserved unless you explicitly delete `~/.config/media-centarr/` and `~/.local/share/media-centarr/`.
+
+## What gets sent to GitHub when I click "Report errors"?
+
+The environment block (app version, Erlang/Elixir, OS, locale, uptime), the error fingerprint, occurrence counts, and up to 5 recent log lines from the same error bucket. All of this is shown in a preview panel before you confirm, so you can read every character that would be sent and cancel if anything looks personal.
+
+Automatically scrubbed before display: file paths, UUIDs, API keys, IP addresses, emails, configured external URLs. Not automatically scrubbed: file titles if they appear inside a free-form error message.
+
+Nothing is sent unless you click **Confirm & open GitHub**. The submission is your own browser opening a pre-filled GitHub issue form. There is no server-side telemetry.

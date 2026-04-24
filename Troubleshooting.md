@@ -83,3 +83,11 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 - `journalctl --user -u media-centarr.service -n 200 --no-pager` output (scrub for anything sensitive before sharing).
 
 Reports help the project.
+
+## Reporting errors to the developer
+
+When something's going wrong, the **Status** page (⚙ Status in the nav) shows a summary of recent errors grouped by the underlying cause. If an error is blocking you, click **Report errors** at the top of that card.
+
+A modal pops up showing the exact payload that will be sent as a GitHub issue. The payload is automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients). **Please review it before confirming** — private file titles or usernames inside error messages are not auto-scrubbed.
+
+On confirm, a new browser tab opens on the Media Centarr GitHub repo pre-filled with the title and body. You can still edit the issue or back out before submitting.
