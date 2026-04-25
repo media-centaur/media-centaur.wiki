@@ -20,20 +20,29 @@ The critical link: **your download client must save completed downloads to a dir
 - **Release-tracking grab buttons** — tracked shows and movies expose a **Grab** button on each available release, sending the chosen result through Prowlarr to your download client.
 - **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
-## Quickest start: the contrib stack
+## Quickest start: prowlarr-stack
 
-If you want a working **Prowlarr + qBittorrent + FlareSolverr** stack in a few commands, grab the template from the [media-centarr/contrib](https://github.com/media-centarr/contrib/tree/main/prowlarr-stack) repo:
+If you don't already run a Prowlarr stack, the supported way to get one is the dedicated **[media-centarr/prowlarr-stack](https://github.com/media-centarr/prowlarr-stack)** repo. It's a one-command installer for **Prowlarr + qBittorrent + FlareSolverr + a VPN gateway** (gluetun), wired together so search and Cloudflare-bypass traffic runs through your VPN while qBittorrent downloads run at full ISP speed.
 
-```bash
-git clone https://github.com/media-centarr/contrib
-cp -r contrib/prowlarr-stack ~/prowlarr-stack
-cd ~/prowlarr-stack
-cp .env.example .env           # edit paths if you like
-docker compose up -d
-./scripts/link                 # prints settings to paste into Media Centarr
+**One-liner install:**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centarr/prowlarr-stack/main/install.sh | sh
 ```
 
-The `link` script waits for the stack to report healthy, sets a known qBittorrent password, registers qBittorrent as a download client in Prowlarr, and prints a copy-paste block of values for Media Centarr's Settings page. It ships no tracker definitions, credentials, or baked-in paths — it's a clean starting template you fork and modify.
+The installer downloads the latest release, verifies its SHA256, extracts to `~/prowlarr-stack`, and runs an interactive setup that asks for your VPN provider and credentials, picks LAN-reachable ports, brings the stack up, and verifies VPN isolation before exiting.
+
+When it finishes:
+
+- **Prowlarr** is at `http://localhost:9696` — add indexers there.
+- **qBittorrent** is at `http://localhost:8080` — watch downloads there.
+- **MANIFEST** at `~/prowlarr-stack/MANIFEST` lists exactly what was installed (containers, networks, systemd unit, install dir).
+
+To update later: `~/prowlarr-stack/update`. To remove cleanly: `~/prowlarr-stack/uninstall`. To re-run setup (e.g. rotate VPN credentials): `./setup --reconfigure && ./scripts/restart`.
+
+After the stack is up, jump straight to [Configure Media Centarr](#configure-media-centarr) below — the stack pre-registers qBittorrent inside Prowlarr, so you only need to plug Prowlarr's URL + API key into Media Centarr.
+
+> **Older "contrib stack" reference:** earlier versions of this wiki pointed at `media-centarr/contrib`'s `prowlarr-stack/` template. That template has been removed; **prowlarr-stack** is its successor and supersedes it on every dimension (signed releases, VPN routing, kill-switch, install/update/uninstall lifecycle, manifest tracking).
 
 Prefer rolling your own? Keep reading.
 
@@ -46,7 +55,7 @@ Without both, the Download sidebar link and grab buttons stay hidden — no erro
 
 ## Install Prowlarr
 
-### Docker Compose (recommended)
+### Docker Compose (manual)
 
 ```yaml
 services:
@@ -81,6 +90,8 @@ For best 4K coverage, add indexers that carry remux and UHD releases.
 ### 2. Add a download client
 
 **Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
+
+> If you used the [prowlarr-stack](https://github.com/media-centarr/prowlarr-stack) installer, qBittorrent is already registered in Prowlarr — skip this step.
 
 ### 3. Set the completion directory
 
@@ -141,5 +152,6 @@ No warnings — acquisition is simply inactive.
 - **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
 - **Download completes but doesn't appear in library** — the completion directory isn't inside a watch directory. Fix the download client's save path.
 - **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centarr host.
+- **prowlarr-stack: VPN-isolation check failed** — `docker logs gluetun` will tell you why; usually a wrong VPN credential. Re-run `./setup --reconfigure` to enter new values.
 
 More: [Troubleshooting](Troubleshooting).

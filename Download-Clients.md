@@ -56,7 +56,7 @@ In qBittorrent, set the default save path (or the category save path if you set 
 
 #### Running qBittorrent in Docker
 
-If you don't have qBittorrent installed yet, the fastest path is the bundled [prowlarr-stack template](https://github.com/media-centarr/contrib/tree/main/prowlarr-stack). It brings up Prowlarr + qBittorrent + FlareSolverr in one `docker compose up -d` and auto-registers qBittorrent with Prowlarr via its `scripts/link` helper. See the [Quickest start](Prowlarr-Integration#quickest-start-the-contrib-stack) section of the Prowlarr Integration page.
+If you don't have qBittorrent installed yet, the fastest path is the dedicated [prowlarr-stack](https://github.com/media-centarr/prowlarr-stack) repo. One `curl … | sh` brings up Prowlarr + qBittorrent + FlareSolverr + a VPN gateway, pre-registers qBittorrent with Prowlarr, and verifies VPN isolation before exiting. See the [Quickest start: prowlarr-stack](Prowlarr-Integration#quickest-start-prowlarr-stack) section of the Prowlarr Integration page.
 
 ### Transmission
 
