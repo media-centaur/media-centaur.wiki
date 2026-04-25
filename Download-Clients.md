@@ -4,15 +4,15 @@ Media Centarr talks to your download client via Prowlarr for the *grab* step —
 
 **Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your watch directory, and the library ingests them. The only thing missing is the live queue view.
 
-[![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/settings-download-clients.png)
+[![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-download-clients.png)
 
 Once Prowlarr and your download client are configured, the **Download** page gives you brace-expansion search syntax (`Title S01E{01-10}` fans out into ten parallel searches) and — for supported clients — a live queue of active grabs.
 
-[![Download page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/download.png)
+[![Download page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/download.png)
 
 Searches surface results grouped by query — each expansion runs in parallel — with per-result indexer, size, seeder/leecher counts, and one-click selection before grabbing.
 
-[![Download search results](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download-search.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/download-search.png)
+[![Download search results](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download-search.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/download-search.png)
 
 ## Clients that work today
 

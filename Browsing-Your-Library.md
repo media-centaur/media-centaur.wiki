@@ -2,7 +2,7 @@
 
 The Library page is the front door of the UI — a grid of posters, keyboard- and gamepad-navigable, designed to drive a TV from across the room.
 
-[![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/library-grid.png)
+[![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-grid.png)
 
 ## Page layout
 
@@ -34,13 +34,13 @@ Open **Status → Watch History** (or navigate to `/history`) to see a heatmap o
 
 Opening a TV series drills into its seasons and episodes. Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
 
-[![Movie detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-movie.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/library-detail-movie.png)
+[![Movie detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-movie.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-detail-movie.png)
 
-[![TV series detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/library-detail-tv.png)
+[![TV series detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-detail-tv.png)
 
 Indie and public-domain content that TMDB doesn't carry episode stills for still renders cleanly — Media Centarr falls back to tasteful placeholder tiles that match the dark theme instead of broken-image boxes.
 
-[![Indie TV detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv-pioneer.png)](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/4k/library-detail-tv-pioneer.png)
+[![Indie TV detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-detail-tv-pioneer.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-detail-tv-pioneer.png)
 
 From an entity page, you can:
 
