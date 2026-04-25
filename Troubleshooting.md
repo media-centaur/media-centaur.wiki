@@ -2,6 +2,32 @@
 
 The Console drawer (press `` ` `` backtick from any page) is your first stop — every subsystem's logs flow into it, tagged by component, filterable live.
 
+## Reset by re-running the installer
+
+The installer is idempotent and is the most reliable fix for anything that touches the install itself — a stuck in-app update, a half-applied release, a missing or corrupted file under `~/.local/lib/media-centarr/`, or "the version number isn't what I expect." Your config (`~/.config/media-centarr/`), data (`~/.local/share/media-centarr/`), and cache (`~/.cache/media-centarr/`) live elsewhere and are preserved across reinstalls.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh
+```
+
+If you'd rather not pipe `curl` to a shell, the bundled installer that ships in every release does the same job:
+
+```sh
+# Update to the latest tag using the installer already on disk.
+~/.local/lib/media-centarr/current/bin/media-centarr-install --update
+
+# Force a reinstall of the current latest tag (useful after a half-applied update).
+~/.local/lib/media-centarr/current/bin/media-centarr-install --update --force
+```
+
+If the service is stuck rather than the install, a restart often clears it without touching anything on disk:
+
+```sh
+systemctl --user restart media-centarr.service
+```
+
+The atomic install layout keeps the previous release's tree at `~/.local/lib/media-centarr/releases/<old>/`, so a manual rollback is always available if a new release misbehaves.
+
 ## The service won't start
 
 Check status and logs:
