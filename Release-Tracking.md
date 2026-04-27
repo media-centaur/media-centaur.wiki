@@ -12,9 +12,9 @@ Release Tracking is Media Centarr's "what's coming" feature. It periodically che
 
 ## Where it appears
 
-Tracked items appear on the Library page in the **Upcoming** zone — alongside Continue Watching and the main library grid. Each card shows what's coming, when, and (if Prowlarr is configured) a Grab button when a release becomes available.
+Tracked items live on their own page at **Upcoming** in the sidebar (or `/upcoming`). The page combines a month calendar, a tracking list, "active shows" cards with recent + next-up episodes folded together, and a recent-changes feed. Each row shows what's coming, when, and (if Prowlarr is configured) a Grab affordance when a release becomes available.
 
-There is no separate "Releases" page or sidebar entry — the upcoming view is part of the Library page itself.
+Older bookmarks pointing at `/?zone=upcoming` are redirected automatically.
 
 ## Tuning the schedule
 
@@ -27,7 +27,7 @@ A new tracked item is created automatically when:
 - A new movie is added to a movie series you already own.
 - TMDB announces a new season of a TV series in your library.
 
-To stop tracking an item, focus its row in the Upcoming zone and press Enter (or A on the gamepad) to open the stop-tracking confirmation. The item is removed and won't be re-added unless TMDB drops it and re-adds it later.
+To stop tracking an item, focus its row on the Upcoming page and press Enter (or A on the gamepad) to open the stop-tracking confirmation. The item is removed and won't be re-added unless TMDB drops it and re-adds it later.
 
 ## Grabbing a release
 

@@ -10,7 +10,7 @@ The Library page is split into three zones, top to bottom:
 
 1. **Continue Watching** — anything you've started but not finished. Cards use a horizontal "backdrop" layout instead of the standard poster, so it's obvious at a glance what's mid-stream.
 2. **Library** — the main grid of every top-level entity in your library: movies, TV series, and movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
-3. **Upcoming** — release-tracking results for follow-ups to titles you already own. See [Release Tracking](Release-Tracking).
+Release-tracking results for follow-ups to titles you already own now live on their own page — click **Upcoming** in the sidebar (or `/upcoming`). See [Release Tracking](Release-Tracking).
 
 Newly-added and newly-scraped entries appear live via Phoenix LiveView — no refresh needed.
 
