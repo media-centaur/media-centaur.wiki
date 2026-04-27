@@ -1,18 +1,29 @@
 # Browsing Your Library
 
-The Library page is the front door of the UI — a grid of posters, keyboard- and gamepad-navigable, designed to drive a TV from across the room.
+The Library page (`/library`) is the catalog browser — a grid of every top-level entity in your library, designed for keyboard, gamepad, or mouse from across the room.
 
 [![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-grid.png)
 
-## Page layout
+## What's on the page
 
-The Library page is split into three zones, top to bottom:
+The Library page is a single-purpose surface: a poster grid with a toolbar.
 
-1. **Continue Watching** — anything you've started but not finished. Cards use a horizontal "backdrop" layout instead of the standard poster, so it's obvious at a glance what's mid-stream.
-2. **Library** — the main grid of every top-level entity in your library: movies, TV series, and movie series (e.g. "The Lord of the Rings" as a parent of the three films). Cards show poster artwork, title, year, and a small progress indicator for anything you've started watching.
-Release-tracking results for follow-ups to titles you already own now live on their own page — click **Upcoming** in the sidebar (or `/upcoming`). See [Release Tracking](Release-Tracking).
+- **Type tabs** — All / Movies / TV / Movie Series / Videos. Counts shown per tab.
+- **Sort** — recently added, alphabetical, or by year.
+- **Filter** — text search across titles.
+- **Poster grid** — every entity, with poster artwork, title, year, and a small progress indicator if you've started watching.
 
 Newly-added and newly-scraped entries appear live via Phoenix LiveView — no refresh needed.
+
+## What it no longer does
+
+In an earlier version, `/` did three jobs at once — Continue Watching, Browse, Upcoming. Each now has its own page:
+
+- **Continue Watching** moved to the [Home page](Home-Page) (`/`) as the first row.
+- **Upcoming** moved to its own page at [Upcoming](Release-Tracking) (`/upcoming`).
+- **Library** stayed as the catalog browser, now at `/library`.
+
+Old `/?zone=continue`, `/?zone=upcoming`, and `/?zone=library` URLs redirect automatically.
 
 ## Selecting and opening
 
@@ -20,17 +31,15 @@ Use keyboard or gamepad (see [Keyboard & Gamepad](Keyboard-and-Gamepad)) or clic
 
 ## Search and filters
 
-The toolbar above the grid filters by title and other facets. Press `Backspace` (or Y on the gamepad) to clear the active filter and return focus to the grid.
+The toolbar above the grid filters by title and by type. Press `Backspace` (or Y on the gamepad) to clear the active filter and return focus to the grid.
 
 ## Spoiler-free mode
 
 If you'd rather not see episode titles, descriptions, or thumbnails for unwatched episodes, turn on **Settings → Preferences → Spoiler-free mode**. Hidden details reveal once you start watching the episode (or the season).
 
-## Watch History
+## Sidebar grouping
 
-Click **History** in the sidebar (or navigate to `/history`) to see a heatmap of your viewing activity over time, with a chronological list of every play, pause, and completion. The page is keyboard- and gamepad-navigable; per-event delete is available on focus.
-
-The sidebar itself is grouped into two sections to keep the cinematic surfaces ("Watch") visually separated from the operator surfaces ("System" — Downloads, Status, Review, Settings).
+The sidebar groups Watch surfaces (Home, Library, Upcoming, History) at the top and System surfaces (Downloads, Status, Review, Settings) below in a smaller, dimmer style. The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 ## Entity pages
 
@@ -56,6 +65,7 @@ Everything the backend does is pushed to the UI live. New file detected, metadat
 
 ## Related
 
-- **[Playback](Playback)** — what happens when you hit Play.
-- **[Keyboard & Gamepad](Keyboard-and-Gamepad)** — full input reference.
-- **[Review Queue](Review-Queue)** — files that couldn't be matched confidently.
+- [Home Page](Home-Page) — the cinematic landing that surfaces Continue Watching and Recently Added.
+- [Playback](Playback) — what happens when you hit Play.
+- [Keyboard & Gamepad](Keyboard-and-Gamepad) — full input reference.
+- [Review Queue](Review-Queue) — files that couldn't be matched confidently.

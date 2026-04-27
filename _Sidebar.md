@@ -18,12 +18,13 @@
 
 ### Using Media Centarr
 
+- [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
+- [Release Tracking](Release-Tracking)
+- [Watch History](Watch-History)
 - [Playback](Playback)
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)
 - [Review Queue](Review-Queue)
-- [Release Tracking](Release-Tracking)
-- [Watch History](Watch-History)
 
 ### Setup Guides
 
