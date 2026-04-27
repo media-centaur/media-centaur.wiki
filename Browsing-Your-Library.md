@@ -28,7 +28,9 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Watch History
 
-Open **Status → Watch History** (or navigate to `/history`) to see a heatmap of your viewing activity over time, with a chronological list of every play, pause, and completion. The page is keyboard- and gamepad-navigable; per-event delete is available on focus.
+Click **History** in the sidebar (or navigate to `/history`) to see a heatmap of your viewing activity over time, with a chronological list of every play, pause, and completion. The page is keyboard- and gamepad-navigable; per-event delete is available on focus.
+
+The sidebar itself is grouped into two sections to keep the cinematic surfaces ("Watch") visually separated from the operator surfaces ("System" — Downloads, Status, Review, Settings).
 
 ## Entity pages
 
