@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo.png" alt="Media Centarr" width="140" align="right">
 </picture>
 
-[![Library grid](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/library-grid.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/library-grid.png)
+[![Home page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/home.png)
 
 Welcome. Media Centarr is a self-hosted Linux media centre — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
 

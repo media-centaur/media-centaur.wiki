@@ -9,10 +9,10 @@ The Home page (`/`) is your cinematic landing — the first thing you see when y
 Top to bottom:
 
 1. **Hero** — one large rotating featured title, with backdrop, year, runtime, genre, overview, and Play / Details actions. The hero rotates day-by-day so it's stable while you're browsing but fresh tomorrow.
-2. **Continue Watching** — backdrop cards for in-progress titles, with progress bars. Resume what you were watching in one click.
-3. **Coming Up This Week** — a 4-card digest of tracked releases landing this Mon-Sun. Each card shows when, what, and a status badge (Scheduled / Pending / Grabbed). "See all →" goes to [Upcoming](Upcoming).
-4. **Recently Added** — newest titles in your library, as posters. "See all →" goes to [Library](Browsing-Your-Library).
-5. **Watched Recently** — most recent things you've finished. "See all →" goes to [Watch History](Watch-History).
+2. **Continue Watching** — backdrop cards for in-progress titles, with progress bars. Resume what you were watching in one click. *See all →* goes to [Library](Browsing-Your-Library) pre-filtered to in-progress.
+3. **Coming Up This Week** — a 4-card digest of tracked releases landing this Mon-Sun. Each card shows when, what, and a live grab-status badge: **Grabbed** (acquired), **Searching** (Prowlarr is looking now), **Pending** (no acceptable release yet — will retry), or **Scheduled** (no grab armed yet). *See all →* goes to [Upcoming](Release-Tracking).
+4. **Recently Added** — newest titles in your library, as posters. *See all →* goes to [Library](Browsing-Your-Library).
+5. **Heavy Rotation** — your most-rewatched titles, badged with a play count (`3×`, `5×`, …). Surfaces the things you actually keep returning to, instead of a flat "watched recently" feed. *See all →* goes to [Watch History](Watch-History).
 
 Each row hides itself when there's nothing to show — an empty library shows a friendly "your home will populate as you add media and watch" placeholder.
 
