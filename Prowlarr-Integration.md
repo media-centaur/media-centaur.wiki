@@ -87,6 +87,8 @@ Prowlarr publishes packages for major Linux distributions. See [prowlarr.com](ht
 
 For best 4K coverage, add indexers that carry remux and UHD releases.
 
+For a deeper guide — picking a sensible set, why "more isn't better," diagnosing slow searches, and which indexers to disable when the stack feels sluggish — see **[Indexer setup & optimization](https://github.com/media-centarr/prowlarr-stack/blob/main/docs/indexers.md)** in the prowlarr-stack repo. It applies whether or not you're using that stack.
+
 ### 2. Add a download client
 
 **Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
