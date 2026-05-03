@@ -60,6 +60,12 @@ It's entirely optional and wraps [Prowlarr](https://prowlarr.com/):
 
 See [Prowlarr Integration](Prowlarr-Integration).
 
+## Why does Continue Watching still show a movie when its drive is unplugged?
+
+By design. Continue Watching is the list of "things you're in the middle of," not "things you can play right now." If a drive momentarily disconnects or you move a file mid-session, your in-progress titles stay where they are — your progress isn't erased by transient file changes. Plug the drive back in and Play resumes normally.
+
+The Library page works the other way: it only shows titles whose files are currently present, because Library is a catalogue of what's playable.
+
 ## Does Media Centarr modify my files?
 
 **No.** It only reads them. No renaming, no moving, no re-encoding. Metadata lives in Media Centarr's own SQLite database; artwork lives in a `.media-centarr/images/` directory next to your video files. Your video files themselves are untouched.
