@@ -28,6 +28,7 @@ Version / build info, update check, database stats, and — when running under s
 - **Watchers** — enable / disable the file watcher across all watch directories.
 - **Pipeline** — enable / disable the identification pipeline.
 - **Image Pipeline** — enable / disable the background artwork downloader.
+- **Auto-grab** — enable / disable automatic searching for tracked episodes as they air. When off, new releases from Upcoming items are not armed and pre-existing snoozed grabs stop retrying; manual grabs from the Downloads search box keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches.
 - **Scan now** — force a full re-scan of every watch directory. Useful after bulk file moves.
 
 Each toggle takes effect immediately and persists across restarts.
