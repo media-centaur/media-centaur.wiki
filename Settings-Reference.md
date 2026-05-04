@@ -98,6 +98,12 @@ The enable/disable toggle for the pipeline lives under **Services**, not here.
 
 - **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 24).
 
+### Library Maintenance
+
+Non-destructive housekeeping — safe to re-run.
+
+- **Refresh movie cast** — backfills the cast list (actor + character + photo, shown on the movie detail modal) for movies imported before the cast strip existed. Skips movies that already have cast, so re-running is a no-op for an up-to-date library.
+
 ### Danger Zone
 
 Destructive actions with a confirmation prompt:
