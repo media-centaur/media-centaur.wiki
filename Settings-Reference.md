@@ -98,20 +98,19 @@ The enable/disable toggle for the pipeline lives under **Services**, not here.
 
 - **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 24).
 
-### Library Maintenance
-
-Non-destructive housekeeping — safe to re-run.
-
-- **Refresh movie cast** — backfills the cast list (actor + character + photo, shown on the movie detail modal) for movies imported before the cast strip existed. Skips movies that already have cast, so re-running is a no-op for an up-to-date library.
-
 ### Danger Zone
 
-Destructive actions with a confirmation prompt:
+This sidebar section holds two panels — a non-destructive **Library maintenance** block at the top, and the actual **Danger Zone** below.
+
+#### Library maintenance (non-destructive — safe to re-run)
+
+- **Repair missing images** — finds image rows referenced in the database but absent on disk and re-queues each one for download from TMDB.
+- **Refresh movie cast** — backfills the cast list (actor + character + photo, shown on the movie detail modal) for movies imported before the cast strip existed. Skips movies that already have cast.
+
+#### Danger Zone (destructive — cannot be undone)
 
 - **Clear database** — permanently deletes every entity, file, image, and watch progress record.
 - **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries.
-
-Both actions cannot be undone.
 
 ## Settings edited outside the UI
 
