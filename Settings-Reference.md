@@ -105,7 +105,8 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 #### Library maintenance (non-destructive — safe to re-run)
 
 - **Repair missing images** — finds image rows referenced in the database but absent on disk and re-queues each one for download from TMDB.
-- **Refresh movie cast** — backfills the cast list (actor + character + photo, shown on the movie detail modal) for movies imported before the cast strip existed. Skips movies that already have cast.
+- **Refresh movie credits** — backfills cast, crew (director, writers, composer, etc.), and IMDb ids for movies imported before the More info credits view existed. Shown behind the *More info* button on the movie detail modal. Skips movies that already have credits.
+- **Refresh series credits** — backfills creators, aggregate cast (across all seasons), and IMDb ids for TV series imported before the More info credits view existed. Shown behind the *More info* button on the series detail modal. Skips series that already have credits.
 
 #### Danger Zone (destructive — cannot be undone)
 
