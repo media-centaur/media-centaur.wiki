@@ -4,18 +4,22 @@ Once [Installation](Installation) is complete, you have a service listening on `
 
 ## Setup Tour
 
-Open the listed URL and Media Centarr will redirect you to a guided **Setup Tour** at `/setup`. It walks you through configuring everything the app needs in six steps:
+Open the listed URL and Media Centarr will redirect you to a guided **Setup Tour** at `/setup`. The tour is eight pages long: a welcome screen, six configuration steps, and a final summary.
 
-1. **Watch directories** — where your video files live.
-2. **TMDB** — your API key (used for metadata, posters, and release tracking).
-3. **mpv** — the media player Media Centarr launches when you press Play.
-4. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
-5. **Prowlarr** *(optional)* — indexer aggregator for in-app search.
-6. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
+1. **Welcome** — short intro describing what the tour will cover and what's optional.
+2. **Watch directories** — where your video files live.
+3. **TMDB** — your API key (used for metadata, posters, and release tracking).
+4. **mpv** — the media player Media Centarr launches when you press Play.
+5. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
+6. **Prowlarr** *(optional)* — indexer aggregator for in-app search.
+7. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
+8. **Summary** — review every component with status glyphs (✓ / ! / ✗ / —) and an Edit link back to anything that still needs work.
 
-Each step shows what's currently configured, lets you skip if you'd rather come back to it later, and offers **Test connection** for the network steps. Binary steps auto-detect the executable across `/usr/bin`, `/usr/local/bin`, `/opt/homebrew/bin`, `/snap/bin`, and `~/.local/bin` — pick one of the detected paths or type your own.
+Each configuration step shows three short blocks at the top — **What this is**, **Why it matters**, and **What you'll need** — followed by a prominent color-coded callout indicating whether the step is currently configured (green), partially configured (amber), broken (red), or not yet configured (grey). Inputs and the **Test connection** button live below.
 
-Click **Finish** on the last step (or **Skip** at any time) and the tour stays out of the way on subsequent launches. You can re-run it anytime from **Settings → Overview → Run setup tour**.
+Binary steps (mpv, ffprobe) auto-detect the executable across `/usr/bin`, `/usr/local/bin`, `/opt/homebrew/bin`, `/snap/bin`, and `~/.local/bin` — pick one of the detected paths or type your own.
+
+Click **Finish** on the summary screen (or **Skip** at any time) and the tour stays out of the way on subsequent launches. You can re-run it anytime from **Settings → Overview → Run setup tour**. If you finish or skip with required pieces still broken, Settings → Overview shows a dismissible red banner so the situation doesn't quietly persist.
 
 The rest of this page covers each piece in more detail — useful if you want to skip the tour or reconfigure something later.
 
