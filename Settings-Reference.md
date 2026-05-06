@@ -21,6 +21,8 @@ Open each section by clicking the corresponding sidebar entry. The URL updates w
 
 Version / build info, update check, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
 
+The Health Check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
+
 > **Note for dev builds:** The update check is inactive in dev builds. Upgrade dev builds by rebuilding from source. The Updates card is hidden.
 
 ### Services
@@ -91,6 +93,7 @@ The enable/disable toggle for the pipeline lives under **Services**, not here.
 ### Playback
 
 - **mpv path** — absolute path to your mpv binary (default `/usr/bin/mpv`).
+- **ffprobe path** — absolute path to your ffprobe binary (default `/usr/bin/ffprobe`). Used to detect embedded subtitle tracks in video containers. If ffprobe is missing or the path is wrong, embedded-subtitle detection is skipped silently and only sidecar subtitle files are surfaced.
 - **Socket directory** — where mpv IPC sockets live (default `/tmp`).
 - **Socket timeout** — how long to wait for mpv to open its IPC socket on launch (default 5000 ms).
 

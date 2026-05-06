@@ -2,6 +2,23 @@
 
 Once [Installation](Installation) is complete, you have a service listening on `http://localhost:2160` (release) or `http://localhost:1080` (dev). Here's what to do next.
 
+## Setup Tour
+
+Open the listed URL and Media Centarr will redirect you to a guided **Setup Tour** at `/setup`. It walks you through configuring everything the app needs in six steps:
+
+1. **Watch directories** — where your video files live.
+2. **TMDB** — your API key (used for metadata, posters, and release tracking).
+3. **mpv** — the media player Media Centarr launches when you press Play.
+4. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
+5. **Prowlarr** *(optional)* — indexer aggregator for in-app search.
+6. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
+
+Each step shows what's currently configured, lets you skip if you'd rather come back to it later, and offers **Test connection** for the network steps. Binary steps auto-detect the executable across `/usr/bin`, `/usr/local/bin`, `/opt/homebrew/bin`, `/snap/bin`, and `~/.local/bin` — pick one of the detected paths or type your own.
+
+Click **Finish** on the last step (or **Skip** at any time) and the tour stays out of the way on subsequent launches. You can re-run it anytime from **Settings → Overview → Run setup tour**.
+
+The rest of this page covers each piece in more detail — useful if you want to skip the tour or reconfigure something later.
+
 ## 1. Open the UI
 
 Open the listed URL in any browser. You'll land on the library page — empty on a fresh install.
