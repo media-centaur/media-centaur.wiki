@@ -74,6 +74,25 @@ Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf
 - Check socket permissions: `ls -la /tmp/media-centarr-*.sock` — the user running the service must be able to write `/tmp`.
 - Filter the Console to `:playback` and play the problem file; the launch errors surface there.
 
+### "mpv exited before playback started" — no window appeared
+
+This usually means Media Centarr was started **before** your desktop session was ready, so the service has no `WAYLAND_DISPLAY` / `DISPLAY` environment variable to hand to mpv. mpv has nowhere to draw, exits with status 1, and (because it runs without a terminal) leaves no error message of its own.
+
+Media Centarr now tries to recover automatically by scanning `$XDG_RUNTIME_DIR` for a Wayland socket and `/tmp/.X11-unix` for an X11 socket. If neither is reachable it refuses to launch and the UI surfaces "Media Centarr can't reach your desktop. Restart it after signing in." instead of the silent failure.
+
+If you still see the failure on a machine where a desktop session is clearly running:
+
+1. From a desktop terminal, push your session env into systemd-user and restart:
+   ```
+   systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_SESSION_TYPE
+   systemctl --user restart media-centarr
+   ```
+2. Verify the running service sees them — read its environment directly:
+   ```
+   tr '\0' '\n' < /proc/$(systemctl --user show -p MainPID --value media-centarr)/environ | grep -E '^(WAYLAND_DISPLAY|DISPLAY|XDG_RUNTIME_DIR|XDG_SESSION_TYPE)='
+   ```
+   If `WAYLAND_DISPLAY` and `DISPLAY` are absent from the output, repeat step 1.
+
 ## Playback: progress isn't saving
 
 - Progress only saves during *continuous* watching. Jumps larger than 3 seconds reset the "actively watching" timer; you need 20 continuous seconds before saves begin.

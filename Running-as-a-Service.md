@@ -50,6 +50,19 @@ systemctl --user disable media-centarr.service
 
 `~/.config/systemd/user/media-centarr.service` — pinned to `~/.local/lib/media-centarr/current/`, so new installs don't require editing the unit.
 
+### Desktop session integration
+
+The shipped unit declares `Wants=graphical-session.target` and `After=graphical-session.target`, plus a best-effort `ExecStartPre=` that runs `systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_SESSION_TYPE` before launch. This is what lets mpv open a fullscreen window when playback starts.
+
+- On desktops that emit `graphical-session.target` (most compositors and DEs), the service starts after the GUI is up and inherits the display vars cleanly.
+- On headless boxes (no compositor, terminal-only servers) the service still starts — `Wants=` is soft and the `ExecStartPre=` is best-effort. Playback simply isn't available.
+- If you upgraded from a pre-display-env install and the running service was started before login, restart it once to pick up the new behavior:
+  ```
+  systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_SESSION_TYPE
+  systemctl --user restart media-centarr
+  ```
+  Future installs and reboots don't need this — the new unit handles it.
+
 ## Remote shell (release)
 
 To attach an IEx REPL to the running release:
