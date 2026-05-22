@@ -97,6 +97,17 @@ The enable/disable toggle for the pipeline lives under **Services**, not here.
 - **Socket directory** — where mpv IPC sockets live (default `/tmp`).
 - **Socket timeout** — how long to wait for mpv to open its IPC socket on launch (default 5000 ms).
 
+#### Language & Subtitles
+
+The policy that picks audio and subtitle tracks automatically at playback. See **[Playback → Language & subtitle preferences](Playback#language--subtitle-preferences)** for how it behaves and how per-entity overrides work.
+
+- **Languages I understand** — comma-separated language codes (e.g. `eng, spa`), most-preferred first. Drives audio selection and the subtitle fallback.
+- **Audio preference** — which audio track to prefer: *original-first* (the work's original language), *understood-first* (a language you understand), or *no preference*.
+- **Subtitles** — when to show subtitles: *only when the audio isn't a language you understand* (the default), *always*, or *never*.
+- **Forced subtitles** — whether to also pull in "forced" subtitles (the burned-in-style captions for foreign lines when the rest of the audio is understood).
+
+This policy is stored in the database, so it applies the moment you save it — no restart. Individual shows and movies can override it; see Playback.
+
 ### Release Tracking
 
 - **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 24).
