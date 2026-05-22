@@ -27,7 +27,7 @@ Media Centarr also figures out *which tracks* to play. A per-install **policy** 
 
 **Per-entity overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centarr remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
 
-A remembered override shows up in the show or movie's detail view: open **More info** and look for the **Remembered tracks** line (for example *"jpn audio · eng subtitles"*). Press **Reset to default** there to forget it and go back to following your policy.
+A remembered override shows up in the show or movie's detail view: open **More info** and look for the **Remembered tracks** line (for example *"Japanese audio · English subtitles"*). Press **Reset to default** there to forget it and go back to following your policy.
 
 ## Resume
 
