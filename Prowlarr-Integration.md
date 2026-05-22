@@ -138,6 +138,27 @@ Saving any field in a section clears the stored test result, so you have to re-t
 - Release Tracking shows **Grab** buttons on released items.
 - `/download` shows live queue status (qBittorrent only today).
 
+## How a grab completes
+
+Every grab is tracked as a **pursuit** on the **Download** page, and Media
+Centarr follows it through the same lifecycle whether it was an automatic
+grab or one you searched for and picked yourself:
+
+1. **Searching** — looking for an acceptable release (automatic pursuits only).
+2. **Downloading** — the release is downloading in your download client.
+3. **Downloaded** — the download has finished.
+4. **In review** — the file is waiting for your approval in the [Review Queue](Review-Queue).
+5. **Landed** — the file is in your library. The pursuit completes and clears from **Active Pursuits**.
+
+A manual grab clears itself once its file lands in your library — you no
+longer have to cancel it by hand.
+
+If a pursuit downloaded but never reached your library, it shows
+**"Downloaded — not landed"** instead of completing. The usual cause is a
+duplicate: you grabbed a different release of something already in your
+library, so the import had nothing new to add. Use **Change target** to try
+a different release, or **Cancel** to drop the pursuit.
+
 ## Graceful degradation
 
 When Prowlarr (or the download client) is not configured or its test failed:

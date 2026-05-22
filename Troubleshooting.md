@@ -105,6 +105,7 @@ If you still see the failure on a machine where a desktop session is clearly run
 - **Test connection fails** — confirm the URL is reachable from the Media Centarr host (`curl -sf <url>`), and the API key / credentials are correct.
 - **Grab succeeds but download never starts** — Prowlarr → download client hop is broken. Check Prowlarr's **System → Logs**.
 - **Download completes but doesn't appear in library** — the download client's save directory isn't inside a watch directory. Fix the client's completion path.
+- **A pursuit is stuck on "Downloaded — not landed"** — the download finished but no new file reached your library, so the pursuit can't complete. Most often it's a duplicate: a different release of something you already have, so there was nothing new to import. Use **Change target** for a different release, or **Cancel** to clear it. (Manual grabs that *do* land now clear from Active Pursuits automatically.)
 
 See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Download-Clients)**.
 
