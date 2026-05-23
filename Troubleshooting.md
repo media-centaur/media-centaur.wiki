@@ -60,6 +60,12 @@ sudo sysctl fs.inotify.max_user_watches=524288
 
 Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf`.
 
+### Files were detected but never showed up in the library *or* the Review Queue
+
+If a file was added while the TMDB metadata service was briefly unreachable, older versions could detect the file but then quietly drop it — so it landed in neither your library nor the Review Queue. A related bug could record a single TV season twice, which blocked every episode of that show from importing.
+
+Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Services** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
+
 ## TMDB isn't matching / metadata is wrong
 
 - Confirm the API key in **Settings → TMDB**; the **Test connection** button is honest.
