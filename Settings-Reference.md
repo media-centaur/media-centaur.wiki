@@ -12,7 +12,7 @@ The Settings page is organised into three groups in the sidebar:
 
 - **System** — version, update check, database, service control.
 - **General** — Services, Preferences, Controls.
-- **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Release Tracking.
+- **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Language, Release Tracking.
 - **Infrastructure** — Danger Zone.
 
 Open each section by clicking the corresponding sidebar entry. The URL updates with `?section=<id>` so you can link directly to any tab (e.g. `/settings?section=system`).
@@ -97,16 +97,18 @@ The enable/disable toggle for the pipeline lives under **Services**, not here.
 - **Socket directory** — where mpv IPC sockets live (default `/tmp`).
 - **Socket timeout** — how long to wait for mpv to open its IPC socket on launch (default 5000 ms).
 
-#### Language & Subtitles
+### Language
 
 The policy that picks audio and subtitle tracks automatically at playback. See **[Playback → Language & subtitle preferences](Playback#language--subtitle-preferences)** for how it behaves and how per-entity overrides work.
 
-- **Languages I understand** — comma-separated language codes (e.g. `eng, spa`), most-preferred first. Drives audio selection and the subtitle fallback.
-- **Audio preference** — which audio track to prefer: *original-first* (the work's original language), *understood-first* (a language you understand), or *no preference*.
-- **Subtitles** — when to show subtitles: *only when the audio isn't a language you understand* (the default), *always*, or *never*.
-- **Forced subtitles** — whether to also pull in "forced" subtitles (the burned-in-style captions for foreign lines when the rest of the audio is understood).
+- **Languages you understand** — a searchable, ordered list of the languages you can follow without subtitles, most-preferred first. Type a name (or code) and pick it to add a chip; reorder with the up/down arrows; remove with ×. This list **saves as you edit** — there's no Save button for it. It drives audio selection and the subtitle-language fallback.
+- **Audio preference** — which audio track to prefer: *original language first* (subtitles do the work), *my languages first* (prefer dubs in a language you understand), or *no preference*.
+- **Show subtitles** — *only when you don't understand the audio* (the default), *always*, or *never*.
+- **Subtitle language** — pick subtitles in *one of your languages*, or *match the audio* (handy for language learning).
+- **Subtitle style** — *standard*, or *prefer SDH* (deaf / hard-of-hearing tracks when present).
+- **Forced subtitles** — whether to also pull in "forced" subtitles for foreign-dialog scenes when the rest of the audio is understood: *fill gaps* (default), *always*, or *never*.
 
-This policy is stored in the database, so it applies the moment you save it — no restart. Individual shows and movies can override it; see Playback.
+The audio/subtitle preferences save with their **Save** button; the language list saves instantly. Everything is stored in the database and applies the moment you save — no restart. Individual shows and movies can override this policy; see Playback.
 
 ### Release Tracking
 
