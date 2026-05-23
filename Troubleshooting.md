@@ -4,44 +4,44 @@ The Console drawer (press `` ` `` backtick from any page) is your first stop —
 
 ## Reset by re-running the installer
 
-The installer is idempotent and is the most reliable fix for anything that touches the install itself — a stuck in-app update, a half-applied release, a missing or corrupted file under `~/.local/lib/media-centarr/`, or "the version number isn't what I expect." Your config (`~/.config/media-centarr/`), data (`~/.local/share/media-centarr/`), and cache (`~/.cache/media-centarr/`) live elsewhere and are preserved across reinstalls.
+The installer is idempotent and is the most reliable fix for anything that touches the install itself — a stuck in-app update, a half-applied release, a missing or corrupted file under `~/.local/lib/media-centaur/`, or "the version number isn't what I expect." Your config (`~/.config/media-centaur/`), data (`~/.local/share/media-centaur/`), and cache (`~/.cache/media-centaur/`) live elsewhere and are preserved across reinstalls.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh
 ```
 
 If you'd rather not pipe `curl` to a shell, the bundled installer that ships in every release does the same job:
 
 ```sh
 # Update to the latest tag using the installer already on disk.
-~/.local/lib/media-centarr/current/bin/media-centarr-install --update
+~/.local/lib/media-centaur/current/bin/media-centaur-install --update
 
 # Force a reinstall of the current latest tag (useful after a half-applied update).
-~/.local/lib/media-centarr/current/bin/media-centarr-install --update --force
+~/.local/lib/media-centaur/current/bin/media-centaur-install --update --force
 ```
 
 If the service is stuck rather than the install, a restart often clears it without touching anything on disk:
 
 ```sh
-systemctl --user restart media-centarr.service
+systemctl --user restart media-centaur.service
 ```
 
-The atomic install layout keeps the previous release's tree at `~/.local/lib/media-centarr/releases/<old>/`, so a manual rollback is always available if a new release misbehaves.
+The atomic install layout keeps the previous release's tree at `~/.local/lib/media-centaur/releases/<old>/`, so a manual rollback is always available if a new release misbehaves.
 
 ## The service won't start
 
 Check status and logs:
 
 ```sh
-systemctl --user status media-centarr.service
-journalctl --user -u media-centarr.service -n 100 --no-pager
+systemctl --user status media-centaur.service
+journalctl --user -u media-centaur.service -n 100 --no-pager
 ```
 
 Common causes:
 
-- **`Port already in use`** — another service is on the configured port (default 2160). Stop it, or change `port` in `~/.config/media-centarr/media-centarr.toml` and restart.
-- **`No such file or directory: ~/.config/media-centarr/media-centarr.toml`** — config wasn't seeded. Copy the default: `cp ~/.local/lib/media-centarr/current/share/defaults/media-centarr.toml ~/.config/media-centarr/media-centarr.toml`.
-- **`SECRET_KEY_BASE not set`** — regenerate it: `mix phx.gen.secret` → paste into `~/.config/media-centarr/secrets.env`.
+- **`Port already in use`** — another service is on the configured port (default 2160). Stop it, or change `port` in `~/.config/media-centaur/media-centaur.toml` and restart.
+- **`No such file or directory: ~/.config/media-centaur/media-centaur.toml`** — config wasn't seeded. Copy the default: `cp ~/.local/lib/media-centaur/current/share/defaults/media-centaur.toml ~/.config/media-centaur/media-centaur.toml`.
+- **`SECRET_KEY_BASE not set`** — regenerate it: `mix phx.gen.secret` → paste into `~/.config/media-centaur/secrets.env`.
 
 ## The Watcher isn't detecting my files
 
@@ -71,25 +71,25 @@ Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf
 
 - Confirm mpv is installed: `mpv --version`.
 - Check the path in **Settings → Playback → mpv path** — it should be the absolute path printed by `which mpv` (usually `/usr/bin/mpv`).
-- Check socket permissions: `ls -la /tmp/media-centarr-*.sock` — the user running the service must be able to write `/tmp`.
+- Check socket permissions: `ls -la /tmp/media-centaur-*.sock` — the user running the service must be able to write `/tmp`.
 - Filter the Console to `:playback` and play the problem file; the launch errors surface there.
 
 ### "mpv exited before playback started" — no window appeared
 
-This usually means Media Centarr was started **before** your desktop session was ready, so the service has no `WAYLAND_DISPLAY` / `DISPLAY` environment variable to hand to mpv. mpv has nowhere to draw, exits with status 1, and (because it runs without a terminal) leaves no error message of its own.
+This usually means Media Centaur was started **before** your desktop session was ready, so the service has no `WAYLAND_DISPLAY` / `DISPLAY` environment variable to hand to mpv. mpv has nowhere to draw, exits with status 1, and (because it runs without a terminal) leaves no error message of its own.
 
-Media Centarr now tries to recover automatically by scanning `$XDG_RUNTIME_DIR` for a Wayland socket and `/tmp/.X11-unix` for an X11 socket. If neither is reachable it refuses to launch and the UI surfaces "Media Centarr can't reach your desktop. Restart it after signing in." instead of the silent failure.
+Media Centaur now tries to recover automatically by scanning `$XDG_RUNTIME_DIR` for a Wayland socket and `/tmp/.X11-unix` for an X11 socket. If neither is reachable it refuses to launch and the UI surfaces "Media Centaur can't reach your desktop. Restart it after signing in." instead of the silent failure.
 
 If you still see the failure on a machine where a desktop session is clearly running:
 
 1. From a desktop terminal, push your session env into systemd-user and restart:
    ```
    systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_SESSION_TYPE
-   systemctl --user restart media-centarr
+   systemctl --user restart media-centaur
    ```
 2. Verify the running service sees them — read its environment directly:
    ```
-   tr '\0' '\n' < /proc/$(systemctl --user show -p MainPID --value media-centarr)/environ | grep -E '^(WAYLAND_DISPLAY|DISPLAY|XDG_RUNTIME_DIR|XDG_SESSION_TYPE)='
+   tr '\0' '\n' < /proc/$(systemctl --user show -p MainPID --value media-centaur)/environ | grep -E '^(WAYLAND_DISPLAY|DISPLAY|XDG_RUNTIME_DIR|XDG_SESSION_TYPE)='
    ```
    If `WAYLAND_DISPLAY` and `DISPLAY` are absent from the output, repeat step 1.
 
@@ -102,7 +102,7 @@ If you still see the failure on a machine where a desktop session is clearly run
 ## Acquisition (Prowlarr / Download client) not working
 
 - **No Download link in the sidebar** — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
-- **Test connection fails** — confirm the URL is reachable from the Media Centarr host (`curl -sf <url>`), and the API key / credentials are correct.
+- **Test connection fails** — confirm the URL is reachable from the Media Centaur host (`curl -sf <url>`), and the API key / credentials are correct.
 - **Grab succeeds but download never starts** — Prowlarr → download client hop is broken. Check Prowlarr's **System → Logs**.
 - **Download completes but doesn't appear in library** — the download client's save directory isn't inside a watch directory. Fix the client's completion path.
 - **A pursuit is stuck on "Downloaded — not landed"** — the download finished but no new file reached your library, so the pursuit can't complete. Most often it's a duplicate: a different release of something you already have, so there was nothing new to import. Use **Change target** for a different release, or **Cancel** to clear it. (Manual grabs that *do* land now clear from Active Pursuits automatically.)
@@ -121,12 +121,12 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 
 ## Still stuck?
 
-[Open an issue](https://github.com/media-centarr/media-centarr/issues/new) with:
+[Open an issue](https://github.com/media-centaur/media-centaur/issues/new) with:
 
 - What you expected.
 - What actually happened.
 - The last ~50 Console entries (Console drawer → menu → export).
-- `journalctl --user -u media-centarr.service -n 200 --no-pager` output (scrub for anything sensitive before sharing).
+- `journalctl --user -u media-centaur.service -n 200 --no-pager` output (scrub for anything sensitive before sharing).
 
 Reports help the project.
 
@@ -136,4 +136,4 @@ When something's going wrong, the **Status** page (⚙ Status in the nav) shows 
 
 A modal pops up showing the exact payload that will be sent as a GitHub issue. The payload is automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients). **Please review it before confirming** — private file titles or usernames inside error messages are not auto-scrubbed.
 
-On confirm, a new browser tab opens on the Media Centarr GitHub repo pre-filled with the title and body. You can still edit the issue or back out before submitting.
+On confirm, a new browser tab opens on the Media Centaur GitHub repo pre-filled with the title and body. You can still edit the issue or back out before submitting.

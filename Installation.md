@@ -1,13 +1,13 @@
 # Installation
 
-Media Centarr ships as a self-contained Linux release. Erlang/Elixir are bundled — you do not need to install them yourself.
+Media Centaur ships as a self-contained Linux release. Erlang/Elixir are bundled — you do not need to install them yourself.
 
-**Supported platform:** Linux x86_64 with glibc. musl (Alpine), aarch64, macOS, and Windows are not supported by the official build. To run on those, build from source (see the [repository README](https://github.com/media-centarr/media-centarr#for-contributors)).
+**Supported platform:** Linux x86_64 with glibc. musl (Alpine), aarch64, macOS, and Windows are not supported by the official build. To run on those, build from source (see the [repository README](https://github.com/media-centaur/media-centaur#for-contributors)).
 
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh
 ```
 
 The bootstrap script:
@@ -20,12 +20,12 @@ The bootstrap script:
 
 The bundled installer then:
 
-1. Stages the release at `~/.local/lib/media-centarr/releases/<version>/`.
-2. Seeds `~/.config/media-centarr/media-centarr.toml` (only on first install — never overwrites your edits).
-3. Generates `~/.config/media-centarr/secrets.env` with a random `SECRET_KEY_BASE` (only on first install — `chmod 0600`).
-4. Installs the systemd user unit at `~/.config/systemd/user/media-centarr.service`.
+1. Stages the release at `~/.local/lib/media-centaur/releases/<version>/`.
+2. Seeds `~/.config/media-centaur/media-centaur.toml` (only on first install — never overwrites your edits).
+3. Generates `~/.config/media-centaur/secrets.env` with a random `SECRET_KEY_BASE` (only on first install — `chmod 0600`).
+4. Installs the systemd user unit at `~/.config/systemd/user/media-centaur.service`.
 5. Runs database migrations against the new release.
-6. Atomically flips `~/.local/lib/media-centarr/current` to point at the new version.
+6. Atomically flips `~/.local/lib/media-centaur/current` to point at the new version.
 7. Restarts the service if it was already running.
 
 If migrations fail at step 5, the symlink does **not** flip. The previous install (if any) keeps serving — the new release directory is left behind for inspection.
@@ -33,7 +33,7 @@ If migrations fail at step 5, the symlink does **not** flip. The previous instal
 After a first-time install, enable and start the service:
 
 ```sh
-systemctl --user enable --now media-centarr.service
+systemctl --user enable --now media-centaur.service
 ```
 
 The service listens on `http://127.0.0.1:2160`.
@@ -42,7 +42,7 @@ Next: **[First Run](First-Run)**.
 
 ## System packages
 
-Media Centarr relies on three tools being installed at the OS level:
+Media Centaur relies on three tools being installed at the OS level:
 
 | Tool | Purpose |
 |---|---|
@@ -50,7 +50,7 @@ Media Centarr relies on three tools being installed at the OS level:
 | **mpv** | Video playback |
 | **inotify-tools** | File-system watching |
 
-Install them before running Media Centarr:
+Install them before running Media Centaur:
 
 - **Arch:** `sudo pacman -S sqlite mpv inotify-tools`
 - **Debian/Ubuntu:** `sudo apt install sqlite3 mpv inotify-tools`
@@ -60,12 +60,12 @@ You'll also need a free [TMDB API key](https://www.themoviedb.org/settings/api) 
 
 ## Update
 
-The easiest way to update is **from inside the app**: open **Settings → System → Update now**. Media Centarr downloads and verifies the new release, runs migrations, and restarts the service for you. This is the recommended path.
+The easiest way to update is **from inside the app**: open **Settings → System → Update now**. Media Centaur downloads and verifies the new release, runs migrations, and restarts the service for you. This is the recommended path.
 
 Equivalent from the command line:
 
 ```sh
-~/.local/lib/media-centarr/current/bin/media-centarr-install --update
+~/.local/lib/media-centaur/current/bin/media-centaur-install --update
 ```
 
 This resolves the latest release tag, downloads it, verifies the checksum, and runs the same atomic install flow as a fresh install.
@@ -75,51 +75,51 @@ There is no auto-update — you control when updates happen.
 To install a specific version instead of latest, re-run the bootstrap with `--version`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/media-centarr/media-centarr/main/installer/install.sh | sh -s -- --version v0.21.0
+curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh -s -- --version v0.21.0
 ```
 
 ## Uninstall
 
 ```sh
-~/.local/lib/media-centarr/current/bin/media-centarr-install --uninstall
+~/.local/lib/media-centaur/current/bin/media-centaur-install --uninstall
 ```
 
 This stops and disables the systemd unit, removes the install directory, and removes the unit file.
 
 **Config and data are preserved:**
 
-- `~/.config/media-centarr/`
-- `~/.local/share/media-centarr/` (database, downloaded images)
+- `~/.config/media-centaur/`
+- `~/.local/share/media-centaur/` (database, downloaded images)
 
 Delete those by hand if you want a full wipe.
 
 ## Directory layout
 
 ```
-~/.local/lib/media-centarr/
+~/.local/lib/media-centaur/
     releases/
         0.20.2/
-            bin/media_centarr
-            bin/media-centarr-install
-            share/systemd/media-centarr.service
-            share/defaults/media-centarr.toml
+            bin/media_centaur
+            bin/media-centaur-install
+            share/systemd/media-centaur.service
+            share/defaults/media-centaur.toml
             erts-15.x/, lib/, releases/
         0.21.0/
             ...
     current -> releases/0.21.0
-~/.config/media-centarr/
-    media-centarr.toml
+~/.config/media-centaur/
+    media-centaur.toml
     secrets.env
 ~/.config/systemd/user/
-    media-centarr.service   (pinned to current/, never edited per-version)
-~/.local/share/media-centarr/
+    media-centaur.service   (pinned to current/, never edited per-version)
+~/.local/share/media-centaur/
     database, image cache, persistent state
 ```
 
-The systemd unit references `current/bin/media_centarr`, so version flips never require editing the unit. Old release directories under `releases/` are kept until you remove them by hand — useful for rolling back by changing the symlink:
+The systemd unit references `current/bin/media_centaur`, so version flips never require editing the unit. Old release directories under `releases/` are kept until you remove them by hand — useful for rolling back by changing the symlink:
 
 ```sh
-ln -sfn releases/0.20.2 ~/.local/lib/media-centarr/current.new
-mv -Tf ~/.local/lib/media-centarr/current.new ~/.local/lib/media-centarr/current
-systemctl --user restart media-centarr.service
+ln -sfn releases/0.20.2 ~/.local/lib/media-centaur/current.new
+mv -Tf ~/.local/lib/media-centaur/current.new ~/.local/lib/media-centaur/current
+systemctl --user restart media-centaur.service
 ```

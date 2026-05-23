@@ -1,8 +1,8 @@
 # Keyboard & Gamepad
 
-Media Centarr's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
+Media Centaur's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
 
-[![Keyboard focus ring](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/keyboard-focus.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/keyboard-focus.png)
+[![Keyboard focus ring](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/keyboard-focus.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/keyboard-focus.png)
 
 ## Customizing bindings
 
@@ -22,9 +22,9 @@ Gamepad glyphs (A/B/X/Y vs ✕/○/□/△) are display-only — toggle between 
 
 ## Universal remotes count as keyboards
 
-Most universal remotes can send keyboard events to the PC, either natively over Bluetooth (e.g. a Harmony paired as a Bluetooth keyboard) or via a receiver like [Flirc USB](https://flirc.tv/), which translates IR button presses into standard keystrokes. Anything that arrives as a keyboard event — from a $15 Flirc dongle to a $200 Harmony setup — drives Media Centarr exactly the same way as a keyboard plugged into the USB port.
+Most universal remotes can send keyboard events to the PC, either natively over Bluetooth (e.g. a Harmony paired as a Bluetooth keyboard) or via a receiver like [Flirc USB](https://flirc.tv/), which translates IR button presses into standard keystrokes. Anything that arrives as a keyboard event — from a $15 Flirc dongle to a $200 Harmony setup — drives Media Centaur exactly the same way as a keyboard plugged into the USB port.
 
-In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Esc, Backspace, `p`, `[`, `]`, `` ` ``, etc.), and never touch the machine running Media Centarr.
+In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Esc, Backspace, `p`, `[`, `]`, `` ` ``, etc.), and never touch the machine running Media Centaur.
 
 ## In the browser UI
 
@@ -62,7 +62,7 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ## In mpv (during playback)
 
-These come from the stock mpv configuration plus a small couch-mode layer shipped by Media Centarr.
+These come from the stock mpv configuration plus a small couch-mode layer shipped by Media Centaur.
 
 ### Playback
 

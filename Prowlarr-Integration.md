@@ -1,33 +1,33 @@
 # Prowlarr Integration
 
-[Prowlarr](https://prowlarr.com/) is an indexer aggregator that connects search sources (torrent / usenet indexers) to your download client. Media Centarr integrates with Prowlarr to add manual search, automated acquisition, and release-grab buttons to the UI.
+[Prowlarr](https://prowlarr.com/) is an indexer aggregator that connects search sources (torrent / usenet indexers) to your download client. Media Centaur integrates with Prowlarr to add manual search, automated acquisition, and release-grab buttons to the UI.
 
-**Prowlarr is entirely optional** — Media Centarr is a full library manager without it. If you don't need to search or download, skip this page.
+**Prowlarr is entirely optional** — Media Centaur is a full library manager without it. If you don't need to search or download, skip this page.
 
-[![Prowlarr settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-prowlarr.png)
+[![Prowlarr settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-prowlarr.png)
 
 ## Architecture
 
 ```
-Media Centarr  →  Prowlarr  →  Download client  →  watch directory  →  Media Centarr
+Media Centaur  →  Prowlarr  →  Download client  →  watch directory  →  Media Centaur
   (search)       (indexers)   (qBit/Deluge/etc)   (Watcher picks up)
 ```
 
-The critical link: **your download client must save completed downloads to a directory that Media Centarr is watching.** Otherwise the file downloads but never reaches the library.
+The critical link: **your download client must save completed downloads to a directory that Media Centaur is watching.** Otherwise the file downloads but never reaches the library.
 
 ## What you unlock
 
 - **Release-tracking grab buttons** — tracked shows and movies expose a **Grab** button on each available release, sending the chosen result through Prowlarr to your download client.
-- **Download queue view** — if you're using qBittorrent, Media Centarr's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
+- **Download queue view** — if you're using qBittorrent, Media Centaur's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
 ## Quickest start: prowlarr-stack
 
-If you don't already run a Prowlarr stack, the supported way to get one is the dedicated **[media-centarr/prowlarr-stack](https://github.com/media-centarr/prowlarr-stack)** repo. It's a one-command installer for **Prowlarr + qBittorrent + FlareSolverr + a VPN gateway** (gluetun), wired together so search and Cloudflare-bypass traffic runs through your VPN while qBittorrent downloads run at full ISP speed.
+If you don't already run a Prowlarr stack, the supported way to get one is the dedicated **[media-centaur/prowlarr-stack](https://github.com/media-centaur/prowlarr-stack)** repo. It's a one-command installer for **Prowlarr + qBittorrent + FlareSolverr + a VPN gateway** (gluetun), wired together so search and Cloudflare-bypass traffic runs through your VPN while qBittorrent downloads run at full ISP speed.
 
 **One-liner install:**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/media-centarr/prowlarr-stack/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/media-centaur/prowlarr-stack/main/install.sh | sh
 ```
 
 The installer downloads the latest release, verifies its SHA256, extracts to `~/prowlarr-stack`, and runs an interactive setup that asks for your VPN provider and credentials, picks LAN-reachable ports, brings the stack up, and verifies VPN isolation before exiting.
@@ -40,9 +40,9 @@ When it finishes:
 
 To update later: `~/prowlarr-stack/update`. To remove cleanly: `~/prowlarr-stack/uninstall`. To re-run setup (e.g. rotate VPN credentials): `./setup --reconfigure && ./scripts/restart`.
 
-After the stack is up, jump straight to [Configure Media Centarr](#configure-media-centarr) below — the stack pre-registers qBittorrent inside Prowlarr, so you only need to plug Prowlarr's URL + API key into Media Centarr.
+After the stack is up, jump straight to [Configure Media Centaur](#configure-media-centaur) below — the stack pre-registers qBittorrent inside Prowlarr, so you only need to plug Prowlarr's URL + API key into Media Centaur.
 
-> **Older "contrib stack" reference:** earlier versions of this wiki pointed at `media-centarr/contrib`'s `prowlarr-stack/` template. That template has been removed; **prowlarr-stack** is its successor and supersedes it on every dimension (signed releases, VPN routing, kill-switch, install/update/uninstall lifecycle, manifest tracking).
+> **Older "contrib stack" reference:** earlier versions of this wiki pointed at `media-centaur/contrib`'s `prowlarr-stack/` template. That template has been removed; **prowlarr-stack** is its successor and supersedes it on every dimension (signed releases, VPN routing, kill-switch, install/update/uninstall lifecycle, manifest tracking).
 
 Prefer rolling your own? Keep reading.
 
@@ -87,17 +87,17 @@ Prowlarr publishes packages for major Linux distributions. See [prowlarr.com](ht
 
 For best 4K coverage, add indexers that carry remux and UHD releases.
 
-For a deeper guide — picking a sensible set, why "more isn't better," diagnosing slow searches, and which indexers to disable when the stack feels sluggish — see **[Indexer setup & optimization](https://github.com/media-centarr/prowlarr-stack/blob/main/docs/indexers.md)** in the prowlarr-stack repo. It applies whether or not you're using that stack.
+For a deeper guide — picking a sensible set, why "more isn't better," diagnosing slow searches, and which indexers to disable when the stack feels sluggish — see **[Indexer setup & optimization](https://github.com/media-centaur/prowlarr-stack/blob/main/docs/indexers.md)** in the prowlarr-stack repo. It applies whether or not you're using that stack.
 
 ### 2. Add a download client
 
 **Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
 
-> If you used the [prowlarr-stack](https://github.com/media-centarr/prowlarr-stack) installer, qBittorrent is already registered in Prowlarr — skip this step.
+> If you used the [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) installer, qBittorrent is already registered in Prowlarr — skip this step.
 
 ### 3. Set the completion directory
 
-In your download client, set the completed-download location to a directory Media Centarr is watching. For example:
+In your download client, set the completed-download location to a directory Media Centaur is watching. For example:
 
 ```
 /mnt/media/
@@ -114,7 +114,7 @@ In your download client, set the completed-download location to a directory Medi
 
 In Prowlarr, click the search icon next to any indexer to confirm it returns results. Then click the download icon on a result to confirm the grab routes to your client and the file lands in the completion directory.
 
-## Configure Media Centarr
+## Configure Media Centaur
 
 Open **Settings → Acquisition** in the UI and, in the **Prowlarr** subform, enter:
 
@@ -141,7 +141,7 @@ Saving any field in a section clears the stored test result, so you have to re-t
 ## How a grab completes
 
 Every grab is tracked as a **pursuit** on the **Download** page, and Media
-Centarr follows it through the same lifecycle whether it was an automatic
+Centaur follows it through the same lifecycle whether it was an automatic
 grab or one you searched for and picked yourself:
 
 1. **Searching** — looking for an acceptable release (automatic pursuits only).
@@ -174,7 +174,7 @@ No warnings — acquisition is simply inactive.
 - **Search returns no results** — verify at least one indexer is configured and returns results inside Prowlarr itself.
 - **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
 - **Download completes but doesn't appear in library** — the completion directory isn't inside a watch directory. Fix the download client's save path.
-- **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centarr host.
+- **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centaur host.
 - **prowlarr-stack: VPN-isolation check failed** — `docker logs gluetun` will tell you why; usually a wrong VPN credential. Re-run `./setup --reconfigure` to enter new values.
 
 More: [Troubleshooting](Troubleshooting).

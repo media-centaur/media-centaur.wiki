@@ -1,18 +1,18 @@
 # Adding Your Library
 
-Media Centarr watches directories you point it at. It never moves, renames, or modifies your files — only reads them and stores metadata in its own database.
+Media Centaur watches directories you point it at. It never moves, renames, or modifies your files — only reads them and stores metadata in its own database.
 
-[![Library settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-library.png)
+[![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
 ## Where to add watch directories
 
 Watch directories are managed in **Settings → Library → Watch Directories**. Click **Add directory** to open the dialog, type or paste the path, and save. The new directory is picked up immediately — no restart required.
 
-You can also set an optional **display name** (shown in the UI instead of the raw path) and a custom **images directory** (where artwork is cached; defaults to `{dir}/.media-centarr/images`).
+You can also set an optional **display name** (shown in the UI instead of the raw path) and a custom **images directory** (where artwork is cached; defaults to `{dir}/.media-centaur/images`).
 
 ## What a watch directory should contain
 
-Any folder structure works — Media Centarr figures out what's a movie vs. a TV show from filenames:
+Any folder structure works — Media Centaur figures out what's a movie vs. a TV show from filenames:
 
 ```
 /mnt/media/Movies/
@@ -35,7 +35,7 @@ Common candidates: incomplete-download directories, personal videos, behind-the-
 
 ## Removable and network drives
 
-Watch directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centarr keeps the library entries for the **File absence TTL** you've configured in Settings → Library (default 30 days). Re-plug the drive within that window and everything resumes — no re-scraping needed.
+Watch directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centaur keeps the library entries for the **File absence TTL** you've configured in Settings → Library (default 30 days). Re-plug the drive within that window and everything resumes — no re-scraping needed.
 
 Files that are explicitly deleted are removed from the library immediately regardless of this TTL.
 

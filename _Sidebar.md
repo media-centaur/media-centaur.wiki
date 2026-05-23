@@ -1,10 +1,10 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo-light.png">
-    <img src="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo.png" alt="Media Centarr" width="80">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/media-centaur/media-centaur/main/priv/static/images/centaur-logo-light.png">
+    <img src="https://raw.githubusercontent.com/media-centaur/media-centaur/main/priv/static/images/centaur-logo.png" alt="Media Centaur" width="80">
   </picture>
   <br>
-  <strong>Media Centarr</strong>
+  <strong>Media Centaur</strong>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 - [First Run](First-Run)
 - [Adding Your Library](Adding-Your-Library)
 
-### Using Media Centarr
+### Using Media Centaur
 
 - [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
@@ -44,4 +44,4 @@
 
 ---
 
-[GitHub](https://github.com/media-centarr/media-centarr) · [Website](https://media-centarr.github.io/media-centarr/) · [Issues](https://github.com/media-centarr/media-centarr/issues)
+[GitHub](https://github.com/media-centaur/media-centaur) · [Website](https://media-centaur.github.io/media-centaur/) · [Issues](https://github.com/media-centaur/media-centaur/issues)

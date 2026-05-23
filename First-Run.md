@@ -4,12 +4,12 @@ Once [Installation](Installation) is complete, you have a service listening on `
 
 ## Setup Tour
 
-Open the listed URL and Media Centarr will redirect you to a guided **Setup Tour** at `/setup`. The tour is eight pages long: a welcome screen, six configuration steps, and a final summary.
+Open the listed URL and Media Centaur will redirect you to a guided **Setup Tour** at `/setup`. The tour is eight pages long: a welcome screen, six configuration steps, and a final summary.
 
 1. **Welcome** — short intro describing what the tour will cover and what's optional.
 2. **Watch directories** — where your video files live.
 3. **TMDB** — your API key (used for metadata, posters, and release tracking).
-4. **mpv** — the media player Media Centarr launches when you press Play.
+4. **mpv** — the media player Media Centaur launches when you press Play.
 5. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
 6. **Prowlarr** *(optional)* — indexer aggregator for in-app search.
 7. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
@@ -33,7 +33,7 @@ Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themov
 
 See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 
-## 3. Tell Media Centarr where your videos live
+## 3. Tell Media Centaur where your videos live
 
 Go to **Settings → Library → Watch Directories** and click **Add directory**. Type or paste the path to your video folder (e.g. `/mnt/media/Movies`) and save. Repeat for each top-level directory you want watched. Changes take effect immediately — no restart required.
 
@@ -47,7 +47,7 @@ Give it a minute. Library cards will start to appear in real time as the Pipelin
 
 ## 5. (Optional) Configure Prowlarr
 
-If you want Media Centarr to search and grab downloads too, see **[Prowlarr Integration](Prowlarr-Integration)**. Entirely optional — skip it if you only need library management.
+If you want Media Centaur to search and grab downloads too, see **[Prowlarr Integration](Prowlarr-Integration)**. Entirely optional — skip it if you only need library management.
 
 ## What happens in the background
 
@@ -59,7 +59,7 @@ As the Watcher finds files, the Pipeline processes each one through these stages
 4. **Auto-approve or review** — high-confidence matches (≥ 0.85) go straight to your library; lower-confidence matches wait in the [Review Queue](Review-Queue).
 5. **Fetch artwork** — poster, backdrop, logo, thumbnail.
 
-Your files are never moved, renamed, or modified. Media Centarr only reads them.
+Your files are never moved, renamed, or modified. Media Centaur only reads them.
 
 ## Troubleshooting
 

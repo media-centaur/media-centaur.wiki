@@ -1,8 +1,8 @@
 # Watch History
 
-The Watch History page (`/history`) is a chronological record of everything you've watched in Media Centarr — every play, pause, completion, and resume. It's open it from the **Status** page, or navigate directly to `/history`.
+The Watch History page (`/history`) is a chronological record of everything you've watched in Media Centaur — every play, pause, completion, and resume. It's open it from the **Status** page, or navigate directly to `/history`.
 
-[![Watch history — stats and heatmap](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/history-heatmap.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/history-heatmap.png)
+[![Watch history — stats and heatmap](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/history-heatmap.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/history-heatmap.png)
 
 ## What you'll see
 

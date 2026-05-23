@@ -1,8 +1,8 @@
 # Settings Reference
 
-Most of Media Centarr is configured inside the app on the **Settings** page. Changes apply immediately and persist to the SQLite database — no restart needed.
+Most of Media Centaur is configured inside the app on the **Settings** page. Changes apply immediately and persist to the SQLite database — no restart needed.
 
-[![Settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-overview.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-overview.png)
+[![Settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-overview.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-overview.png)
 
 > The only settings that still live in the TOML file are `port` and `database_path` — the two keys needed before the database opens. Everything else is here. See [Configuration File](Configuration-File).
 
@@ -45,16 +45,16 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 ### Library
 
-[![Library settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-library.png)
+[![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
-- **Watch Directories** — directories Media Centarr monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
+- **Watch Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
 - **Excluded Directories** — paths (and their subtrees) inside a watch directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
 
 ### TMDB
 
-[![TMDB settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-tmdb.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-tmdb.png)
+[![TMDB settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-tmdb.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-tmdb.png)
 
 - **API Key** — paste your key here. Get one at [themoviedb.org](https://www.themoviedb.org/settings/api). See [TMDB API Key](TMDB-API-Key).
 - **Test connection** — verifies reachability and the key. A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
@@ -66,7 +66,7 @@ Two subforms live under one section:
 
 **Prowlarr**
 
-[![Prowlarr settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-prowlarr.png)
+[![Prowlarr settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-prowlarr.png)
 
 - **URL** — e.g. `http://localhost:9696`.
 - **API Key** — Prowlarr → Settings → General → Security → API Key.
@@ -74,7 +74,7 @@ Two subforms live under one section:
 
 **Download Client**
 
-[![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-download-clients.png)
+[![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
 - **Type** — qBittorrent today; more drivers can be added.
 - **URL, username, password** — credentials for the queue-view integration.
@@ -129,7 +129,7 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 
 ## Settings edited outside the UI
 
-The only settings that live in `~/.config/media-centarr/media-centarr.toml` are:
+The only settings that live in `~/.config/media-centaur/media-centaur.toml` are:
 
 - `port`
 - `database_path`

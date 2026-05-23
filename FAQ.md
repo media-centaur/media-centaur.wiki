@@ -1,6 +1,6 @@
 # FAQ
 
-## What is Media Centarr?
+## What is Media Centaur?
 
 A self-hosted Linux media centre — one application that does library management (scanning your video directories, identifying titles via TMDB, downloading artwork, tracking watch progress) and playback (driving mpv on the local machine via a real-time browser UI). Optionally, it also does acquisition via Prowlarr.
 
@@ -8,23 +8,23 @@ One app. One SQLite database. No Docker. No transcoding server. No accounts. No 
 
 ## Why not just Plex or Jellyfin?
 
-Plex and [Jellyfin](https://jellyfin.org/) are streaming servers — they transcode video on the fly and push it to remote clients (phones, TVs, browsers, Chromecast). Media Centarr doesn't do that. It plays locally, at full fidelity, on the machine it runs on.
+Plex and [Jellyfin](https://jellyfin.org/) are streaming servers — they transcode video on the fly and push it to remote clients (phones, TVs, browsers, Chromecast). Media Centaur doesn't do that. It plays locally, at full fidelity, on the machine it runs on.
 
-If you want to watch your library from a hotel room, use Jellyfin or Plex. If you want a dedicated media centre on the couch that drives a local mpv window on a local TV — that's Media Centarr's lane.
+If you want to watch your library from a hotel room, use Jellyfin or Plex. If you want a dedicated media centre on the couch that drives a local mpv window on a local TV — that's Media Centaur's lane.
 
 ## Why no streaming?
 
-**Not a goal.** No web player for remote clients, no Chromecast / AirPlay / DLNA, no mobile app. Media Centarr plays locally on the machine it runs on. If you want a streaming server, Jellyfin and Plex exist and do it well.
+**Not a goal.** No web player for remote clients, no Chromecast / AirPlay / DLNA, no mobile app. Media Centaur plays locally on the machine it runs on. If you want a streaming server, Jellyfin and Plex exist and do it well.
 
 ## Why no transcoding?
 
-**Not a goal.** Media Centarr never re-encodes your files. It plays what's on disk, at the resolution and codec the file was authored in. If a file won't play on your hardware, fix the hardware or the file — not the library manager.
+**Not a goal.** Media Centaur never re-encodes your files. It plays what's on disk, at the resolution and codec the file was authored in. If a file won't play on your hardware, fix the hardware or the file — not the library manager.
 
-Transcoding is CPU/GPU-expensive, produces visibly worse output than the original, and only matters if you're streaming to a weaker device. Since Media Centarr doesn't stream, there's nothing to transcode for.
+Transcoding is CPU/GPU-expensive, produces visibly worse output than the original, and only matters if you're streaming to a weaker device. Since Media Centaur doesn't stream, there's nothing to transcode for.
 
 ## Why no Docker?
 
-**Not a goal.** Media Centarr is a native Linux application — install script, systemd user unit, SQLite. If you want containerised, Jellyfin and the \*ARR stack in Docker is a well-trodden path.
+**Not a goal.** Media Centaur is a native Linux application — install script, systemd user unit, SQLite. If you want containerised, Jellyfin and the \*ARR stack in Docker is a well-trodden path.
 
 For a single-user app that plays local video with mpv and watches a local filesystem, containerisation adds complexity without paying rent.
 
@@ -40,23 +40,23 @@ If you need access control for a LAN install, a reverse proxy with HTTP basic au
 
 ## Why mpv?
 
-Media Centarr hands playback off to [mpv](https://mpv.io/) instead of bundling a player or using an in-browser one. mpv is the right choice because:
+Media Centaur hands playback off to [mpv](https://mpv.io/) instead of bundling a player or using an in-browser one. mpv is the right choice because:
 
 - **World-class subtitle rendering.** libass handles every subtitle format correctly — ASS typesetting, SRT, PGS/SUP image subs, external or embedded tracks — and renders them beautifully. No other player comes close.
 - **High compatibility.** mpv plays virtually every container and codec you throw at it, at full fidelity, without "this file won't play on your device" problems.
-- **Extensible by design.** mpv exposes a Lua scripting surface and a stable JSON IPC socket, both of which Media Centarr uses. The couch overlays, progress tracking, and next-episode logic all hook into mpv rather than replacing it.
+- **Extensible by design.** mpv exposes a Lua scripting surface and a stable JSON IPC socket, both of which Media Centaur uses. The couch overlays, progress tracking, and next-episode logic all hook into mpv rather than replacing it.
 
-Reinventing any of the above is a multi-year project. Delegating to mpv is how Media Centarr stays a library manager instead of a half-baked player.
+Reinventing any of the above is a multi-year project. Delegating to mpv is how Media Centaur stays a library manager instead of a half-baked player.
 
 ## How does acquisition work?
 
 It's entirely optional and wraps [Prowlarr](https://prowlarr.com/):
 
-1. You search in Media Centarr (or Release Tracking triggers a search).
-2. Media Centarr sends a grab to Prowlarr.
+1. You search in Media Centaur (or Release Tracking triggers a search).
+2. Media Centaur sends a grab to Prowlarr.
 3. Prowlarr routes the grab to *its* configured download client.
 4. The download client downloads the file into a watch directory.
-5. Media Centarr's watcher sees the file, identifies it, and adds it to the library.
+5. Media Centaur's watcher sees the file, identifies it, and adds it to the library.
 
 See [Prowlarr Integration](Prowlarr-Integration).
 
@@ -66,18 +66,18 @@ By design. Continue Watching is the list of "things you're in the middle of," no
 
 The Library page works the other way: it only shows titles whose files are currently present, because Library is a catalogue of what's playable.
 
-## Does Media Centarr modify my files?
+## Does Media Centaur modify my files?
 
-**No.** It only reads them. No renaming, no moving, no re-encoding. Metadata lives in Media Centarr's own SQLite database; artwork lives in a `.media-centarr/images/` directory next to your video files. Your video files themselves are untouched.
+**No.** It only reads them. No renaming, no moving, no re-encoding. Metadata lives in Media Centaur's own SQLite database; artwork lives in a `.media-centaur/images/` directory next to your video files. Your video files themselves are untouched.
 
 ## What about backups?
 
-See [Backup & Restore](Backup-and-Restore). Short version: back up the SQLite database, the TOML config file (`~/.config/media-centarr/media-centarr.toml`), and the `.media-centarr/images/` directories, and you can restore to a new machine.
+See [Backup & Restore](Backup-and-Restore). Short version: back up the SQLite database, the TOML config file (`~/.config/media-centaur/media-centaur.toml`), and the `.media-centaur/images/` directories, and you can restore to a new machine.
 
 ## How do I update?
 
 ```sh
-~/.local/lib/media-centarr/current/bin/media-centarr-install --update
+~/.local/lib/media-centaur/current/bin/media-centaur-install --update
 ```
 
 There is no auto-update — you control when updates happen. See [Installation → Update](Installation#update).
@@ -85,10 +85,10 @@ There is no auto-update — you control when updates happen. See [Installation �
 ## How do I uninstall?
 
 ```sh
-~/.local/lib/media-centarr/current/bin/media-centarr-install --uninstall
+~/.local/lib/media-centaur/current/bin/media-centaur-install --uninstall
 ```
 
-Config and data are preserved unless you explicitly delete `~/.config/media-centarr/` and `~/.local/share/media-centarr/`.
+Config and data are preserved unless you explicitly delete `~/.config/media-centaur/` and `~/.local/share/media-centaur/`.
 
 ## What gets sent to GitHub when I click "Report errors"?
 

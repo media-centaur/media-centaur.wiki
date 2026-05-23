@@ -1,18 +1,18 @@
 # Download Clients
 
-Media Centarr talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on `/download`, Media Centarr needs a direct driver for that client; currently **only qBittorrent has a driver**.
+Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on `/download`, Media Centaur needs a direct driver for that client; currently **only qBittorrent has a driver**.
 
 **Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your watch directory, and the library ingests them. The only thing missing is the live queue view.
 
-[![Download client settings](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-download-clients.png)
+[![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
 Once Prowlarr and your download client are configured, the **Download** page gives you brace-expansion search syntax (`Title S01E{01-10}` fans out into ten parallel searches) and — for supported clients — a live queue of active grabs.
 
-[![Download page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/download.png)
+[![Download page](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/download.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/download.png)
 
 Searches surface results grouped by query — each expansion runs in parallel — with per-result indexer, size, seeder/leecher counts, and one-click selection before grabbing.
 
-[![Download search results](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/download-search.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/download-search.png)
+[![Download search results](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/download-search.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/download-search.png)
 
 ## Clients that work today
 
@@ -30,13 +30,13 @@ Searches surface results grouped by query — each expansion runs in parallel �
 
 ## Requesting a driver
 
-If you'd like the in-app queue view for a specific client, [open a GitHub issue](https://github.com/media-centarr/media-centarr/issues/new) mentioning:
+If you'd like the in-app queue view for a specific client, [open a GitHub issue](https://github.com/media-centaur/media-centaur/issues/new) mentioning:
 
 - Which client (and version).
 - Which credentials / host setup you have available.
 - Willingness to test a pre-release driver against your setup.
 
-The driver layer is a small, pluggable behaviour — adding a new client is a contained piece of work. Driver authorship details are in the [contributor docs](https://github.com/media-centarr/media-centarr#for-contributors).
+The driver layer is a small, pluggable behaviour — adding a new client is a contained piece of work. Driver authorship details are in the [contributor docs](https://github.com/media-centaur/media-centaur#for-contributors).
 
 ## Configuring the client inside Prowlarr
 
@@ -50,13 +50,13 @@ Each client has its own set of fields in Prowlarr's **Settings → Download Clie
 | Port | `8080` (default Web UI port) |
 | Username | your qBittorrent username |
 | Password | your qBittorrent password |
-| Category | `media-centarr` (optional, for organisation) |
+| Category | `media-centaur` (optional, for organisation) |
 
-In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centarr watch directories (Settings → Library → Watch Directories).
+In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centaur watch directories (Settings → Library → Watch Directories).
 
 #### Running qBittorrent in Docker
 
-If you don't have qBittorrent installed yet, the fastest path is the dedicated [prowlarr-stack](https://github.com/media-centarr/prowlarr-stack) repo. One `curl … | sh` brings up Prowlarr + qBittorrent + FlareSolverr + a VPN gateway, pre-registers qBittorrent with Prowlarr, and verifies VPN isolation before exiting. See the [Quickest start: prowlarr-stack](Prowlarr-Integration#quickest-start-prowlarr-stack) section of the Prowlarr Integration page.
+If you don't have qBittorrent installed yet, the fastest path is the dedicated [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) repo. One `curl … | sh` brings up Prowlarr + qBittorrent + FlareSolverr + a VPN gateway, pre-registers qBittorrent with Prowlarr, and verifies VPN isolation before exiting. See the [Quickest start: prowlarr-stack](Prowlarr-Integration#quickest-start-prowlarr-stack) section of the Prowlarr Integration page.
 
 ### Transmission
 
@@ -84,7 +84,7 @@ If you don't have qBittorrent installed yet, the fastest path is the dedicated [
 
 ## Configuring the in-app queue view (qBittorrent only)
 
-If you want the `/download` page's live queue and in-app cancel, give Media Centarr direct credentials for qBittorrent in **Settings → Acquisition**, in the **Download Client** subform:
+If you want the `/download` page's live queue and in-app cancel, give Media Centaur direct credentials for qBittorrent in **Settings → Acquisition**, in the **Download Client** subform:
 
 - **Type:** qBittorrent
 - **URL:** e.g. `http://localhost:8080`

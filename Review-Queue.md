@@ -1,8 +1,8 @@
 # Review Queue
 
-When Media Centarr can't confidently match a file to a TMDB title, it holds the file in the **Review Queue** instead of guessing. You decide what it is — or mark it as unidentifiable — and the library stays clean.
+When Media Centaur can't confidently match a file to a TMDB title, it holds the file in the **Review Queue** instead of guessing. You decide what it is — or mark it as unidentifiable — and the library stays clean.
 
-[![Review queue](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-queue.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/review-queue.png)
+[![Review queue](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/review-queue.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/review-queue.png)
 
 ## Why the queue exists
 
@@ -16,7 +16,7 @@ Automatic matching is great for well-named files. It's unreliable for:
 
 Rather than pollute your library with wrong guesses, low-confidence matches (confidence score below the auto-approve threshold, default 0.85) are held for human review.
 
-[![Review detail](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/review-detail.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/review-detail.png)
+[![Review detail](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/review-detail.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/review-detail.png)
 
 ## Working the queue
 
@@ -32,7 +32,7 @@ For each item you can:
 - **Confirm** — accept the top candidate. The file joins your library with that identity.
 - **Pick a different candidate** — if one of the lower candidates is correct.
 - **Search TMDB directly** — if none of the offered candidates match, search by title / year yourself.
-- **Mark as unidentifiable** — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk but Media Centarr stops trying to match it.
+- **Mark as unidentifiable** — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk but Media Centaur stops trying to match it.
 
 ## After confirming
 

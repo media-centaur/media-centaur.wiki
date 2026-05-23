@@ -1,8 +1,8 @@
 # Release Tracking
 
-Release Tracking is Media Centarr's "what's coming" feature. It periodically checks TMDB for upcoming movies and new TV seasons tied to the shows in your library, and surfaces them in the UI before you notice they've dropped.
+Release Tracking is Media Centaur's "what's coming" feature. It periodically checks TMDB for upcoming movies and new TV seasons tied to the shows in your library, and surfaces them in the UI before you notice they've dropped.
 
-[![Upcoming — calendar and tracking](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/upcoming-calendar.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/upcoming-calendar.png)
+[![Upcoming — calendar and tracking](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/upcoming-calendar.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/upcoming-calendar.png)
 
 ## What it tracks
 
@@ -18,7 +18,7 @@ Older bookmarks pointing at `/?zone=upcoming` are redirected automatically.
 
 ## Tuning the schedule
 
-Tracking is enabled by default. Adjust how often Media Centarr refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 24). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
+Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 24). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
 
 ## Adding and removing tracked items
 
@@ -38,7 +38,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), the row is
 ## What it doesn't do
 
 - Release Tracking never notifies you by email, push, or SMS. Notifications are in-app only.
-- It doesn't add new titles for you — only tracks follow-ups to titles already in your library. If you add *Dune* to your library, Media Centarr starts tracking *Dune: Part Two*. If you don't own *Dune*, nothing is tracked.
+- It doesn't add new titles for you — only tracks follow-ups to titles already in your library. If you add *Dune* to your library, Media Centaur starts tracking *Dune: Part Two*. If you don't own *Dune*, nothing is tracked.
 - It doesn't grab anything without Prowlarr configured. With no Prowlarr, Release Tracking is informational only.
 
 ## Related

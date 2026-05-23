@@ -1,15 +1,15 @@
-# Media Centarr Documentation
+# Media Centaur Documentation
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo-light.png">
-  <img src="https://raw.githubusercontent.com/media-centarr/media-centarr/main/priv/static/images/centaur-logo.png" alt="Media Centarr" width="140" align="right">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/media-centaur/media-centaur/main/priv/static/images/centaur-logo-light.png">
+  <img src="https://raw.githubusercontent.com/media-centaur/media-centaur/main/priv/static/images/centaur-logo.png" alt="Media Centaur" width="140" align="right">
 </picture>
 
-[![Home page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/home.png)
+[![Home page](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/home.png)
 
-Welcome. Media Centarr is a self-hosted Linux media centre — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
+Welcome. Media Centaur is a self-hosted Linux media centre — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
 
-This wiki is the end-user documentation. If you're a contributor, the [repository README](https://github.com/media-centarr/media-centarr) is your entry point.
+This wiki is the end-user documentation. If you're a contributor, the [repository README](https://github.com/media-centaur/media-centaur) is your entry point.
 
 ## New here?
 
@@ -20,10 +20,10 @@ Start with **[Installation](Installation)** → **[First Run](First-Run)** → *
 The left sidebar is organised as a short book:
 
 - **Getting Started** — install, first run, add your library.
-- **Using Media Centarr** — browsing, playback, input, review queue, release tracking, watch history.
+- **Using Media Centaur** — browsing, playback, input, review queue, release tracking, watch history.
 - **Setup Guides** — TMDB, Prowlarr, download clients, backup, running as a service.
 - **Reference** — settings, FAQ, troubleshooting.
 
 ## Questions?
 
-[Open an issue](https://github.com/media-centarr/media-centarr/issues) — every report helps.
+[Open an issue](https://github.com/media-centaur/media-centaur/issues) — every report helps.

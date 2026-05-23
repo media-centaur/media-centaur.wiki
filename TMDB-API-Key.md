@@ -1,8 +1,8 @@
 # TMDB API Key
 
-Media Centarr uses [The Movie Database](https://www.themoviedb.org/) for all its metadata — titles, cast, synopses, artwork, release dates. You need a free API key.
+Media Centaur uses [The Movie Database](https://www.themoviedb.org/) for all its metadata — titles, cast, synopses, artwork, release dates. You need a free API key.
 
-[![TMDB API key setting](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/settings-tmdb.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/settings-tmdb.png)
+[![TMDB API key setting](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-tmdb.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-tmdb.png)
 
 ## Get one
 
@@ -10,9 +10,9 @@ Media Centarr uses [The Movie Database](https://www.themoviedb.org/) for all its
 2. Go to **Settings → API** at [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api).
 3. Click **Request an API Key** and pick **Developer**.
 4. Fill in the short form. "Type of use" can be *Personal* / *Media centre for personal use*. "Application URL" can be any URL you control (or even `http://localhost`) — TMDB approves most requests instantly.
-5. Copy the **API Read Access Token** (v4 auth) or the shorter v3 key. Media Centarr accepts the v3 key.
+5. Copy the **API Read Access Token** (v4 auth) or the shorter v3 key. Media Centaur accepts the v3 key.
 
-## Add it to Media Centarr
+## Add it to Media Centaur
 
 In the app: **Settings → TMDB → API Key**. Paste and save.
 
@@ -27,13 +27,13 @@ The auto-approve confidence threshold (default 0.85) lives in this same section 
 If you'd rather keep the key outside the database, set it via the environment:
 
 ```sh
-# ~/.config/media-centarr/secrets.env
+# ~/.config/media-centaur/secrets.env
 TMDB_API_KEY=your-key-here
 ```
 
 The installed systemd unit sources this file automatically. Restart the service to pick up changes.
 
-## How Media Centarr uses it
+## How Media Centaur uses it
 
 - Searches for each file by parsed title/year.
 - Fetches full metadata for auto-approved matches (cast, synopses, air dates, etc.).
@@ -42,7 +42,7 @@ The installed systemd unit sources this file automatically. Restart the service 
 
 ## Rate limits
 
-TMDB's rate limit is 50 requests per second per key — well above anything Media Centarr generates. No action needed on your side.
+TMDB's rate limit is 50 requests per second per key — well above anything Media Centaur generates. No action needed on your side.
 
 ## Attribution
 

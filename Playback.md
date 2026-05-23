@@ -1,16 +1,16 @@
 # Playback
 
-Media Centarr plays videos locally on the machine it's running on, using [mpv](https://mpv.io/) as the player. The browser UI is the remote control — you don't watch videos in the browser.
+Media Centaur plays videos locally on the machine it's running on, using [mpv](https://mpv.io/) as the player. The browser UI is the remote control — you don't watch videos in the browser.
 
 ## Why mpv
 
-mpv renders every subtitle format correctly (ASS typesetting, SRT, PGS/SUP image subs, external or embedded), plays virtually every container and codec at full fidelity, and exposes a scripting surface Media Centarr uses to track progress and drive overlays. Delegating to mpv is how Media Centarr stays a library manager instead of a half-baked player. [Full rationale →](FAQ#why-mpv)
+mpv renders every subtitle format correctly (ASS typesetting, SRT, PGS/SUP image subs, external or embedded), plays virtually every container and codec at full fidelity, and exposes a scripting surface Media Centaur uses to track progress and drive overlays. Delegating to mpv is how Media Centaur stays a library manager instead of a half-baked player. [Full rationale →](FAQ#why-mpv)
 
 ## Starting playback
 
 From any entity — movie, episode, movie series, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). An mpv window opens fullscreen on the local display.
 
-Media Centarr figures out *what* to play for you:
+Media Centaur figures out *what* to play for you:
 
 | You press Play on | What plays |
 |---|---|
@@ -23,9 +23,9 @@ Media Centarr figures out *what* to play for you:
 
 ## Language & subtitle preferences
 
-Media Centarr also figures out *which tracks* to play. A per-install **policy** (Settings → Playback → **Language & Subtitles**) decides the audio language and whether subtitles appear — for example "original audio when available, English subtitles only when the audio isn't a language I understand." The matching tracks are selected automatically when mpv launches, so you don't re-pick them every time.
+Media Centaur also figures out *which tracks* to play. A per-install **policy** (Settings → Playback → **Language & Subtitles**) decides the audio language and whether subtitles appear — for example "original audio when available, English subtitles only when the audio isn't a language I understand." The matching tracks are selected automatically when mpv launches, so you don't re-pick them every time.
 
-**Per-entity overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centarr remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
+**Per-entity overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centaur remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
 
 A remembered override shows up in the show or movie's detail view: open **More info** and look for the **Remembered tracks** line (for example *"Japanese audio · English subtitles"*). Press **Reset to default** there to forget it and go back to following your policy.
 
@@ -41,7 +41,7 @@ An item is marked **complete** at 90% of duration. Completion is monotonic — o
 
 ## Next episode
 
-When you finish an episode (90% watched), Media Centarr quietly marks the next episode as the resume target. Press **Play** on the series card and the next episode starts.
+When you finish an episode (90% watched), Media Centaur quietly marks the next episode as the resume target. Press **Play** on the series card and the next episode starts.
 
 ## Offline storage
 
@@ -51,13 +51,13 @@ This avoids the older silent-failure mode where pressing Play on an unmounted fi
 
 ## When playback fails
 
-If mpv refuses to open a file (bad codec, stale mount, unreadable file), Media Centarr surfaces the actual error in a flash message — for example *"Failed to recognize file format."* or *"Error opening input file"* — instead of silently doing nothing. When the error looks like a missing file, the message includes a hint to check that the underlying drive is mounted.
+If mpv refuses to open a file (bad codec, stale mount, unreadable file), Media Centaur surfaces the actual error in a flash message — for example *"Failed to recognize file format."* or *"Error opening input file"* — instead of silently doing nothing. When the error looks like a missing file, the message includes a hint to check that the underlying drive is mounted.
 
 mpv's full diagnostic output is also captured to the **Console** drawer (filter to `:playback`) and the systemd journal, so you can investigate after the fact without re-running.
 
 ## Multiple concurrent playback
 
-Media Centarr can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.
+Media Centaur can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.
 
 ## Controls
 
@@ -77,8 +77,8 @@ The highlights:
 
 ## After mpv closes
 
-When mpv exits (end-of-file or manual quit), Media Centarr saves the final position and returns you to the browser. If auto-advance is enabled and you just finished an episode, the next episode becomes the new resume target.
+When mpv exits (end-of-file or manual quit), Media Centaur saves the final position and returns you to the browser. If auto-advance is enabled and you just finished an episode, the next episode becomes the new resume target.
 
 ## Recovery
 
-If you restart Media Centarr while mpv is still playing, Media Centarr reconnects to the running mpv process on startup and resumes observing — no interruption, no lost progress.
+If you restart Media Centaur while mpv is still playing, Media Centaur reconnects to the running mpv process on startup and resumes observing — no interruption, no lost progress.

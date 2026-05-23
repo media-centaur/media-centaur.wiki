@@ -1,8 +1,8 @@
 # Home page
 
-The Home page (`/`) is your cinematic landing — the first thing you see when you open Media Centarr. It's an assembled page that brings together what you're watching, what's coming, and what's new, instead of dropping you into a flat catalog.
+The Home page (`/`) is your cinematic landing — the first thing you see when you open Media Centaur. It's an assembled page that brings together what you're watching, what's coming, and what's new, instead of dropping you into a flat catalog.
 
-[![Home page](https://raw.githubusercontent.com/media-centarr/media-centarr/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centarr/media-centarr-assets@main/screenshots/home.png)
+[![Home page](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/home.png)
 
 ## What's on it
 
