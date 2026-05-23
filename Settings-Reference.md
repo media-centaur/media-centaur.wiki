@@ -127,7 +127,7 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 #### Danger Zone (destructive — cannot be undone)
 
 - **Clear database** — permanently deletes every entity, file, image, and watch progress record.
-- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries.
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
 
 ## Settings edited outside the UI
 

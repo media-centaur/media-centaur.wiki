@@ -73,6 +73,12 @@ Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in *
 - Files with generic names (`video.mkv`) won't match — rename them to something like `The Matrix (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
 - Low-confidence matches wait in the [Review Queue](Review-Queue) — they don't go to the library until you confirm.
 
+## A title is missing its poster or has the wrong artwork
+
+- Open the title, switch to its **Manage** view, and click **Refresh artwork** to re-fetch its poster, backdrop, and logo from TMDB. New artwork appears in place as the download finishes — no page reload needed.
+- If the button does nothing useful, the title may not be matched to TMDB yet: use **Rematch** first (it needs a working TMDB connection — check **Settings → TMDB**).
+- To rebuild artwork across the whole library at once, use **Settings → Refresh image cache**.
+
 ## Playback: mpv won't open
 
 - Confirm mpv is installed: `mpv --version`.
