@@ -13,6 +13,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [macOS (experimental)](macOS)
 - [First Run](First-Run)
 - [Adding Your Library](Adding-Your-Library)
 

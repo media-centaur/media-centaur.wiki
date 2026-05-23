@@ -1,8 +1,13 @@
 # Installation
 
-Media Centaur ships as a self-contained Linux release. Erlang/Elixir are bundled — you do not need to install them yourself.
+Media Centaur ships as a self-contained release. Erlang/Elixir are bundled — you do not need to install them yourself.
 
-**Supported platform:** Linux x86_64 with glibc. musl (Alpine), aarch64, macOS, and Windows are not supported by the official build. To run on those, build from source (see the [repository README](https://github.com/media-centaur/media-centaur#for-contributors)).
+**Supported platforms:**
+
+- **Linux x86_64 with glibc** — primary, fully supported.
+- **macOS on Apple Silicon (arm64)** — **experimental.** The build ships and the one-line installer works, but it's Linux-developer-tested only. See the dedicated **[macOS](macOS)** page for steps, the honest done/not-done list, and how to report issues.
+
+Not built by the official release: musl (Alpine), Linux aarch64, Intel Macs, and Windows. Run those from source (see the [repository README](https://github.com/media-centaur/media-centaur#for-contributors)).
 
 ## Install
 

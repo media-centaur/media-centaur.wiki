@@ -34,9 +34,11 @@ For a single-user app that plays local video with mpv and watches a local filesy
 
 If you need access control for a LAN install, a reverse proxy with HTTP basic auth is as fancy as it gets.
 
-## Why no Windows or macOS?
+## Why no Windows? What about macOS?
 
-**Not a goal in the near term.** Runs from source on any Unix with Elixir, but the installer, systemd unit, and tested path are Linux-only. The target user runs a Linux machine under the TV.
+**Windows — not a goal in the near term.** Runs from source on any Unix with Elixir, but the installer and tested path are desktop-Unix. The target user runs a Linux machine under the TV.
+
+**macOS — experimental (Apple Silicon).** The Mac build now ships: the one-line installer works on Apple Silicon, autostart runs via launchd, and in-app updates work the same as on Linux. It's Linux-developer-tested only (we don't own a Mac), so expect rough edges and please report them. Full details, install steps, and the done/not-done list are on the [macOS](macOS) page.
 
 ## Why mpv?
 

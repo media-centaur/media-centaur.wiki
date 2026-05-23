@@ -1,0 +1,110 @@
+# macOS (Apple Silicon) — Experimental
+
+Media Centaur now ships a macOS build for **Apple Silicon (arm64)**. It is
+**experimental**: the build, installer, and in-app updater all exist and pass
+CI on a macOS runner, but **we don't own a Mac**, so nothing here has been
+verified on real hardware. You may be the first person to run a given part of
+it.
+
+**Linux x86_64 remains the primary, fully-supported platform.** If you want
+the boring, well-trodden path, use Linux. If you're willing to hit rough
+edges and tell us about them, macOS testers are exactly what this build
+needs.
+
+> 🙏 **Please report anything that doesn't work** — even small papercuts.
+> [Open a `[macOS]` issue →](https://github.com/media-centaur/media-centaur/issues/new?labels=macos)
+> First-hand reports are the only way the macOS path gets sharpened.
+
+## Requirements
+
+- A Mac with **Apple Silicon** (M1 or later). Intel Macs are not built — see
+  [What's not done](#whats-not-done-yet) below.
+- **[mpv](https://mpv.io/)** — playback is handed off to mpv (same as on
+  Linux). **[ffmpeg](https://ffmpeg.org/)** provides `ffprobe`, used to
+  detect embedded subtitle tracks.
+
+  ```sh
+  brew install mpv ffmpeg
+  ```
+
+`curl`, `tar`, and `shasum` ship with macOS, so no other prerequisites are
+needed for the installer itself.
+
+## Install
+
+The same one-line installer as Linux — it detects Apple Silicon and pulls the
+`darwin-arm64` build:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh
+```
+
+It will:
+
+1. Download and checksum-verify the `darwin-arm64` release tarball.
+2. Stage it under `~/.local/lib/media-centaur/releases/<version>/` and flip the
+   `current` symlink.
+3. Seed `~/.config/media-centaur/media-centaur.toml` + a random
+   `SECRET_KEY_BASE` (first install only).
+4. Install a **launchd** user agent (the macOS analog of the Linux systemd
+   unit) and start it.
+
+When it finishes, open **http://localhost:2160**.
+
+Updates afterward use the same path as Linux: **Settings → System → Update
+now** (the in-app updater works on both platforms).
+
+## What works
+
+Everything below has a macOS implementation and passes CI on a `macos-14`
+runner with warnings-as-errors:
+
+- The **`darwin-arm64` release** is built on every version tag, alongside the
+  Linux build.
+- **Autostart via launchd** — install/uninstall manage a user agent, mirroring
+  the Linux systemd contract.
+- **In-app self-update** — download, verify, migrate, and atomic symlink flip,
+  same as Linux.
+- The **platform seams** (autostart, drive/disk detection, log source, release
+  artifact resolution, and the rest) each have a macOS implementation; the app
+  picks the right one at runtime by OS.
+
+## What's not done yet
+
+Honest gaps — this is why it's labelled experimental:
+
+- **No real-hardware testing.** Install and self-update have only been
+  exercised in CI and by Linux developers reading the code. Behaviour on an
+  actual Mac is unverified. **This is the big one** — the most useful thing you
+  can report is simply *whether install → first run → playback → update works
+  end to end.*
+- **Intel Macs are not built.** Only Apple Silicon (`arm64`). The installer
+  refuses to run on Intel rather than install a broken build.
+- **Not code-signed or notarized.** Distribution polish is out of scope for
+  now. macOS Gatekeeper may warn about or block the unsigned binaries on first
+  launch; you may need to allow them under **System Settings → Privacy &
+  Security**, or clear the quarantine attribute. If you hit this, please note
+  exactly what macOS showed you in your issue.
+- **Fancy installers (DMG, etc.)** — not planned. Install is the shell
+  one-liner above.
+
+## How to help
+
+When something breaks, an issue with this is gold:
+
+- Your macOS version and chip (e.g. *macOS 15.3, M2*).
+- What you ran and what happened (copy the terminal output, or the in-app
+  Console — press `` ` `` or open `/console`).
+- Whether it's install, first run, playback (mpv), or update.
+
+👉 [Open a `[macOS]` issue](https://github.com/media-centaur/media-centaur/issues/new?labels=macos)
+
+## Uninstall
+
+```sh
+~/.local/lib/media-centaur/current/bin/media-centaur-install --uninstall
+```
+
+Removes the app, the launchd agent, and the symlink. Your config, library
+database, and image cache are preserved (the command prints where they live if
+you want a full wipe).
