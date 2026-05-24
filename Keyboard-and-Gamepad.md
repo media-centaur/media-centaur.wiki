@@ -120,6 +120,8 @@ The UI accepts any XInput-compatible gamepad that the browser exposes via the Ga
 
 Gamepad button mapping follows the web standard layout (Xbox-style). "A" is the bottom face button, "B" is the right face button, etc.
 
+**Gamepad input only reaches Media Centaur while its window has focus.** If you leave Media Centaur open on one workspace and switch to a game (or any other window) on another, your controller drives the game, not Media Centaur — even when the Media Centaur window is still visible on a second monitor. Click back into the Media Centaur window to hand the controller back to it.
+
 ## Related
 
 - [Playback](Playback) — how resume and next-episode work.
