@@ -66,6 +66,14 @@ If a file was added while the TMDB metadata service was briefly unreachable, old
 
 Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Services** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
 
+### I moved my media to a new drive and the library looks empty
+
+Move your files, then point Media Centaur at the new location in **Settings → Library → Watch Directories** (edit the existing entry, or remove the old path and add the new one). On the scan that follows, Media Centaur recognises files that simply *moved* — same path within the watch directory, same size — and re-links them to their existing library entries, so your watch history and metadata are preserved. You can also press **Scan now** in **Settings → Library** to trigger it immediately.
+
+You should **not** need **Clear database** for a move. (Re-linking moved files is available in **v0.77.1 and later**.)
+
+Caveats: a file you *renamed* or re-encoded no longer matches and is imported as a new entry; a single file moved into a running watch directory is picked up on the next scan.
+
 ## TMDB isn't matching / metadata is wrong
 
 - Confirm the API key in **Settings → TMDB**; the **Test connection** button is honest.
