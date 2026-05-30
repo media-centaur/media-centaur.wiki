@@ -157,3 +157,15 @@ When something's going wrong, the **Status** page (⚙ Status in the nav) shows 
 A modal pops up showing the exact payload that will be sent as a GitHub issue. The payload is automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients). **Please review it before confirming** — private file titles or usernames inside error messages are not auto-scrubbed.
 
 On confirm, a new browser tab opens on the Media Centaur GitHub repo pre-filled with the title and body. You can still edit the issue or back out before submitting.
+
+## A release finished downloading but its pursuit is stuck on "Downloaded"
+
+This applies to grabs started from a **manual / free-text search** (not a TMDB
+match). Media Centaur records the torrent's **infohash at grab time** and uses
+that — not the release name — to recognise the file once it lands in your
+library. Earlier versions matched by name only, so a release whose on-disk name
+differed from the search-result title (an added `LIMITED` / `PROPER` / `REPACK`
+token, a tracker prefix, and so on) could import successfully while its pursuit
+stayed on "Downloaded — still importing". As of the current release this is
+fixed for new grabs. A pursuit left stuck from before can simply be
+cancelled — the downloaded file is already safely in your library.
