@@ -1,6 +1,6 @@
 # Keyboard & Gamepad
 
-Media Centaur's UI is couch-first — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
+Media Centaur works the same at the desk and on the couch — every screen can be fully driven from a keyboard or a gamepad, and both are supported simultaneously (pick up whichever is closer).
 
 [![Keyboard focus ring](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/keyboard-focus.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/keyboard-focus.png)
 

@@ -4,13 +4,13 @@
 
 A self-hosted Linux media centre — one application that does library management (scanning your video directories, identifying titles via TMDB, downloading artwork, tracking watch progress) and playback (driving mpv on the local machine via a real-time browser UI). Optionally, it also does acquisition via Prowlarr.
 
-One app. One SQLite database. No Docker. No transcoding server. No accounts. No cloud.
+One app. One SQLite database. No transcoding server. No accounts. No cloud.
 
 ## Why not just Plex or Jellyfin?
 
 Plex and [Jellyfin](https://jellyfin.org/) are streaming servers — they transcode video on the fly and push it to remote clients (phones, TVs, browsers, Chromecast). Media Centaur doesn't do that. It plays locally, at full fidelity, on the machine it runs on.
 
-If you want to watch your library from a hotel room, use Jellyfin or Plex. If you want a dedicated media centre on the couch that drives a local mpv window on a local TV — that's Media Centaur's lane.
+If you want to watch your library from a hotel room, use Jellyfin or Plex. If you want a media centre that plays your own library locally at full fidelity — fast at your desk and just as at home on the couch, driving a local mpv window — that's Media Centaur's lane.
 
 ## Why no streaming?
 
@@ -36,7 +36,7 @@ If you need access control for a LAN install, a reverse proxy with HTTP basic au
 
 ## Why no Windows? What about macOS?
 
-**Windows — not a goal in the near term.** Runs from source on any Unix with Elixir, but the installer and tested path are desktop-Unix. The target user runs a Linux machine under the TV.
+**Windows — not a goal in the near term.** Runs from source on any Unix with Elixir, but the installer and tested path are desktop-Unix. The target user runs a Linux machine — at a desk or under the TV.
 
 **macOS — experimental (Apple Silicon).** The Mac build now ships: the one-line installer works on Apple Silicon, autostart runs via launchd, and in-app updates work the same as on Linux. It's Linux-developer-tested only (we don't own a Mac), so expect rough edges and please report them. Full details, install steps, and the done/not-done list are on the [macOS](macOS) page.
 
