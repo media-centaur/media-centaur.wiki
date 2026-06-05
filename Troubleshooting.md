@@ -154,7 +154,7 @@ Reports help the project.
 
 The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (Watcher, Pipeline, TMDB, Playback, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
 
-There are two ways to send a report, and both are composed entirely in-app — there's **no GitHub account to create and nothing to install**:
+There are two ways to start a report, both composed entirely in-app. The finished report is posted as a **public GitHub issue under your own GitHub account**, so you'll need a (free) GitHub login to post it:
 
 - **A problem Media Centaur already spotted.** Click a coloured subsystem tile to drill in, then click **Report this** on the specific issue. The report is anchored to that incident and its captured context.
 - **Something's wrong that the system *didn't* flag.** Click **Report a problem** at the top of the Status page. Media Centaur attaches a snapshot of the current system state so the developer still gets useful context, even though nothing was auto-detected.
@@ -162,8 +162,8 @@ There are two ways to send a report, and both are composed entirely in-app — t
 Either way you get a short guided flow:
 
 1. **Describe what's happening** in your own words (optional for an already-detected issue, the main thing for a generic report).
-2. **Review and edit the exact text that will be sent.** It's automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients) — but **please read it**, since private file titles or usernames inside a message aren't auto-removed. Edit or delete anything you'd rather not share; what you see is exactly what's sent.
-3. **Consent and send.** The report goes straight to the developer's private reports repository. If it can't be sent automatically (you're offline, or reporting isn't configured on your build), you'll get the full text to copy and send manually instead.
+2. **Review and edit the exact text that will be posted.** It's automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients) — but **please read it**, since private file titles or usernames inside a message aren't auto-removed. Edit or delete anything you'd rather not share; what you see is exactly what's posted.
+3. **Review and post.** Media Centaur copies the report to your clipboard and opens a prefilled **new GitHub issue** — paste it in and submit. The issue is **public** (that's how the problem gets tracked and fixed), so give the text one last glance before posting. No GitHub account? Use the **Copy** button and share the text however you like.
 
 ## A release finished downloading but its pursuit is stuck on "Downloaded"
 
