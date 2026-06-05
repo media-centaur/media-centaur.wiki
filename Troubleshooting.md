@@ -150,13 +150,20 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 
 Reports help the project.
 
-## Reporting errors to the developer
+## Reporting a problem to the developer
 
-When something's going wrong, the **Status** page (⚙ Status in the nav) shows a summary of recent errors grouped by the underlying cause. If an error is blocking you, click **Report errors** at the top of that card.
+The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (Watcher, Pipeline, TMDB, Playback, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
 
-A modal pops up showing the exact payload that will be sent as a GitHub issue. The payload is automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients). **Please review it before confirming** — private file titles or usernames inside error messages are not auto-scrubbed.
+There are two ways to send a report, and both are composed entirely in-app — there's **no GitHub account to create and nothing to install**:
 
-On confirm, a new browser tab opens on the Media Centaur GitHub repo pre-filled with the title and body. You can still edit the issue or back out before submitting.
+- **A problem Media Centaur already spotted.** Click a coloured subsystem tile to drill in, then click **Report this** on the specific issue. The report is anchored to that incident and its captured context.
+- **Something's wrong that the system *didn't* flag.** Click **Report a problem** at the top of the Status page. Media Centaur attaches a snapshot of the current system state so the developer still gets useful context, even though nothing was auto-detected.
+
+Either way you get a short guided flow:
+
+1. **Describe what's happening** in your own words (optional for an already-detected issue, the main thing for a generic report).
+2. **Review and edit the exact text that will be sent.** It's automatically scrubbed of file paths, UUIDs, API keys, IP addresses, emails, and any URLs you've configured (Prowlarr, download clients) — but **please read it**, since private file titles or usernames inside a message aren't auto-removed. Edit or delete anything you'd rather not share; what you see is exactly what's sent.
+3. **Consent and send.** The report goes straight to the developer's private reports repository. If it can't be sent automatically (you're offline, or reporting isn't configured on your build), you'll get the full text to copy and send manually instead.
 
 ## A release finished downloading but its pursuit is stuck on "Downloaded"
 
