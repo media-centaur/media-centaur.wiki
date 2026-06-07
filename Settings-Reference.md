@@ -21,6 +21,12 @@ Open each section by clicking the corresponding sidebar entry. The URL updates w
 
 Version / build info, update check, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
 
+The **Updates** card also controls update automation:
+
+- **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates**.
+- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when the last check ran.
+- **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
+
 The Health Check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
 
 > **Note for dev builds:** The update check is inactive in dev builds. Upgrade dev builds by rebuilding from source. The Updates card is hidden.
