@@ -11,6 +11,7 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 The Settings page is organised into three groups in the sidebar:
 
 - **System** — version, update check, database, service control.
+- **Updates** — automatic update checking and installation.
 - **General** — Services, Preferences, Controls.
 - **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Language, Release Tracking.
 - **Infrastructure** — Danger Zone.
@@ -19,17 +20,21 @@ Open each section by clicking the corresponding sidebar entry. The URL updates w
 
 ### System
 
-Version / build info, update check, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
+Version / build info, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
 
-The **Updates** card also controls update automation:
-
-- **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates**.
-- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when the last check ran.
-- **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
+The **Updates** card is the place to check for and install a new version by hand: press **Check for updates**, and if one is available press **Update now**. Updates are published on GitHub; Media Centaur downloads, verifies, and installs each release in place, then restarts to finish — usually under a minute, with your library and settings preserved. How often it checks and whether it installs on its own is configured in the **Updates** section (below).
 
 The Health Check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
 
-> **Note for dev builds:** The update check is inactive in dev builds. Upgrade dev builds by rebuilding from source. The Updates card is hidden.
+> **Note for dev builds:** Update checking is inactive in dev builds. Upgrade dev builds by rebuilding from source.
+
+### Updates
+
+Controls how Media Centaur keeps itself up to date. (Inactive in dev builds, which upgrade by rebuilding from source.)
+
+- **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates** on the System card.
+- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when it last checked.
+- **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
 
 ### Services
 
