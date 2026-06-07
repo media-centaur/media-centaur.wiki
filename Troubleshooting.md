@@ -139,6 +139,16 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 - A LiveView reconnect usually fixes it — reload the page.
 - If reloads don't help, open the Console (`` ` ``) and flip on the `:phoenix` and `:live_view` filter chips (hidden by default) — any realtime connection errors will show up there.
 
+## The Updates tile on the Status page is amber or red
+
+The **Updates** tile reports the health of Media Centaur's self-update. It stays calm when everything's fine — *an available update is not a problem*, just information you'll see when you drill in. It only changes colour when updating itself is in trouble:
+
+- **Amber — checks failing.** Media Centaur has tried and failed to reach GitHub for new releases several times in a row. Usually a temporary network or GitHub outage; it clears itself once a check succeeds. If it persists, check your connection and whether GitHub is reachable.
+- **Amber — checks stalled.** Automatic checks are on, but none has succeeded in a long time (well past your configured interval) — the scheduler looks stuck. Try **Check for updates** in Settings → System; if that also fails, restart the service.
+- **Red — update failed.** An update tried to download and install but couldn't (a failed download, a checksum mismatch, or an install error). Your current version keeps running. Open **Settings → Updates** and try **Update now** again; if it keeps failing, [reset by re-running the installer](#reset-by-re-running-the-installer).
+
+Drill into the tile for the live details — current version, when it last checked and when the next check is due, whether automatic install is on, and a progress bar while an update is applying.
+
 ## Still stuck?
 
 [Open an issue](https://github.com/media-centaur/media-centaur/issues/new) with:
@@ -152,7 +162,7 @@ Reports help the project.
 
 ## Reporting a problem to the developer
 
-The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (Watcher, Pipeline, TMDB, Playback, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
+The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (Watcher, Pipeline, TMDB, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
 
 There are two ways to start a report, both composed entirely in-app. The finished report is posted as a **public GitHub issue under your own GitHub account**, so you'll need a (free) GitHub login to post it:
 
