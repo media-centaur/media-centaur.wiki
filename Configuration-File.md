@@ -1,6 +1,6 @@
 # Configuration File
 
-As of v0.14.0, Media Centaur is configured almost entirely inside the app on the **Settings** page. The TOML file is now **minimal** — it holds only the two keys that must exist before the database can be opened.
+Media Centaur is configured almost entirely inside the app on the **Settings** page. The TOML file is **minimal** — it holds only *bootstrap state*: the values the app needs before its database can be opened, plus the initial watch-directory seed.
 
 ## Location
 
@@ -12,38 +12,44 @@ If this file is missing, built-in defaults are used. If it exists but has invali
 
 A complete template ships with the release at `~/.local/lib/media-centaur/current/share/defaults/media-centaur.toml`.
 
-## TOML-only keys
+## TOML keys
 
 | Key | Type | Default | Purpose |
 |---|---|---|---|
-| `port` | integer | `2160` | TCP port the HTTP server listens on |
 | `database_path` | string | `~/.local/share/media-centaur/media-centaur.db` | SQLite file |
+| `port` | integer | `2160` | TCP port the HTTP server listens on |
+| `watch_dirs` | array | — | **First-boot seed only** for your watch directories. Imported into the database the first time the app starts with no watch directories set, then managed in Settings → Library. |
 
-Everything else — watch directories, excluded directories, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
+Everything else — excluded directories, data directory, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, release-tracking intervals, update behaviour, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
+
+**A runtime setting placed in the TOML is ignored.** The database is the single source of truth for everything except the bootstrap keys above.
 
 ## Minimal TOML example
 
 ```toml
+# Path to the SQLite database file.
+database_path = "~/.local/share/media-centaur/media-centaur.db"
+
 # TCP port the web interface listens on.
 port = 2160
 
-# Path to the SQLite database file.
-database_path = "~/.local/share/media-centaur/media-centaur.db"
+# Optional: seed your watch directories on first boot. After the first
+# start these are managed in Settings → Library and edits here are ignored.
+watch_dirs = ["/mnt/media/movies", "/mnt/media/tv"]
 ```
 
-That's it. There is nothing else to put here.
+For most installs, `database_path` and `port` are all you need — the Setup wizard adds your watch directories through the UI.
 
-## Migrating from an older TOML (v0.13.x and earlier)
+## Coming from an older TOML
 
-Older versions kept watch directories, excluded directories, TMDB key, pipeline settings, and playback settings in the TOML file. **You do not need to clean these up manually.**
+Older versions kept watch directories, TMDB key, pipeline, and playback settings in the TOML file. **You do not need to clean these up** — leftover runtime keys are simply ignored.
 
-On first boot after upgrading to v0.14.0 or later, Media Centaur reads any runtime keys it finds in the TOML file, imports them into the Settings database, and then ignores those keys going forward. Your existing configuration is preserved exactly.
-
-After migration, editing the imported keys in the TOML file has no effect. Use the Settings UI instead.
+- **Watch directories** are still seeded from the TOML on first boot, so they carry over automatically.
+- **Other settings** are no longer imported from the TOML. If you upgraded through earlier versions (v0.14 – v0.83), those values were already imported into your database and are preserved. If you are jumping from a very old version straight to the current one, re-enter any non-default preferences once on the **Settings** page.
 
 ## Applying changes
 
-Changes to `port` or `database_path` require a restart:
+Changes to `database_path` or `port` require a restart:
 
 ```sh
 systemctl --user restart media-centaur.service
