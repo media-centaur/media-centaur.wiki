@@ -166,7 +166,7 @@ The **Status** page (⚙ Status in the nav) is your health dashboard: one tile p
 
 There are two ways to start a report, both composed entirely in-app. The finished report is posted as a **public GitHub issue under your own GitHub account**, so you'll need a (free) GitHub login to post it:
 
-- **A problem Media Centaur already spotted.** Click a coloured subsystem tile to drill in, then click **Report this** on the specific issue. The report is anchored to that incident and its captured context.
+- **A problem Media Centaur already spotted.** Click a coloured subsystem tile to drill in, then click the **issue** to open its detail view — what the subsystem does, when and how often it happened, and the recent log lines — so you can understand it before deciding. From there, **Report this** files a report anchored to that incident and its captured context.
 - **Something's wrong that the system *didn't* flag.** Click **Report a problem** at the top of the Status page. Media Centaur attaches a snapshot of the current system state so the developer still gets useful context, even though nothing was auto-detected.
 
 Either way you get a short guided flow:
