@@ -150,7 +150,16 @@ The **Updates** tile reports the health of Media Centaur's self-update. It stays
 - **Amber — checks stalled.** Automatic checks are on, but none has succeeded in a long time (well past your configured interval) — the scheduler looks stuck. Try **Check for updates** in Settings → System; if that also fails, restart the service.
 - **Red — update failed.** An update tried to download and install but couldn't (a failed download, a checksum mismatch, or an install error). Your current version keeps running. Open **Settings → Updates** and try **Update now** again; if it keeps failing, [reset by re-running the installer](#reset-by-re-running-the-installer).
 
-Drill into the tile for the live details — current version, when it last checked and when the next check is due, whether automatic install is on, and a progress bar while an update is applying.
+Drill into the tile for the live details — current version, when it last checked and when the next check is due, whether automatic install is on, and a progress bar while an update is applying. When an update is available, the tile previews **what's new** in that release; below it, your update **history** lists recent versions — expand any one to read the improvements it brought.
+
+## What the subsystem tiles show
+
+Most tiles stay calm and only colour when something needs attention — but you can drill into any of them for a live readout of what that part of Media Centaur is doing:
+
+- **Playback** — what's playing now with progress, or, when idle, what you've recently watched plus lifetime totals (hours watched, titles completed, day streak).
+- **Downloads** — whether your download client and Prowlarr indexers are reachable, plus throughput totals (acquired, success rate, and how many are active — which links through to the Downloads page).
+- **Updates** — see above: current version, check schedule, what's new in an available update, and an expandable per-version history.
+- **System** — runtime health: uptime, memory and process counts, your database size, and host details (OS, Erlang/Elixir versions).
 
 ## Still stuck?
 
