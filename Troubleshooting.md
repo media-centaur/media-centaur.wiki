@@ -164,6 +164,13 @@ Reports help the project.
 
 The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (Watcher, Pipeline, TMDB, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
 
+The board keeps itself tidy so it reflects what's happening **now**, not a growing pile of history:
+
+- **Issues from an older version clear themselves after you update.** Once you're running a newer release, the exact code that produced an earlier issue is gone, so Media Centaur resolves those reports automatically (they're closed, not erased — still there if you go looking).
+- **Normal, transient events aren't flagged at all.** Closing a browser tab mid-load, a dropped connection, or your computer waking from sleep are everyday occurrences, not faults — they won't raise a report. Likewise, a brief flurry of background work (say a batch of artwork downloading at once) is handled smoothly rather than surfacing a cluster of errors.
+
+So if a report you saw earlier has vanished after an update, that's expected — it means the cause shipped out with the old version.
+
 There are two ways to start a report, both composed entirely in-app. The finished report is posted as a **public GitHub issue under your own GitHub account**, so you'll need a (free) GitHub login to post it:
 
 - **A problem Media Centaur already spotted.** Click a coloured subsystem tile to drill in, then click the **issue** to open its detail view — what the subsystem does, when and how often it happened, and the recent log lines — so you can understand it before deciding. From there, **Report this** files a report anchored to that incident and its captured context.
