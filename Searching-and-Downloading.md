@@ -31,7 +31,7 @@ Plans created by release tracking itself (in **Ask first** mode — see [Release
 
 ## Pursuits
 
-Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).
+Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). Cancelling a pursuit also stops its in-flight downloads in your download client (partial data is deleted; anything already imported into your library stays). The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).
 
 A multi-episode plan is **one** pursuit with a board showing each episode's progress — a season pack downloads as a single unit covering all of them.
 
