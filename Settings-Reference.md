@@ -41,7 +41,7 @@ Controls how Media Centaur keeps itself up to date. (Inactive in dev builds, whi
 - **Watchers** — enable / disable the file watcher across all watch directories.
 - **Pipeline** — enable / disable the identification pipeline.
 - **Image Pipeline** — enable / disable the background artwork downloader.
-- **Auto-grab** — enable / disable automatic searching for tracked episodes as they air. When off, new releases from Upcoming items are not armed and pre-existing snoozed grabs stop retrying; manual grabs from the Downloads search box keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches.
+- **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Download page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
 - **Scan now** — force a full re-scan of every watch directory. Useful after bulk file moves.
 
 Each toggle takes effect immediately and persists across restarts.
@@ -91,6 +91,18 @@ Two subforms live under one section:
 - **URL, username, password** — credentials for the queue-view integration.
 - **Detect from Prowlarr** — auto-fills the URL, username, and password from Prowlarr's configured download client. Handy when Prowlarr already knows how to reach qBittorrent.
 - **Test connection** — verifies the download client is reachable. The downloads queue panel stays hidden until this passes.
+
+**Auto-acquisition defaults** (shown once Prowlarr's test passes)
+
+Defaults applied when a tracked release becomes available — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads) for how the flow behaves.
+
+- **Default mode** — what release tracking does with a newly available release:
+  - *Auto-grab all releases* (default) — plan and grab automatically.
+  - *Ask first (plans await approval)* — plans park as drafts on the Download page for you to approve.
+  - *Off (notify only)* — tracking is informational; nothing is grabbed.
+- **4K patience (hours)** — wait this long for a 4K release before falling back to 1080p (default 48). Set to 0 to grab the best available immediately.
+- **Minimum quality (final fallback)** — the floor after patience expires: *1080p* or *4K only*.
+- **Maximum quality** — *4K* or *1080p (no 4K)*.
 
 See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 

@@ -22,6 +22,7 @@
 - [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
 - [Release Tracking](Release-Tracking)
+- [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)
 - [Playback](Playback)
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)

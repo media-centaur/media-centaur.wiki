@@ -11,7 +11,7 @@ Top to bottom:
 1. **Hero** — one large rotating featured title, with backdrop, year, runtime, genre, overview, and Play / Details actions. The hero rotates day-by-day so it's stable while you're browsing but fresh tomorrow.
 2. **Continue Watching** — backdrop cards for in-progress titles, with progress bars. Resume what you were watching in one click. *See all →* goes to [Library](Browsing-Your-Library) pre-filtered to in-progress.
 3. **Recently Added** — newest titles in your library, as posters. *See all →* goes to [Library](Browsing-Your-Library).
-4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live grab-status badge: **Grabbed** (acquired), **Searching** (Prowlarr is looking now), **Pending** (no acceptable release yet — will retry), or **Scheduled** (no grab armed yet). *See all →* goes to [Upcoming](Release-Tracking).
+4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live acquisition badge: **Completed** (in library), **Downloading**, **Watching** (aired — release tracking grabs it when a release appears), or **Searching**. *See all →* goes to [Upcoming](Release-Tracking).
 
 Each row hides itself when there's nothing to show — an empty library shows a friendly "your home will populate as you add media and watch" placeholder.
 

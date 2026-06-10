@@ -17,7 +17,8 @@ The critical link: **your download client must save completed downloads to a dir
 
 ## What you unlock
 
-- **Release-tracking grab buttons** — tracked shows and movies expose a **Grab** button on each available release, sending the chosen result through Prowlarr to your download client.
+- **Media search** — search TMDB from the Download page, pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
+- **Automatic downloads** — release tracking plans and grabs new episodes of tracked shows as they air. See [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads).
 - **Download queue view** — if you're using qBittorrent, Media Centaur's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
 ## Quickest start: prowlarr-stack
@@ -135,7 +136,7 @@ Saving any field in a section clears the stored test result, so you have to re-t
 ## Once it's working
 
 - The **Download** link appears in the sidebar.
-- Release Tracking shows **Grab** buttons on released items.
+- Release Tracking starts planning and grabbing released items (per your [auto-acquisition defaults](Settings-Reference#acquisition)).
 - `/download` shows live queue status (qBittorrent only today).
 
 ## How a grab completes
