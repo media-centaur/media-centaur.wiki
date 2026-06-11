@@ -171,7 +171,7 @@ The built-in policies:
 - **Diagnostic events** — the log events behind incidents are deleted after 30 days. **Resolved incidents** are deleted 90 days after resolution; open and acknowledged incidents are kept until you deal with them.
 - **Pursuit and tracking activity logs** — the per-step activity events behind downloads and release tracking are deleted after 90 days. The download records themselves are kept.
 - **Search corpus** — cached indexer search results are deleted after 30 days, continuously.
-- **Image download queue** — completed entries clear after 7 days; entries nothing has touched for 30 days are dropped.
+- **Image download queue** — bookkeeping for finished artwork downloads clears after 7 days; entries nothing has touched for 30 days are dropped. The artwork files themselves are never deleted by this — only removing the title removes its images.
 - **Update staging files** — leftovers from interrupted update attempts are removed after 2 days.
 - **Library change log** — only the 100 most recent changes are kept.
 - **Absent files** — files missing for 30 days (with their drive confirmed present) are unlinked from the library; see [Adding Your Library](Adding-Your-Library).
