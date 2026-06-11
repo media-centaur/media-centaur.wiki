@@ -50,7 +50,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Sidebar grouping
 
-The sidebar groups Watch surfaces (Home, Library, Upcoming, History) at the top and System surfaces (Downloads, Status, Review, Settings) below in a smaller, dimmer style. The split keeps the cinematic surfaces visually separate from the operator surfaces.
+The sidebar groups Watch surfaces (Home, Library, Upcoming) at the top and System surfaces (Downloads, Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 ## Entity pages
 

@@ -32,7 +32,7 @@ Think of Home as the Netflix-style front door, and the other Watch pages as the 
 
 The sidebar splits links into two groups:
 
-- **Watch** — Home, Library, Upcoming, History (the cinematic surfaces)
+- **Watch** — Home, Library, Upcoming (the cinematic surfaces)
 - **System** — Downloads, Status, Review, Settings (the operator surfaces, smaller and dimmer)
 
 This visual split makes it clear which side of the app you're on at a glance.
