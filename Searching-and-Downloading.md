@@ -22,6 +22,8 @@ When you pick a title in media mode, the plan opens in a modal:
 - Every wanted unit is listed with the release the planner assigned it — or marked unfound if nothing acceptable exists yet.
 - You can steer before committing: swap a unit to a different release, or exclude a release everywhere and let the planner re-solve.
 - **Options** opens the swap picker with every alternative the searches have already seen. Because the search stops as soon as everything is covered, the picker can start sparse or empty — **Find more** runs that span's own searches on demand and fills it (already-fresh searches are reused, so it's cheap).
+- **✕** on a release row removes it: the release is excluded from the whole plan and the planner re-solves without it. Don't want the all-in-one pack at all? Remove it and the next search drills down to season packs instead.
+- **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
 - **Approve & grab** sends every assigned release to your download client as one tracked download (a *pursuit*).
 - **Discard** drops the proposal — nothing was grabbed.
 
