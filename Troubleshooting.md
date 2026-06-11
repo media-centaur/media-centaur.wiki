@@ -161,6 +161,24 @@ Most tiles stay calm and only colour when something needs attention — but you 
 - **Updates** — see above: current version, check schedule, what's new in an available update, and an expandable per-version history.
 - **System** — runtime health: uptime, memory and process counts, your database size, and host details (OS, Erlang/Elixir versions).
 
+## Data retention — what's kept, what's pruned
+
+Media Centaur cleans up after itself, and tells you exactly how (**v0.89.0 and later**). Drill into any subsystem tile on the Status page and its **Data retention** section lists the retention policies that apply to that subsystem — what data is kept and for how long — together with live pruning stats: when the last sweep ran, how much it removed, and the all-time total.
+
+The built-in policies:
+
+- **Background jobs** — finished jobs (completed, cancelled, or discarded) are deleted after 7 days, continuously.
+- **Diagnostic events** — the log events behind incidents are deleted after 30 days. **Resolved incidents** are deleted 90 days after resolution; open and acknowledged incidents are kept until you deal with them.
+- **Pursuit and tracking activity logs** — the per-step activity events behind downloads and release tracking are deleted after 90 days. The download records themselves are kept.
+- **Search corpus** — cached indexer search results are deleted after 30 days, continuously.
+- **Image download queue** — completed entries clear after 7 days; entries nothing has touched for 30 days are dropped.
+- **Update staging files** — leftovers from interrupted update attempts are removed after 2 days.
+- **Library change log** — only the 100 most recent changes are kept.
+- **Absent files** — files missing for 30 days (with their drive confirmed present) are unlinked from the library; see [Adding Your Library](Adding-Your-Library).
+- **Watch history** — kept **forever** by design; remove individual entries from the History page if you want them gone.
+
+The sweep runs once a day in the early morning (UTC). You don't need to do anything — the panel exists so you can see it working.
+
 ## Still stuck?
 
 [Open an issue](https://github.com/media-centaur/media-centaur/issues/new) with:

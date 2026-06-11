@@ -76,6 +76,10 @@ The Library page works the other way: it only shows titles whose files are curre
 
 **No.** It only reads them. No renaming, no moving, no re-encoding. Metadata lives in Media Centaur's own SQLite database; artwork lives in a `.media-centaur/images/` directory next to your video files. Your video files themselves are untouched.
 
+## Does Media Centaur's database grow forever?
+
+**No.** Every kind of operational data has a declared retention policy — background jobs, diagnostic logs, download/tracking activity, cached search results, and so on age out automatically on a daily sweep. The one deliberate exception is your **watch history**, which is kept forever (it's yours; remove individual entries from the History page). Each subsystem's drill-in on the Status page has a **Data retention** section showing exactly what's kept, for how long, and what the last sweep removed — see [Troubleshooting → Data retention](Troubleshooting#data-retention--whats-kept-whats-pruned).
+
 ## What about backups?
 
 See [Backup & Restore](Backup-and-Restore). Short version: back up the SQLite database, the TOML config file (`~/.config/media-centaur/media-centaur.toml`), and the `.media-centaur/images/` directories, and you can restore to a new machine.
