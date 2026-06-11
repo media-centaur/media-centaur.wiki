@@ -62,6 +62,10 @@ It's entirely optional and wraps [Prowlarr](https://prowlarr.com/):
 
 See [Prowlarr Integration](Prowlarr-Integration).
 
+## Why does a plan's swap picker sometimes start empty?
+
+Plan searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
+
 ## Why does Continue Watching still show a movie when its drive is unplugged?
 
 By design. Continue Watching is the list of "things you're in the middle of," not "things you can play right now." If a drive momentarily disconnects or you move a file mid-session, your in-progress titles stay where they are — your progress isn't erased by transient file changes. Plug the drive back in and Play resumes normally.

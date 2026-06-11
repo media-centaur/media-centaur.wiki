@@ -15,10 +15,13 @@ The toggle between modes lives inside the search card.
 
 A plan is Media Centaur's proposal for how to get a title: which episodes (or which movie), and which release for each. For a TV season that means the planner weighs individual episodes against season packs — and consolidation wins: an acceptable season pack is never split into single-episode grabs just to upgrade one episode's quality. Higher-quality alternatives for any unit stay one click away in the plan's swap picker instead.
 
+The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered. A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered.
+
 When you pick a title in media mode, the plan opens in a modal:
 
 - Every wanted unit is listed with the release the planner assigned it — or marked unfound if nothing acceptable exists yet.
 - You can steer before committing: swap a unit to a different release, or exclude a release everywhere and let the planner re-solve.
+- **Options** opens the swap picker with every alternative the searches have already seen. Because the search stops as soon as everything is covered, the picker can start sparse or empty — **Find more** runs that span's own searches on demand and fills it (already-fresh searches are reused, so it's cheap).
 - **Approve & grab** sends every assigned release to your download client as one tracked download (a *pursuit*).
 - **Discard** drops the proposal — nothing was grabbed.
 
