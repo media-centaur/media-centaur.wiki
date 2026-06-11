@@ -8,7 +8,7 @@ When Media Centaur can't confidently match a file to a TMDB title, it holds the 
 
 Automatic matching is great for well-named files. It's unreliable for:
 
-- Ambiguous titles (e.g. *The Office* — which country?)
+- Ambiguous titles — one name shared by several distinct shows (a UK original and its US remake, say)
 - Very short titles that collide with unrelated shows
 - Files named something generic (`movie.mkv`, `video-01.mp4`)
 - Non-standard release groups or language tags

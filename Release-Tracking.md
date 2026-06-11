@@ -6,7 +6,7 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## What it tracks
 
-- **Upcoming movies** linked to a movie series you already own (next Dune, next Mission: Impossible, etc.).
+- **Upcoming movies** linked to a movie series you already own (the next entry in a trilogy or franchise you follow).
 - **New TV seasons** for any TV series in your library (next season of anything you follow).
 - **Release dates** as TMDB knows them — which sometimes shift; tracking updates automatically.
 
@@ -18,7 +18,7 @@ Older bookmarks pointing at `/?zone=upcoming` are redirected automatically.
 
 ## Tuning the schedule
 
-Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 24). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
+Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 6). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
 
 ## Adding and removing tracked items
 
@@ -56,7 +56,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 ## What it doesn't do
 
 - Release Tracking never notifies you by email, push, or SMS. Notifications are in-app only.
-- It doesn't add new titles for you — only tracks follow-ups to titles already in your library. If you add *Dune* to your library, Media Centaur starts tracking *Dune: Part Two*. If you don't own *Dune*, nothing is tracked.
+- It doesn't add new titles for you — only tracks follow-ups to titles already in your library. Own the first film of a series and Media Centaur starts tracking its announced sequel; own nothing from the series and nothing is tracked.
 - It doesn't grab anything without Prowlarr configured. With no Prowlarr, Release Tracking is informational only.
 
 ## Related

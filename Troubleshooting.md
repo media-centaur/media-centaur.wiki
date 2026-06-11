@@ -81,7 +81,7 @@ Caveats: a file you *renamed* or re-encoded no longer matches and is imported as
 
 - Confirm the API key in **Settings → TMDB**; the **Test connection** button is honest.
 - Filter the Console to `:tmdb` and look for rate-limit or auth errors.
-- Files with generic names (`video.mkv`) won't match — rename them to something like `The Matrix (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
+- Files with generic names (`video.mkv`) won't match — rename them to something like `Sample Movie (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
 - Low-confidence matches wait in the [Review Queue](Review-Queue) — they don't go to the library until you confirm.
 
 ## A title is missing its poster or has the wrong artwork

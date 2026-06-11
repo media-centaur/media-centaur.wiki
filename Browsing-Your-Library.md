@@ -17,7 +17,7 @@ Newly-added and newly-scraped entries appear live via Phoenix LiveView — no re
 
 ## Movies that belong to TMDB collections
 
-Some films TMDB tracks are part of a collection (e.g. *Super Mario Galaxy: The Movie* is part of *The Super Mario Collection*). What you see in the grid depends on how many films from that collection you actually own:
+Some films TMDB tracks are part of a collection — a trilogy's three parts, a franchise's sequels — grouped under a shared collection entry. What you see in the grid depends on how many films from that collection you actually own:
 
 - **One film from the collection** — appears as a regular movie tile. The collection is recorded in the background (so the metadata is preserved), but no extra wrapper container is shown. Clicking opens the movie's detail directly.
 - **Two or more films from the collection** — they group under a single collection tile. Click to drill into the collection page and pick a film.

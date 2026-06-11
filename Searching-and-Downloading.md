@@ -6,14 +6,14 @@ The **Download** page (sidebar, once [Prowlarr](Prowlarr-Integration) is configu
 
 The hero search at the top of the page has two modes:
 
-- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results show the title, year, and tags like **In library** or **Tracked**. Picking a title starts a **download plan** for it.
-- **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query form that searches your indexers directly and lists matching releases below; pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
+- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results show the poster, title, year, and a **Tracked** tag where release tracking already follows the title. Picking a title starts a **download plan** for it.
+- **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
 The toggle between modes lives inside the search card.
 
 ## Download plans
 
-A plan is Media Centaur's proposal for how to get a title: which episodes (or which movie), and which release for each. For a TV season that means the planner weighs individual episodes against season packs and proposes the cheapest sensible combination.
+A plan is Media Centaur's proposal for how to get a title: which episodes (or which movie), and which release for each. For a TV season that means the planner weighs individual episodes against season packs — and consolidation wins: an acceptable season pack is never split into single-episode grabs just to upgrade one episode's quality. Higher-quality alternatives for any unit stay one click away in the plan's swap picker instead.
 
 When you pick a title in media mode, the plan opens in a modal:
 
@@ -31,9 +31,9 @@ Plans created by release tracking itself (in **Ask first** mode — see [Release
 
 ## Pursuits
 
-Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). Cancelling a pursuit also stops its in-flight downloads in your download client (partial data is deleted; anything already imported into your library stays). The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).
+Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). Cancelling a pursuit also stops its in-flight downloads in your download client (partial data is deleted; anything already imported into your library stays). The same cleanup applies when a release is *replaced*: swap to an alternative release — or let Media Centaur abandon a dead one (no seeders) and search again — and the old download is removed from your client rather than lingering there ownerless. The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).
 
-A multi-episode plan is **one** pursuit with a board showing each episode's progress — a season pack downloads as a single unit covering all of them.
+A multi-episode plan is **one** pursuit with a board showing each episode's progress — a season pack downloads as a single unit covering all of them. As files arrive, each one checks off exactly its own episode; the pursuit completes only when everything you asked for has landed.
 
 ## "Watching for N releases…"
 

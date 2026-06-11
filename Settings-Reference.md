@@ -135,7 +135,7 @@ The audio/subtitle preferences save with their **Save** button; the language lis
 
 ### Release Tracking
 
-- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 24).
+- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 6).
 
 ### Danger Zone
 

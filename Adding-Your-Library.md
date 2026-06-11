@@ -16,12 +16,12 @@ Any folder structure works — Media Centaur figures out what's a movie vs. a TV
 
 ```
 /mnt/media/Movies/
-    Dune (2021)/Dune.2021.2160p.mkv
-    The Matrix (1999).mkv
+    Sample Movie (2021)/Sample.Movie.2021.2160p.mkv
+    Another Movie (1999).mkv
 
 /mnt/media/TV/
-    The Expanse/Season 01/S01E01.mkv
-    The Expanse/Season 01/S01E02.mkv
+    Sample Show/Season 01/S01E01.mkv
+    Sample Show/Season 01/S01E02.mkv
     ...
 ```
 
