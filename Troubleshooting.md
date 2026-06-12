@@ -45,14 +45,14 @@ Common causes:
 
 ## The Watcher isn't detecting my files
 
-- Confirm the directory is listed in **Settings → Library → Watch Directories**.
+- Confirm the directory is listed in **Settings → Library → Media Directories**.
 - Confirm the **Watchers** toggle is on in **Settings → Services**.
-- Confirm the file is actually *inside* a watch directory (not a symlink into one — inotify doesn't follow symlinks reliably).
+- Confirm the file is actually *inside* a media directory (not a symlink into one — inotify doesn't follow symlinks reliably).
 - Check the **Status** page (`/status`) and click the **Watcher** tile. For each folder it shows what the watcher is actually doing (**v0.86.0 and later**):
   - **Last scan** — when it last looked and what it found, e.g. *"Last scan 2m ago · 1,432 files · 3 new"*. If this timestamp never advances, the watcher is stuck, not idle.
   - **Files settling** — a freshly added file is held briefly while it finishes copying before it's imported, shown as e.g. *"2 files settling"*. If you just dropped a file, this is the expected, healthy in-between state — give it a few seconds.
   - **A reason when a folder is unavailable** — instead of a bare *"unavailable"*, you'll see why: *"drive not mounted — waiting for it to come back"* (re-attach the drive) or *"inotify-tools not installed — live detection off"* (install it, below).
-- Press **Scan now** in **Settings → Services** to force a full re-scan of every watch directory.
+- Press **Scan now** in **Settings → Services** to force a full re-scan of every media directory.
 - Open the Console (`` ` ``), filter to `:watcher`, and watch for events as you drop a file in.
 
 Linux kernel limits can bite large libraries. If inotify reports "watch limit reached", raise it:
@@ -71,11 +71,11 @@ Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in *
 
 ### I moved my media to a new drive and the library looks empty
 
-Move your files, then point Media Centaur at the new location in **Settings → Library → Watch Directories** (edit the existing entry, or remove the old path and add the new one). On the scan that follows, Media Centaur recognises files that simply *moved* — same path within the watch directory, same size — and re-links them to their existing library entries, so your watch history and metadata are preserved. You can also press **Scan now** in **Settings → Library** to trigger it immediately.
+Move your files, then point Media Centaur at the new location in **Settings → Library → Media Directories** (edit the existing entry, or remove the old path and add the new one). On the scan that follows, Media Centaur recognises files that simply *moved* — same path within the media directory, same size — and re-links them to their existing library entries, so your watch history and metadata are preserved. You can also press **Scan now** in **Settings → Library** to trigger it immediately.
 
 You should **not** need **Clear database** for a move. (Re-linking moved files is available in **v0.77.1 and later**.)
 
-Caveats: a file you *renamed* or re-encoded no longer matches and is imported as a new entry; a single file moved into a running watch directory is picked up on the next scan.
+Caveats: a file you *renamed* or re-encoded no longer matches and is imported as a new entry; a single file moved into a running media directory is picked up on the next scan.
 
 ## TMDB isn't matching / metadata is wrong
 
@@ -127,7 +127,7 @@ If you still see the failure on a machine where a desktop session is clearly run
 - **No Download link in the sidebar** — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
 - **Test connection fails** — confirm the URL is reachable from the Media Centaur host (`curl -sf <url>`), and the API key / credentials are correct.
 - **Grab succeeds but download never starts** — Prowlarr → download client hop is broken. Check Prowlarr's **System → Logs**.
-- **Download completes but doesn't appear in library** — the download client's save directory isn't inside a watch directory. Fix the client's completion path.
+- **Download completes but doesn't appear in library** — the download client's save directory isn't inside a media directory. Fix the client's completion path.
 - **A pursuit is stuck on "Downloaded — not landed"** — the download finished but no new file reached your library, so the pursuit can't complete. Most often it's a duplicate: a different release of something you already have, so there was nothing new to import. Use **Change target** for a different release, or **Cancel** to clear it. (Manual grabs that *do* land now clear from Active Pursuits automatically.)
 
 See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Download-Clients)**.

@@ -45,7 +45,7 @@ When you finish an episode (90% watched), Media Centaur quietly marks the next e
 
 ## Offline storage
 
-If a watch directory is on a removable or network drive that's currently unavailable, the **Play** button is replaced with a muted **Offline** indicator on every card and detail panel for files in that directory. The indicator clears automatically as soon as the drive comes back; you don't need to refresh.
+If a media directory is on a removable or network drive that's currently unavailable, the **Play** button is replaced with a muted **Offline** indicator on every card and detail panel for files in that directory. The indicator clears automatically as soon as the drive comes back; you don't need to refresh.
 
 This avoids the older silent-failure mode where pressing Play on an unmounted file did nothing.
 

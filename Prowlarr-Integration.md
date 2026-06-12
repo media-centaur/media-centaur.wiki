@@ -9,7 +9,7 @@
 ## Architecture
 
 ```
-Media Centaur  →  Prowlarr  →  Download client  →  watch directory  →  Media Centaur
+Media Centaur  →  Prowlarr  →  Download client  →  media directory  →  Media Centaur
   (search)       (indexers)   (qBit/Deluge/etc)   (Watcher picks up)
 ```
 
@@ -102,10 +102,10 @@ In your download client, set the completed-download location to a directory Medi
 
 ```
 /mnt/media/
-  Movies/              ← in watch_dirs
-  TV/                  ← in watch_dirs
+  Movies/              ← in media_dirs
+  TV/                  ← in media_dirs
   Downloads/
-    complete/          ← in watch_dirs (download client saves here)
+    complete/          ← in media_dirs (download client saves here)
       Movies/
       TV/
     incomplete/        ← not watched (in-progress downloads live here)
@@ -174,7 +174,7 @@ No warnings — acquisition is simply inactive.
 
 - **Search returns no results** — verify at least one indexer is configured and returns results inside Prowlarr itself.
 - **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
-- **Download completes but doesn't appear in library** — the completion directory isn't inside a watch directory. Fix the download client's save path.
+- **Download completes but doesn't appear in library** — the completion directory isn't inside a media directory. Fix the download client's save path.
 - **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centaur host.
 - **prowlarr-stack: VPN-isolation check failed** — `docker logs gluetun` will tell you why; usually a wrong VPN credential. Re-run `./setup --reconfigure` to enter new values.
 

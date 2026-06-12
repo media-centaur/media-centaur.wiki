@@ -57,7 +57,7 @@ It's entirely optional and wraps [Prowlarr](https://prowlarr.com/):
 1. You search in Media Centaur (or Release Tracking triggers a search).
 2. Media Centaur sends a grab to Prowlarr.
 3. Prowlarr routes the grab to *its* configured download client.
-4. The download client downloads the file into a watch directory.
+4. The download client downloads the file into a media directory.
 5. Media Centaur's watcher sees the file, identifies it, and adds it to the library.
 
 See [Prowlarr Integration](Prowlarr-Integration).

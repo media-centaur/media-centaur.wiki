@@ -2,7 +2,7 @@
 
 Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on `/download`, Media Centaur needs a direct driver for that client; currently **only qBittorrent has a driver**.
 
-**Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your watch directory, and the library ingests them. The only thing missing is the live queue view.
+**Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your media directory, and the library ingests them. The only thing missing is the live queue view.
 
 [![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
@@ -52,7 +52,7 @@ Each client has its own set of fields in Prowlarr's **Settings → Download Clie
 | Password | your qBittorrent password |
 | Category | `media-centaur` (optional, for organisation) |
 
-In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centaur watch directories (Settings → Library → Watch Directories).
+In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centaur media directories (Settings → Library → Media Directories).
 
 #### Running qBittorrent in Docker
 

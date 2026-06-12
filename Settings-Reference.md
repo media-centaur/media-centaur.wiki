@@ -38,11 +38,11 @@ Controls how Media Centaur keeps itself up to date. (Inactive in dev builds, whi
 
 ### Services
 
-- **Watchers** — enable / disable the file watcher across all watch directories.
+- **Watchers** — enable / disable the file watcher across all media directories.
 - **Pipeline** — enable / disable the identification pipeline.
 - **Image Pipeline** — enable / disable the background artwork downloader.
 - **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Download page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
-- **Scan now** — force a full re-scan of every watch directory. Useful after bulk file moves.
+- **Scan now** — force a full re-scan of every media directory. Useful after bulk file moves.
 
 Each toggle takes effect immediately and persists across restarts.
 
@@ -58,8 +58,8 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
-- **Watch Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
-- **Excluded Directories** — paths (and their subtrees) inside a watch directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
+- **Media Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
+- **Excluded Directories** — paths (and their subtrees) inside a media directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
 

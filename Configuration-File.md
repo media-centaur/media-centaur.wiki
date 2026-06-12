@@ -1,6 +1,6 @@
 # Configuration File
 
-Media Centaur is configured almost entirely inside the app on the **Settings** page. The TOML file is **minimal** — it holds only *bootstrap state*: the values the app needs before its database can be opened, plus the initial watch-directory seed.
+Media Centaur is configured almost entirely inside the app on the **Settings** page. The TOML file is **minimal** — it holds only *bootstrap state*: the values the app needs before its database can be opened, plus the initial media-directory seed.
 
 ## Location
 
@@ -18,7 +18,7 @@ A complete template ships with the release at `~/.local/lib/media-centaur/curren
 |---|---|---|---|
 | `database_path` | string | `~/.local/share/media-centaur/media-centaur.db` | SQLite file |
 | `port` | integer | `2160` | TCP port the HTTP server listens on |
-| `watch_dirs` | array | — | **First-boot seed only** for your watch directories. Imported into the database the first time the app starts with no watch directories set, then managed in Settings → Library. |
+| `media_dirs` | array | — | **First-boot seed only** for your media directories. Imported into the database the first time the app starts with no media directories set, then managed in Settings → Library. |
 
 Everything else — excluded directories, data directory, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, release-tracking intervals, update behaviour, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
 
@@ -33,18 +33,20 @@ database_path = "~/.local/share/media-centaur/media-centaur.db"
 # TCP port the web interface listens on.
 port = 2160
 
-# Optional: seed your watch directories on first boot. After the first
+# Optional: seed your media directories on first boot. After the first
 # start these are managed in Settings → Library and edits here are ignored.
-watch_dirs = ["/mnt/media/movies", "/mnt/media/tv"]
+media_dirs = ["/mnt/media/movies", "/mnt/media/tv"]
 ```
 
-For most installs, `database_path` and `port` are all you need — the Setup wizard adds your watch directories through the UI.
+For most installs, `database_path` and `port` are all you need — the Setup wizard adds your media directories through the UI.
 
 ## Coming from an older TOML
 
-Older versions kept watch directories, TMDB key, pipeline, and playback settings in the TOML file. **You do not need to clean these up** — leftover runtime keys are simply ignored.
+Older versions kept media directories, TMDB key, pipeline, and playback settings in the TOML file. **You do not need to clean these up** — leftover runtime keys are simply ignored.
 
-- **Watch directories** are still seeded from the TOML on first boot, so they carry over automatically.
+Media directories were previously called *watch directories*, and the old `watch_dirs` key is still accepted: if your TOML has `watch_dirs` instead of `media_dirs`, it keeps working unchanged (the startup log suggests the new spelling). Settings stored in the database are renamed automatically on update.
+
+- **Media directories** are still seeded from the TOML on first boot, so they carry over automatically.
 - **Other settings** are no longer imported from the TOML. If you upgraded through earlier versions (v0.14 – v0.83), those values were already imported into your database and are preserved. If you are jumping from a very old version straight to the current one, re-enter any non-default preferences once on the **Settings** page.
 
 ## Applying changes
@@ -59,5 +61,5 @@ All other settings (managed in the UI) apply immediately — no restart needed.
 
 ## Related
 
-- **[Adding Your Library](Adding-Your-Library)** — adding watch directories in Settings → Library.
+- **[Adding Your Library](Adding-Your-Library)** — adding media directories in Settings → Library.
 - **[Settings Reference](Settings-Reference)** — all in-app settings.

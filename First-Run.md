@@ -7,7 +7,7 @@ Once [Installation](Installation) is complete, you have a service listening on `
 Open the listed URL and Media Centaur will redirect you to a guided **Setup Tour** at `/setup`. The tour is eight pages long: a welcome screen, six configuration steps, and a final summary.
 
 1. **Welcome** — short intro describing what the tour will cover and what's optional.
-2. **Watch directories** — where your video files live.
+2. **Media directories** — where your video files live.
 3. **TMDB** — your API key (used for metadata, posters, and release tracking).
 4. **mpv** — the media player Media Centaur launches when you press Play.
 5. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
@@ -35,13 +35,13 @@ See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 
 ## 3. Tell Media Centaur where your videos live
 
-Go to **Settings → Library → Watch Directories** and click **Add directory**. Type or paste the path to your video folder (e.g. `/mnt/media/Movies`) and save. Repeat for each top-level directory you want watched. Changes take effect immediately — no restart required.
+Go to **Settings → Library → Media Directories** and click **Add directory**. Type or paste the path to your video folder (e.g. `/mnt/media/Movies`) and save. Repeat for each top-level directory you want watched. Changes take effect immediately — no restart required.
 
 More detail: **[Adding Your Library](Adding-Your-Library)**.
 
 ## 4. Enable the Services
 
-Open **Settings → Services**. Turn on **Watchers**, **Pipeline**, and **Image Pipeline**. The Watcher scans your watch directories for video files. The Pipeline identifies them via TMDB. The Image Pipeline downloads artwork.
+Open **Settings → Services**. Turn on **Watchers**, **Pipeline**, and **Image Pipeline**. The Watcher scans your media directories for video files. The Pipeline identifies them via TMDB. The Image Pipeline downloads artwork.
 
 Give it a minute. Library cards will start to appear in real time as the Pipeline processes your files. No refresh needed — Phoenix LiveView pushes updates live.
 

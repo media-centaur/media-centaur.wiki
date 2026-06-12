@@ -4,13 +4,13 @@ Media Centaur watches directories you point it at. It never moves, renames, or m
 
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
-## Where to add watch directories
+## Where to add media directories
 
-Watch directories are managed in **Settings → Library → Watch Directories**. Click **Add directory** to open the dialog, type or paste the path, and save. The new directory is picked up immediately — no restart required.
+Media directories are managed in **Settings → Library → Media Directories**. Click **Add directory** to open the dialog, type or paste the path, and save. The new directory is picked up immediately — no restart required.
 
 You can also set an optional **display name** (shown in the UI instead of the raw path) and a custom **images directory** (where artwork is cached; defaults to `{dir}/.media-centaur/images`).
 
-## What a watch directory should contain
+## What a media directory should contain
 
 Any folder structure works — Media Centaur figures out what's a movie vs. a TV show from filenames:
 
@@ -35,7 +35,7 @@ Common candidates: incomplete-download directories, personal videos, behind-the-
 
 ## Removable and network drives
 
-Watch directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centaur keeps the library entries for the **File absence TTL** you've configured in Settings → Library (default 30 days). Re-plug the drive within that window and everything resumes — no re-scraping needed.
+Media directories can live on removable or network drives. If a drive disappears (unplugged, unmounted, NFS timeout), Media Centaur keeps the library entries for the **File absence TTL** you've configured in Settings → Library (default 30 days). Re-plug the drive within that window and everything resumes — no re-scraping needed.
 
 Files that are explicitly deleted are removed from the library immediately regardless of this TTL.
 
@@ -44,7 +44,7 @@ Files that are explicitly deleted are removed from the library immediately regar
 The Watcher starts scanning the new directory immediately. To check progress:
 
 - The **Status** page (`/status`) shows per-directory file counts and last-scan times.
-- **Settings → Services → Scan now** forces a full re-scan of every watch directory.
+- **Settings → Services → Scan now** forces a full re-scan of every media directory.
 - Open the Console (`` ` ``) and filter to `:watcher` to watch events in real time.
 
 Library cards appear as the Pipeline identifies each file. No page refresh needed — updates push live via Phoenix LiveView.
