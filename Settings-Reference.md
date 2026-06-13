@@ -110,6 +110,7 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 
 - **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
 - **Skip directories** — folder names the pipeline ignores entirely.
+- **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
 
 The enable/disable toggle for the pipeline lives under **Services**, not here.
 
