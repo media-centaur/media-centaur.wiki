@@ -148,6 +148,7 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 - **Re-fetch backdrops** — re-downloads every backdrop at the current [Artwork resolution](#pipeline) and clears the old cached copies to reclaim disk space. Use it after changing the resolution to bring your existing artwork in line with the new setting (changing the setting also triggers this automatically). Only backdrops are re-fetched — posters and thumbnails are left as they are.
 - **Refresh movie credits** — backfills cast, crew (director, writers, composer, etc.), and IMDb ids for movies imported before the More info credits view existed. Shown behind the *More info* button on the movie detail modal. Skips movies that already have credits.
 - **Refresh series credits** — backfills creators, aggregate cast (across all seasons), and IMDb ids for TV series imported before the More info credits view existed. Shown behind the *More info* button on the series detail modal. Skips series that already have credits.
+- **Re-derive bonus-feature names** — re-reads each bonus feature's name from its file path, healing names left blank or wrong by an earlier naming bug. A badge shows how many names are currently blank. It re-reads from disk only — no internet access — and is safe to run anytime; it also picks up naming improvements shipped in an update. This same repair runs automatically in the background each time the app starts, so in most cases you never need the button.
 
 #### Danger Zone (destructive — cannot be undone)
 
