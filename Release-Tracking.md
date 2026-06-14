@@ -12,12 +12,12 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## Where it appears
 
-Tracked items live on their own page at **Upcoming** in the sidebar (or `/upcoming`). It's a **time-first forecast**: a vertical timeline (the *rail*) of upcoming releases in date order, grouped by relative time — Today, This week, Next week, Later, Beyond. The nearest one or two releases get large hero cards; everything further out is a compact row. A quiet **mini-month** sits alongside it as a calendar overview (release days are dotted; click a day to jump the rail). Titles you track that have nothing scheduled yet — a show on hiatus, a movie with no announced date — collect in a quiet **"Tracking — nothing scheduled yet"** list at the bottom.
+Tracked items live on their own page at **Upcoming** in the sidebar (or `/upcoming`). It's a **time-first forecast**: a vertical timeline (the *rail*) of upcoming releases in date order, grouped by relative time — Today, This week, Next week, Later, Beyond. Prominence follows proximity: the nearest release gets a full hero card, the second-nearest a smaller feature banner, and everything further out a compact row. A quiet **mini-month** sits alongside it as a calendar overview (release days are dotted; click a day to jump the rail). Titles you track that have nothing scheduled yet — a show on hiatus, a movie with no announced date — collect in a quiet **"Tracking — nothing scheduled yet"** list at the bottom.
 
 Each entry shows what drops (an episode, a whole-season drop, a movie's digital or theatrical date) and an honest status:
 
 - **Auto-grabbing** (green) — Media Centaur will fetch this automatically when it releases.
-- **Downloading** (blue) — it's released and being acquired now; click through to the **Download** page to watch its progress.
+- **Grabbing** (blue) — it's released and being acquired now (searching indexers or downloading); click through to the **Download** page to watch its progress.
 - **In your library** (green) — it landed.
 - **In theaters** (muted) — a movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one. A movie with both dates appears twice, each clearly labelled.
 - **Upcoming** (plain) — tracked, but it won't auto-grab (auto-grab is off for it, or Prowlarr isn't configured).
@@ -53,7 +53,7 @@ Quality is governed by the same settings: a **minimum** and **maximum** quality,
 
 ### The waiting state
 
-An episode that has aired but isn't on your indexers yet keeps its **Auto-grabbing** status — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a download is underway the entry switches to **Downloading** and links to the Download page. Giving up is your call, never a timeout.
+An episode that has aired but isn't on your indexers yet keeps its **Auto-grabbing** status — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the entry switches to **Grabbing** and links to the Download page. Giving up is your call, never a timeout.
 
 ### Manual control
 
