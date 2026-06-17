@@ -49,6 +49,7 @@ Each toggle takes effect immediately and persists across restarts.
 ### Preferences
 
 - **Spoiler-free mode** — hide episode titles, descriptions, and thumbnails for unwatched episodes (and season 2+ episodes of shows you haven't started). Toggle on/off anytime.
+- **Interface scale** — resize the whole interface, from 80% to 150%. Handy when you're sitting across the room or running a high-DPI display. The change applies instantly, no restart.
 
 ### Controls
 
