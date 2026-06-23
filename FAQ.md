@@ -66,6 +66,14 @@ See [Prowlarr Integration](Prowlarr-Integration).
 
 Plan searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
 
+## Why didn't my season pack finish the show?
+
+Some shows air in multiple runs (cours) months apart, but TMDB numbers them as one continuous season — while the release world packages each run separately. A "Season 01 COMPLETE" pack is often just the first run, encoded before the later episodes aired, so it physically can't contain them.
+
+Media Centaur checks each release's publish date against every episode's air date and won't credit a pack with episodes that aired after it was released. The later episodes stay wanted instead of being silently marked done. To find them it searches the later run directly — by absolute episode range and by ordinal ("2nd Season"), not the first-run "Season 1" query that only re-surfaces the same pack — and puts any matching pack on the plan as an offer. Later-cour release names are inconsistent, so it never auto-grabs one; you approve it.
+
+In short, a "complete" first-run pack won't make the show look finished while a later cour is still missing — the remaining episodes stay on the plan as offers you confirm.
+
 ## Why does Continue Watching still show a movie when its drive is unplugged?
 
 By design. Continue Watching is the list of "things you're in the middle of," not "things you can play right now." If a drive momentarily disconnects or you move a file mid-session, your in-progress titles stay where they are — your progress isn't erased by transient file changes. Plug the drive back in and Play resumes normally.

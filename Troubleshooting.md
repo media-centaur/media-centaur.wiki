@@ -223,3 +223,15 @@ token, a tracker prefix, and so on) could import successfully while its pursuit
 stayed on "Downloaded — still importing". As of the current release this is
 fixed for new grabs. A pursuit left stuck from before can simply be
 cancelled — the downloaded file is already safely in your library.
+
+## A season pack completed but the show is still missing later episodes
+
+Shows that air in multiple runs (cours) are numbered as one season by TMDB, but
+a "Season 01 COMPLETE" pack is usually only the first run — it was encoded
+before the later episodes aired. Media Centaur won't mark those episodes covered
+by a pack that predates them, so they stay wanted rather than being silently
+dropped. Open the plan: the missing episodes carry an offer for any later-run
+pack the search found (named by episode range or "2nd Season") that you can
+approve. If no later-run release exists yet, they keep being searched as they
+become available. See
+[FAQ → Why didn't my season pack finish the show?](FAQ#why-didnt-my-season-pack-finish-the-show).
