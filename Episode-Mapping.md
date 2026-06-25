@@ -1,0 +1,34 @@
+# Episode Mapping
+
+When a download numbers its episodes differently than the show does, the files wait here for you to place them — instead of Media Centaur inventing a season to hold them.
+
+## Why files land here
+
+A show's episode list comes from TMDB. Some shows — anime especially — are listed there as one long season with absolute numbering (episodes 1 through 38, no season breaks). The release world often packages a later broadcast run as its own "Season 2": files named `S02E01`, `S02E02`, and so on. Those numbers don't line up with the episode list. `S02E01` is really episode 29.
+
+Media Centaur is TMDB-only — it has no external mapping database (TheTVDB, XEM, AniDB) to look up that the release's "Season 2" means the show's episodes 29 onward. So when a file's season isn't on the show's episode list, the file is held here rather than matched wrong or used to fabricate a season that doesn't exist. You confirm where each file belongs, and Media Centaur proposes its best guess.
+
+This is a separate step from the [Review Queue](Review-Queue). The Review Queue answers **which show** a file is — settled before a file ever reaches here. Episode Mapping answers **which episode**, given the show is already known.
+
+## Working the page
+
+Open **Mapping** in the sidebar. The left list shows every show with files waiting and how many. Select one to see its mapping.
+
+The detail pane shows Media Centaur's recommended mapping, with a one-line rationale (for example, *"Fills the missing E29–E37, in order."*). Each file is a row: the filename, the season/episode the release labelled it, and a picker for the episode it should map to. The recommended episode is pre-selected.
+
+For each show you can:
+
+- **Accept the recommendation** — if the pre-filled mapping is right, click **Confirm matches**.
+- **Change one file** — pick a different episode in that file's picker, then confirm.
+- **Use a different interpretation** — under *Other interpretations*, Media Centaur lists other ways it could read the batch (by gap-fill order, by episode titles), each with a confidence percentage. Click **Use these** to fill every picker from that interpretation, then confirm.
+- **Leave a file for later** — set its picker to **— don't map yet —**. Confirming maps the rest and leaves that file waiting. Use this when only part of a batch is clear.
+- **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue.
+
+## What confirming does
+
+Confirming links each file to its episode on the show's existing episode list, creating the episode entry if TMDB hadn't filled it in yet. It never adds a season the show doesn't have. The library keeps TMDB's numbering; mapping only decides which file sits on which episode.
+
+## Related
+
+- [Review Queue](Review-Queue) — matching a file to the right show in the first place.
+- [Searching & Downloading](Searching-and-Downloading) — how files reach your library.

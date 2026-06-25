@@ -27,6 +27,7 @@
 - [Playback](Playback)
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)
 - [Review Queue](Review-Queue)
+- [Episode Mapping](Episode-Mapping)
 
 ### Setup Guides
 
