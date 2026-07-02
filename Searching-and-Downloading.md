@@ -2,6 +2,10 @@
 
 The **Download** page (sidebar, once [Prowlarr](Prowlarr-Integration) is configured) is where you find new things and watch them arrive. It revolves around three ideas: the **search box**, **download plans**, and **pursuits**.
 
+## Free space at a glance
+
+The header shows how much room is left on the drive your downloads land on — e.g. *"288 GiB free on /mnt/videos"* — so you can tell before you grab whether it'll fit. While space is healthy it stays a single quiet line under the title. If a drive runs low, or you keep media directories on more than one disk, it opens into a per-drive breakdown with a usage bar for each. Only drives that actually hold a media directory are shown, since that's where downloads go.
+
 ## The search box
 
 The hero search at the top of the page has two modes:
@@ -41,10 +45,6 @@ Plans created by release tracking itself (in **Ask first** mode — see [Release
 Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). Cancelling a pursuit also stops its in-flight downloads in your download client (partial data is deleted; anything already imported into your library stays). The same cleanup applies when a release is *replaced*: swap to an alternative release — or let Media Centaur abandon a dead one (no seeders) and search again — and the old download is removed from your client rather than lingering there ownerless. The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).
 
 A multi-episode plan is **one** pursuit with a board showing each episode's progress — a season pack downloads as a single unit covering all of them. As files arrive, each one checks off exactly its own episode; the pursuit completes only when everything you asked for has landed.
-
-## "Watching for N releases…"
-
-A quiet line near the top of the page counts the episodes and movies release tracking is still watching indexers for — aired, wanted, but not yet available anywhere. They're intentionally *not* shown as downloads (nothing is downloading); the link takes you to [Upcoming](Release-Tracking), which owns the waiting state.
 
 ## Related
 
