@@ -37,7 +37,7 @@ Progress is saved as you watch:
 - On pause, stop, or end-of-file.
 - Not during seeks — jumps larger than 3 seconds reset the "actively watching" timer.
 
-An item is marked **complete** at 90% of duration. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
+An item is marked **complete** when you reach its closing credits — if the file has a chapter marking them — or otherwise at 90% of its length. The credits shortcut means a movie with a long credit roll counts as finished the moment the story ends, instead of waiting for the credits to play out. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
 
 ## Next episode
 
