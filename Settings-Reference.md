@@ -74,7 +74,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 ### Acquisition
 
-Two subforms live under one section:
+Four subforms live under one section:
 
 **Prowlarr**
 
@@ -84,14 +84,23 @@ Two subforms live under one section:
 - **API Key** — Prowlarr → Settings → General → Security → API Key.
 - **Test connection** — verifies reachability and the key. The Download sidebar link and Release Tracking's grab buttons stay hidden until this passes.
 
-**Download Client**
+**Torrent Client**
 
 [![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
 - **Type** — qBittorrent today; more drivers can be added.
 - **URL, username, password** — credentials for the queue-view integration.
-- **Detect from Prowlarr** — auto-fills the URL, username, and password from Prowlarr's configured download client. Handy when Prowlarr already knows how to reach qBittorrent.
-- **Test connection** — verifies the download client is reachable. The downloads queue panel stays hidden until this passes.
+- **Detect from Prowlarr** — pre-fills both client forms from Prowlarr's configured download clients, each landing in its own slot. Credentials are never returned by Prowlarr — enter the password / API key by hand, review the URLs, then Save each form.
+- **Test connection** — verifies the client is reachable and the credentials work. Each client slot needs its own passing test.
+
+**Usenet Client**
+
+- **Type** — SABnzbd today; more drivers can be added.
+- **URL** — e.g. `http://localhost:8085`.
+- **API Key** — SABnzbd → Config → General → API Key.
+- **Test connection** — verifies reachability *and* the API key (a wrong key fails the test rather than failing silently later).
+
+One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Downloads page shows both clients' queues merged. The Download sidebar link appears once Prowlarr plus at least one client have passing tests.
 
 **Auto-acquisition defaults** (shown once Prowlarr's test passes)
 

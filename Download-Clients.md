@@ -1,6 +1,11 @@
 # Download Clients
 
-Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on `/download`, Media Centaur needs a direct driver for that client; currently **only qBittorrent has a driver**.
+Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on `/download`, Media Centaur needs a direct driver for that client. Two drivers exist, one per protocol slot:
+
+- **Torrent client:** qBittorrent
+- **Usenet client:** SABnzbd
+
+You can configure one client per protocol, and both at once. Prowlarr routes each grab to the right client by the indexer's protocol — torrent indexers to qBittorrent, usenet indexers to SABnzbd — and Media Centaur shows both queues merged on the `/download` page.
 
 **Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your media directory, and the library ingests them. The only thing missing is the live queue view.
 
@@ -19,12 +24,12 @@ Searches surface results grouped by query — each expansion runs in parallel �
 | Client | Grabs (via Prowlarr) | Live queue view |
 |---|---|---|
 | qBittorrent | ✅ | ✅ |
+| SABnzbd | ✅ | ✅ |
 | Transmission | ✅ | — (driver wanted) |
 | Deluge | ✅ | — (driver wanted) |
 | rTorrent / Flood | ✅ | — (driver wanted) |
 | µTorrent | ✅ | — (driver wanted) |
 | Aria2 | ✅ | — (driver wanted) |
-| SABnzbd | ✅ | — (driver wanted) |
 | NZBGet | ✅ | — (driver wanted) |
 | Anything else Prowlarr supports | ✅ | — |
 
@@ -82,21 +87,31 @@ If you don't have qBittorrent installed yet, the fastest path is the dedicated [
 | Port | `8080` |
 | API Key | SABnzbd → **Settings → General** |
 
-## Configuring the in-app queue view (qBittorrent only)
+## Configuring the in-app queue view
 
-If you want the `/download` page's live queue and in-app cancel, give Media Centaur direct credentials for qBittorrent in **Settings → Acquisition**, in the **Download Client** subform:
+If you want the `/download` page's live queue and in-app cancel, give Media Centaur direct credentials in **Settings → Acquisition**. There is one subform per protocol slot; fill in the clients you use.
+
+**Torrent Client**
 
 - **Type:** qBittorrent
 - **URL:** e.g. `http://localhost:8080`
 - **Username / Password:** your qBittorrent Web UI credentials
 
-Press **Detect from Prowlarr** to auto-fill the URL, username, and password from Prowlarr's configured download client — saves you the second typing if Prowlarr already knows where qBittorrent lives.
+**Usenet Client**
 
-Click **Test connection** when you're done. The `/download` page (Download link in the sidebar) only appears once the test passes.
+- **Type:** SABnzbd
+- **URL:** e.g. `http://localhost:8085`
+- **API Key:** SABnzbd → **Config → General → API Key**
 
-### Why passwords are UI-only
+Press **Detect from Prowlarr** to pre-fill both forms from Prowlarr's configured download clients — each detected client lands in its own slot. Review the URLs (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine) and enter the password / API key by hand; Prowlarr never returns credentials.
 
-The download-client password is the one setting that is never read from TOML by design — it has to be set in the UI. This prevents accidental commits to dotfiles or inclusion in config backups.
+Click **Test connection** on each form when you're done. Each slot needs its own passing test — the `/download` page (Download link in the sidebar) appears once at least one client's test passes.
+
+SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release.
+
+### Why passwords and API keys are UI-only
+
+Download-client credentials are never read from TOML by design — they have to be set in the UI. This prevents accidental commits to dotfiles or inclusion in config backups.
 
 ## Related
 
