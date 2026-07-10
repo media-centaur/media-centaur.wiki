@@ -67,6 +67,7 @@ Indie and public-domain content that TMDB doesn't carry episode stills for still
 From an entity page, you can:
 
 - **Play** — start playback with resume handled automatically.
+- **More info** — the full description and credits, plus your file's technical details probed from the file itself: resolution, video codec, audio format, and subtitle languages. Existing libraries are probed once in the background after updating, so details may take a little while to fill in on a large library.
 - **Mark watched** / **mark unwatched** — manually adjust progress.
 - **View identifiers** — the TMDB ID and any other linked external IDs.
 - **Refresh artwork** — open the **Manage** view and click **Refresh artwork** to re-fetch this title's poster, backdrop, and logo from TMDB. Useful when a title is missing its image or grabbed the wrong one. (To refresh artwork for your whole library at once, use **Settings → Refresh image cache** instead.) Requires a working TMDB connection; if the title isn't matched to TMDB yet, use **Rematch** first.
