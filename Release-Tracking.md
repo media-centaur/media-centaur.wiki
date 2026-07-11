@@ -24,6 +24,8 @@ The status pills:
 
 Click any card to open its **detail panel** — the title's automation toggle, its full release timeline, recent activity, and a Stop-tracking control.
 
+A movie with both a digital and a physical date grabs **once**. In the detail timeline the earliest date shows **Auto-grabbing**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
+
 Older bookmarks pointing at `/upcoming` or `/?zone=upcoming` redirect to `/incoming` automatically.
 
 ## Tuning the schedule
