@@ -20,7 +20,9 @@ Rather than pollute your library with wrong guesses, low-confidence matches (con
 
 ## Working the queue
 
-Open **Review** in the sidebar. You'll see each pending file with:
+Open **Review** in the sidebar — the entry only appears when files are waiting, with a count of how many. (No Review entry means nothing needs you.) At the top of the page, tabs switch between the two review surfaces: **Identity** (this queue) and **[Episode mapping](Episode-Mapping)**.
+
+You'll see each pending file with:
 
 - The filename as detected.
 - The parser's best guess at title, year, type, season, episode.

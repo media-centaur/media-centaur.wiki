@@ -12,7 +12,7 @@ This is a separate step from the [Review Queue](Review-Queue). The Review Queue 
 
 ## Working the page
 
-Open **Mapping** in the sidebar. The left list shows every show with files waiting and how many. Select one to see its mapping.
+Open **Review** in the sidebar and switch to the **Episode mapping** tab. (The Review entry only appears when files are waiting somewhere — if only mapping work exists, it takes you straight here.) The left list shows every show with files waiting and how many. Select one to see its mapping.
 
 The detail pane shows Media Centaur's recommended mapping, with a one-line rationale (for example, *"Fills the missing E29–E37, in order."*). Each file is a row: the filename, the season/episode the release labelled it, and a picker for the episode it should map to. The recommended episode is pre-selected.
 
