@@ -17,9 +17,9 @@ The critical link: **your download client must save completed downloads to a dir
 
 ## What you unlock
 
-- **Media search** — search TMDB from the Download page, pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
+- **Media search** — search TMDB from the Incoming page, pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
 - **Automatic downloads** — release tracking plans and grabs new episodes of tracked shows as they air. See [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads).
-- **Download queue view** — if you're using qBittorrent, Media Centaur's `/download` page (in the sidebar) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
+- **Download queue view** — with a client that has a direct driver (qBittorrent, SABnzbd), the Incoming page (`/incoming`) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
 ## Quickest start: prowlarr-stack
 
@@ -52,7 +52,7 @@ Prefer rolling your own? Keep reading.
 1. A running Prowlarr with at least one indexer configured.
 2. A download client that Prowlarr is configured to use.
 
-Without both, the Download sidebar link and grab buttons stay hidden — no errors, just graceful degradation.
+Without both, the Incoming page shows only its release forecast — no release search, no plans, no grab buttons. No errors, just graceful degradation.
 
 ## Install Prowlarr
 
@@ -131,17 +131,17 @@ Acquisition features stay hidden until two conditions are met for each integrati
 1. The credentials are filled in.
 2. The most recent **Test connection** for that integration passed.
 
-Saving any field in a section clears the stored test result, so you have to re-test after any change. The Download sidebar link, the queue panel, and the per-release Grab buttons all follow this rule. If something doesn't appear after configuring it, run the test.
+Saving any field in a section clears the stored test result, so you have to re-test after any change. Incoming's download features — release search, plans, the queue panel, and the per-release Grab buttons — all follow this rule. If something doesn't appear after configuring it, run the test.
 
 ## Once it's working
 
-- The **Download** link appears in the sidebar.
+- The Incoming page grows its full acquisition surface: media and release search, download plans, and grab buttons.
 - Release Tracking starts planning and grabbing released items (per your [auto-acquisition defaults](Settings-Reference#acquisition)).
-- `/download` shows live queue status (qBittorrent only today).
+- Incoming's **In flight** section shows live queue status (qBittorrent and SABnzbd today).
 
 ## How a grab completes
 
-Every grab is tracked as a **pursuit** on the **Download** page, and Media
+Every grab is tracked as a **pursuit** on the **Incoming** page, and Media
 Centaur follows it through the same lifecycle whether it was an automatic
 grab or one you searched for and picked yourself:
 
@@ -164,7 +164,7 @@ a different release, or **Cancel** to drop the pursuit.
 
 When Prowlarr (or the download client) is not configured or its test failed:
 
-- The Download sidebar link is hidden.
+- The Incoming page stays in the sidebar but shows only its release forecast — search a title to track it; no release search, no plans, no downloads.
 - Release Tracking cards show no grab buttons.
 - All other features (library, playback, metadata) work normally.
 

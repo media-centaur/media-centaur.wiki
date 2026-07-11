@@ -124,7 +124,7 @@ If you still see the failure on a machine where a desktop session is clearly run
 
 ## Acquisition (Prowlarr / Download client) not working
 
-- **No Download link in the sidebar** — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
+- **No download features on the Incoming page** (no release search, no plans, no grab buttons — the page only shows the release forecast) — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
 - **Test connection fails** — confirm the URL is reachable from the Media Centaur host (`curl -sf <url>`), and the API key / credentials are correct.
 - **Grab succeeds but download never starts** — Prowlarr → download client hop is broken. Check Prowlarr's **System → Logs**.
 - **Download completes but doesn't appear in library** — the download client's save directory isn't inside a media directory. Fix the client's completion path.
@@ -157,7 +157,7 @@ Drill into the tile for the live details — current version, when it last check
 Most tiles stay calm and only colour when something needs attention — but you can drill into any of them for a live readout of what that part of Media Centaur is doing:
 
 - **Playback** — what's playing now with progress, or, when idle, what you've recently watched plus lifetime totals (hours watched, titles completed, day streak).
-- **Downloads** — whether your download client and Prowlarr indexers are reachable, plus throughput totals (acquired, success rate, and how many are active — which links through to the Downloads page).
+- **Downloads** — whether your download client and Prowlarr indexers are reachable, plus throughput totals (acquired, success rate, and how many are active — which links through to the Incoming page).
 - **Updates** — see above: current version, check schedule, what's new in an available update, and an expandable per-version history.
 - **System** — runtime health: uptime, memory and process counts, your database size, and host details (OS, Erlang/Elixir versions).
 

@@ -28,10 +28,10 @@ The same rule applies on the [Home page](Home-Page) — Recently added, Continue
 
 ## What it no longer does
 
-In an earlier version, `/` did three jobs at once — Continue Watching, Browse, Upcoming. Each now has its own page:
+In an earlier version, `/` did three jobs at once — Continue Watching, Browse, Upcoming. Each now has its own home:
 
 - **Continue Watching** moved to the [Home page](Home-Page) (`/`) as the first row.
-- **Upcoming** moved to its own page at [Upcoming](Release-Tracking) (`/upcoming`).
+- **Upcoming** became the tracking side of the [Incoming](Release-Tracking) page (`/incoming`).
 - **Library** stayed as the catalog browser, now at `/library`.
 
 Old `/?zone=continue`, `/?zone=upcoming`, and `/?zone=library` URLs redirect automatically.
@@ -50,7 +50,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Sidebar grouping
 
-The sidebar groups Watch surfaces (Home, Library, Upcoming) at the top and System surfaces (Downloads, Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
+The sidebar groups Watch surfaces (Home, Library, Incoming) at the top and System surfaces (Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 ## Entity pages
 

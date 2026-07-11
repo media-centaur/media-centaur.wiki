@@ -1,10 +1,24 @@
 # Searching & Downloading
 
-The **Download** page (sidebar, once [Prowlarr](Prowlarr-Integration) is configured) is where you find new things and watch them arrive. It revolves around three ideas: the **search box**, **download plans**, and **pursuits**.
+Searching and downloading happens on the **Incoming** page (`/incoming`, in the sidebar's Watch group), which also carries the release-tracking shelf. The page is always visible; the download features described here — release search, plans, grabs — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then, Incoming shows only its tracking side (see [Release Tracking](Release-Tracking)). Old `/download` links and bookmarks redirect to `/incoming`.
+
+Top to bottom, the page:
+
+| Zone | What's there |
+|---|---|
+| Search | Media mode (search TMDB for a title) or release mode (search your indexers directly) |
+| Coming up | Tracked releases as a shelf — see [Release Tracking](Release-Tracking) |
+| Draft plans | Proposed plans awaiting your approval; durable across reloads |
+| In flight | Live downloads, with progress |
+| Recently landed | The newest outcomes; **View all** expands it in place into the full archive, with Failed / Cancelled / Succeeded filters and a title search |
+| Other downloads | Client torrents that match no tracked pursuit |
+| Storage | Free space on the drives downloads land on |
+
+The acquisition side revolves around three ideas: the **search box**, **download plans**, and **pursuits**.
 
 ## Free space at a glance
 
-The header shows how much room is left on the drive your downloads land on — e.g. *"288 GiB free on /mnt/videos"* — so you can tell before you grab whether it'll fit. While space is healthy it stays a single quiet line under the title. If a drive runs low, or you keep media directories on more than one disk, it opens into a per-drive breakdown with a usage bar for each. Only drives that actually hold a media directory are shown, since that's where downloads go.
+Storage sits at the bottom of the page: how much room is left on the drives your downloads land on — e.g. *"288 GiB free on /mnt/videos"* — so you can tell before you grab whether it'll fit. While space is healthy it stays a single quiet line. If a drive runs low, or you keep media directories on more than one disk, it opens into a per-drive breakdown with a usage bar for each. Only drives that actually hold a media directory are shown, since that's where downloads go.
 
 ## The search box
 
