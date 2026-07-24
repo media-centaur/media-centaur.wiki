@@ -35,6 +35,7 @@ For each item you can:
 - **Pick a different candidate** — if one of the lower candidates is correct.
 - **Search TMDB directly** — if none of the offered candidates match, search by title / year yourself.
 - **Mark as unidentifiable** — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk but Media Centaur stops trying to match it.
+- **Delete the file** — remove a pending file, or its whole folder, from disk when it's junk you don't want in your library. Media Centaur names exactly what it will remove — the folder by name, or the number of files — and asks you to click once more to confirm, so a delete is never a blind guess.
 
 ## After confirming
 
