@@ -24,7 +24,7 @@ Storage sits at the bottom of the page: how much room is left on the drives your
 
 The hero search at the top of the page has two modes:
 
-- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results show the poster, title, year, and a **Tracked** tag where release tracking already follows the title. Picking a title starts a **download plan** for it.
+- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results open in a panel over the page. The best match is previewed in a spotlight — poster, year, a short description, and a **Tracked** tag where release tracking already follows the title — and pointing at (or navigating to) any other result previews it the same way, so you can confirm a match before committing. Picking a title (the row, or the spotlight's button) starts a **download plan** for it. Click anywhere else to close the panel.
 - **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
 The toggle between modes lives inside the search card.
