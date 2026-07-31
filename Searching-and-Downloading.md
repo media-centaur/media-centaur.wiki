@@ -24,7 +24,7 @@ Storage sits at the bottom of the page: how much room is left on the drives your
 
 The hero search at the top of the page has two modes:
 
-- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results open in a panel over the page. The best match is previewed in a spotlight — poster, year, a short description, and a **Tracked** tag where release tracking already follows the title — and pointing at (or navigating to) any other result previews it the same way, so you can confirm a match before committing. Picking a title (the row, or the spotlight's button) starts a **download plan** for it. Click anywhere else to close the panel.
+- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results open in a panel over the page. The best match is previewed in a spotlight — poster, year, a short description, and a **Tracked** tag where release tracking already follows the title — and pointing at (or navigating to) any other result previews it the same way, so you can confirm a match before committing. Picking a title (the row, or the spotlight's button) starts a **download plan** for it. Click anywhere else to close the panel. With the field empty, clicking into it shows shows from your library you aren't tracking yet as one-click **Track** cards — the **Track something** card on the shelf drops you here too.
 - **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
 The toggle between modes lives inside the search card.
@@ -35,6 +35,8 @@ A plan is Media Centaur's proposal for how to get a title: which episodes (or wh
 
 When the only release covering a wanted episode is an over-broad pack — no single-episode release exists — the episode is left as a gap and the pack is surfaced as an explicit **offer** ("only a Season 1 pack covers it … Grab the pack"), so the over-grab is your choice, not an automatic one.
 
+When releases exist but none matches your quality preference, the board says so instead of leaving a bare gap — *"Nothing matching your quality preference"* — and **Show them** lists the lower-quality candidates with their real resolution. Grabbing one takes it for that title only; your quality preference is unchanged.
+
 The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered (or left as a too-small slice of a pack). A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered.
 
 When you pick a title in media mode, the plan opens in a modal:
@@ -44,6 +46,7 @@ When you pick a title in media mode, the plan opens in a modal:
 - **Options** opens the swap picker with every alternative the searches have already seen. Because the search stops as soon as everything is covered, the picker can start sparse or empty — **Find more** runs that span's own searches on demand and fills it (already-fresh searches are reused, so it's cheap).
 - **✕** on a release row removes it: the release is excluded from the whole plan and the planner re-solves without it. Don't want the all-in-one pack at all? Remove it and the next search drills down to season packs instead.
 - **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
+- **Track only** (on a show's episode picker) and **Track release** (on a movie's confirmation) follow the title's future releases through release tracking without downloading anything now.
 - **Approve & grab** sends every assigned release to your download client as one tracked download (a *pursuit*).
 - **Discard** drops the proposal — nothing was grabbed.
 
@@ -52,7 +55,7 @@ Two handoffs connect plans to [Release Tracking](Release-Tracking):
 - **Track these later** — when some episodes can't be found yet, one click hands the missing ones to release tracking, which keeps watching indexers and grabs them when they appear.
 - **Grab future episodes** — a toggle on the plan; when the download completes, the show is added to release tracking so future episodes arrive automatically.
 
-Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them.
+Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 
 ## Pursuits
 

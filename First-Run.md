@@ -29,7 +29,7 @@ Open the listed URL in any browser. You'll land on the library page — empty on
 
 ## 2. Set your TMDB API key
 
-Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and save. Click **Test connection** to confirm the key works — TMDB-dependent features (Rematch, Track New Releases, Review → Search TMDB) only appear once the test passes.
+Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and save. Click **Test connection** to confirm the key works — TMDB-dependent features (Rematch, the Incoming page's Track something card, Review → Search TMDB) only appear once the test passes.
 
 See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 

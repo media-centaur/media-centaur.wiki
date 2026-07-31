@@ -39,7 +39,7 @@ A new tracked item is created automatically when:
 - A new movie is added to a movie series you already own.
 - TMDB announces a new season of a TV series in your library.
 
-To stop tracking an item, open its detail panel (click the entry, or focus it and press Enter / A on the gamepad) and choose **Stop tracking**. The item is removed and won't be re-added unless TMDB drops it and re-adds it later. To add a title you don't own yet — an upcoming movie, say — use the **Track something** card at the end of the Coming up shelf; it searches TMDB and follows the title.
+To stop tracking an item, open its detail panel (click the entry, or focus it and press Enter / A on the gamepad) and choose **Stop tracking**. The item is removed and won't be re-added unless TMDB drops it and re-adds it later. To add a title you don't own yet — an upcoming movie, say — use the **Track something** card at the end of the Coming up shelf: it puts you in the Incoming search box, where shows from your library you aren't tracking yet appear as one-click Track cards, and typing searches TMDB for everything else. From a search result you can also track without downloading — **Track only** on a show's episode picker, **Track release** on a movie's confirmation.
 
 ## Automatic downloads
 
