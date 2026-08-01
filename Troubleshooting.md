@@ -236,3 +236,21 @@ pack the search found (named by episode range or "2nd Season") that you can
 approve. If no later-run release exists yet, they keep being searched as they
 become available. See
 [FAQ → Why didn't my season pack finish the show?](FAQ#why-didnt-my-season-pack-finish-the-show).
+
+## SABnzbd says "Repair failed, not enough blocks"
+
+The articles that make up the download are missing or damaged on your usenet
+provider, and the release didn't include enough par2 repair blocks to
+reconstruct them. This is a property of that particular upload — retrying it
+fails the same way.
+
+Media Centaur handles it without you: the failed job is cancelled and the
+pursuit automatically pivots to a different release. The exact SABnzbd message
+appears on the pursuit while the failed job is in the queue, and stays on the
+pursuit's timeline afterwards ("Auto-cancelled — download failed" with the
+message underneath). The pursuit detail and **Settings → Acquisition** both
+carry an **Open SABnzbd** link if you want the full job log.
+
+If *every* release of an older title fails this way, your provider's retention
+is likely too short for it — a provider or indexer with deeper retention is the
+fix, not more retries.

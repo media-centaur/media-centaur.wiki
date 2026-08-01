@@ -105,7 +105,7 @@ Press **Detect from Prowlarr** to pre-fill both forms from Prowlarr's configured
 
 Click **Test connection** on each form when you're done. Each slot needs its own passing test — Incoming's download features appear once Prowlarr plus at least one client have passing tests.
 
-SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release.
+SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release — SABnzbd's exact message (e.g. "Repair failed, not enough repair blocks") is shown on the pursuit and kept on its timeline, and the pursuit detail offers an **Open SABnzbd** link to the client's own job log. See [Troubleshooting → SABnzbd says "Repair failed, not enough blocks"](Troubleshooting#sabnzbd-says-repair-failed-not-enough-blocks).
 
 ### Why passwords and API keys are UI-only
 
