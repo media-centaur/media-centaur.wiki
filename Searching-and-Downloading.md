@@ -1,33 +1,27 @@
 # Searching & Downloading
 
-Searching and downloading happens on the **Incoming** page (`/incoming`, in the sidebar's Watch group), which also carries the release-tracking shelf. The page is always visible; the download features described here — release search, plans, grabs — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then, Incoming shows only its tracking side (see [Release Tracking](Release-Tracking)). Old `/download` links and bookmarks redirect to `/incoming`.
+Searching and downloading happens on the **Incoming** page (`/incoming`, in the sidebar's Watch group), which also carries release tracking's Coming up tab. The page is always visible; the download features described here — release search, plans, grabs — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then, Incoming shows only its tracking side (see [Release Tracking](Release-Tracking)). Old `/download` links and bookmarks redirect to `/incoming`.
 
-Top to bottom, the page:
+The page opens with the search box; below it, three tabs hold everything else:
 
-| Zone | What's there |
+| Tab | What's there |
 |---|---|
-| Search | Media mode (search TMDB for a title) or release mode (search your indexers directly) |
-| Coming up | Tracked releases as a shelf — see [Release Tracking](Release-Tracking) |
-| Draft plans | Proposed plans awaiting your approval; durable across reloads |
-| In flight | Live downloads, with progress |
-| Recently landed | The newest outcomes; **View all** expands it in place into the full archive, with Failed / Cancelled / Succeeded filters and a title search |
-| Other downloads | Client torrents that match no tracked pursuit |
-| Storage | Free space on the drives downloads land on |
+| Coming up | Tracked releases as a date-ordered agenda — see [Release Tracking](Release-Tracking) |
+| Activity | What's moving now: draft plans awaiting your approval (durable across reloads), live downloads with progress, and client torrents that match no tracked pursuit |
+| History | The open archive of finished downloads, with Failed / Cancelled / Succeeded filters and a title search |
+
+The page opens on the tab that matters — Activity while something is in flight, Coming up otherwise. A small warning glyph appears beside the tabs when something needs you: a drive running low on space, Prowlarr unreachable, or indexers sitting out after failed searches. Hover it for the details — per-drive usage bars, which indexer and when it retries. While everything is healthy the glyph is absent.
 
 The acquisition side revolves around three ideas: the **search box**, **download plans**, and **pursuits**.
 
-## Free space at a glance
-
-Storage sits at the bottom of the page: how much room is left on the drives your downloads land on — e.g. *"288 GiB free on /mnt/videos"* — so you can tell before you grab whether it'll fit. While space is healthy it stays a single quiet line. If a drive runs low, or you keep media directories on more than one disk, it opens into a per-drive breakdown with a usage bar for each. Only drives that actually hold a media directory are shown, since that's where downloads go.
-
 ## The search box
 
-The hero search at the top of the page has two modes:
+The search box at the top of the page has two modes:
 
-- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB; results open in a panel over the page. The best match is previewed in a spotlight — poster, year, a short description, and a **Tracked** tag where release tracking already follows the title — and pointing at (or navigating to) any other result previews it the same way, so you can confirm a match before committing. Picking a title (the row, or the spotlight's button) starts a **download plan** for it. Click anywhere else to close the panel. With the field empty, clicking into it shows shows from your library you aren't tracking yet as one-click **Track** cards — the **Track something** card on the shelf drops you here too.
+- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB and the results list right in the page — no floating panel; clearing the query is the only dismissal. Each row carries the one verb that fits it: **Plan** for a released title (starts a **download plan**), **Track** for one that isn't out yet (hands it to release tracking). Chips above the results narrow them to upcoming or released titles.
 - **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
-The toggle between modes lives inside the search card.
+The mode switch is the hint line under the box — the inactive mode's name is the link.
 
 ## Download plans
 

@@ -10,7 +10,7 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## Where it appears
 
-Tracked items appear as the **Coming up** shelf on the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group). One card per tracked title, nearest first, carrying its next release: a date badge that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6) and a status pill. A whole season dropping on one day collapses into one "all N episodes at once" card. Past the first six titles the shelf caps — **Show all N** grows it in place. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — sit in a quiet **"Also tracking"** line under the shelf.
+Tracked items fill the **Coming up** tab on the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group). One row per tracked title, nearest first, carrying its next release: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6) and a status pill. A whole season dropping on one day collapses into one "all N episodes at once" row. Past the first six titles the list caps — **Show all N** grows it in place. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — sit in a quiet **"Also tracking"** line under the list.
 
 The status pills:
 
@@ -39,7 +39,7 @@ A new tracked item is created automatically when:
 - A new movie is added to a movie series you already own.
 - TMDB announces a new season of a TV series in your library.
 
-To stop tracking an item, open its detail panel (click the entry, or focus it and press Enter / A on the gamepad) and choose **Stop tracking**. The item is removed and won't be re-added unless TMDB drops it and re-adds it later. To add a title you don't own yet — an upcoming movie, say — use the **Track something** card at the end of the Coming up shelf: it puts you in the Incoming search box, where shows from your library you aren't tracking yet appear as one-click Track cards, and typing searches TMDB for everything else. From a search result you can also track without downloading — **Track only** on a show's episode picker, **Track release** on a movie's confirmation.
+To stop tracking an item, open its detail panel (click the entry, or focus it and press Enter / A on the gamepad) and choose **Stop tracking**. The item is removed and won't be re-added unless TMDB drops it and re-adds it later. To add a title you don't own yet — an upcoming movie, say — type it into the Incoming search box: a result that isn't out yet offers **Track** directly, and from a released title's plan you can also track without downloading — **Track only** on a show's episode picker, **Track release** on a movie's confirmation.
 
 ## Automatic downloads
 

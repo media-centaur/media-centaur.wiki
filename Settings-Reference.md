@@ -49,7 +49,9 @@ Each toggle takes effect immediately and persists across restarts.
 ### Preferences
 
 - **Spoiler-free mode** — hide episode titles, descriptions, and thumbnails for unwatched episodes (and season 2+ episodes of shows you haven't started). Toggle on/off anytime.
-- **Interface scale** — resize the whole interface, from 80% to 150%. Handy when you're sitting across the room or running a high-DPI display. The change applies instantly, no restart.
+- **Library backdrop** — show ambient artwork from your library behind the Library page. On by default; the darkened background depth stays even when this is off.
+- **Incoming backdrop** — the same, for the Incoming page.
+- **Interface scale** — resize the whole interface, from 100% to 200%. Handy when you're sitting across the room or running a high-DPI display. The change applies instantly, no restart.
 
 ### Controls
 
