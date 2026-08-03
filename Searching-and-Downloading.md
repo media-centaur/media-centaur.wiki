@@ -8,7 +8,7 @@ The page opens with the search box; below it, three tabs hold everything else:
 |---|---|
 | Coming up | Tracked releases as a date-ordered agenda — see [Release Tracking](Release-Tracking) |
 | Activity | What's moving now: draft plans awaiting your approval (durable across reloads), live downloads with progress, and client torrents that match no tracked pursuit |
-| History | The open archive of finished downloads, with Failed / Cancelled / Succeeded filters and a title search |
+| History | The archive of finished downloads, grouped under date headers (Today, Yesterday, This week, then by month) with Failed / Cancelled / Succeeded filters and a title search. It loads the most recent entries first — **Show older** at the bottom reveals more. Filters and search always cover the whole archive, not just what's loaded |
 
 The page opens on the tab that matters — Activity while something is in flight, Coming up otherwise. A small warning glyph appears beside the tabs when something needs you: a drive running low on space, Prowlarr unreachable, or indexers sitting out after failed searches. Hover it for the details — per-drive usage bars, which indexer and when it retries. While everything is healthy the glyph is absent.
 
