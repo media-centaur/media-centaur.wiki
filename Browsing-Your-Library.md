@@ -52,6 +52,8 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 The sidebar groups Watch surfaces (Home, Library, Incoming) at the top and System surfaces (Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
+The **Collapse** control at the bottom shrinks the sidebar to an icon-only rail; point at an icon (or highlight it with the keyboard or a controller) and its label appears next to it. The choice persists across restarts.
+
 ## Entity pages
 
 Opening a TV series drills into its seasons and episodes. Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
