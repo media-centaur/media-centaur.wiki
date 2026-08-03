@@ -10,7 +10,7 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## Where it appears
 
-Tracked items fill the **Coming up** tab on the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group). One row per tracked title, nearest first, carrying its next release: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6) and a status pill. A whole season dropping on one day collapses into one "all N episodes at once" row. Past the first six titles the list caps — **Show all N** grows it in place. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — sit in a quiet **"Also tracking"** line under the list.
+Tracked items fill the **Coming up** tab on the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group). One row per tracked title, nearest first, carrying its next release: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6) and a status pill. A whole season dropping on one day collapses into one "all N episodes at once" row. Past the first six titles the list caps — **Show all N** grows it in place. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — sit collapsed behind a **"Not scheduled yet · N"** line at the end of the list; click it to show them as rows, with the media type in place of a date. They open and manage exactly like dated rows.
 
 The status pills:
 
@@ -18,13 +18,13 @@ The status pills:
 |---|---|
 | **Landed** | You already have it |
 | **In pursuit** | Released and being grabbed now — click the pill to jump to the live download lower on the page |
-| **Armed** | A future release that will auto-grab when it drops — shown only when a grab will genuinely fire |
+| **Will grab** | A future release that will be grabbed automatically the moment it appears — shown only when a grab will genuinely fire |
 | **Tracked** | Dated, but won't auto-grab (auto-grab is off for it, or Prowlarr isn't configured) |
 | **In theaters** | A movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one |
 
-Click any card to open its **detail panel** — the title's automation toggle, its full release timeline, recent activity, and a Stop-tracking control.
+Click any row to open the **title modal** — the next release up top, the title's automation toggle, its full release timeline, recent activity, and a Stop-tracking control. The modal has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it.
 
-A movie with both a digital and a physical date grabs **once**. In the detail timeline the earliest date shows **Auto-grabbing**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
+A movie with both a digital and a physical date grabs **once**. In the timeline the earliest date shows **Will grab**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
 
 Older bookmarks pointing at `/upcoming` or `/?zone=upcoming` redirect to `/incoming` automatically.
 
