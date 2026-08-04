@@ -56,7 +56,11 @@ The sidebar rests as an icon-only rail and expands to show labels while your poi
 
 ## Entity pages
 
-Opening a TV series drills into its seasons and episodes. Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
+Opening a TV series shows where you are in it at the top of the page: the next episode's position in large type (`S4 · E10` — never the title, so spoiler-free mode holds), a progress line along the bottom edge of the artwork for the current season, and a one-line summary beneath (`21m · 9 of 22 this season · 49% of the series`). A fully watched series shows **Series complete** instead of a next episode.
+
+Seasons open collapsed. Each header row shows the season and how much of it remains ("13 remaining", or "watched" with a check); click a season to expand it into one-line episode rows — number, title, runtime, watched toggle. Clicking a row plays it. The small chevron on a row reveals that episode's synopsis and thumbnail; spoiler-free blurring applies there the same as anywhere else.
+
+Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
 
 [![Movie detail](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/library-detail-movie.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/library-detail-movie.png)
 
