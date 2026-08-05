@@ -51,7 +51,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Spoiler-free mode** — hide episode titles, descriptions, and thumbnails for unwatched episodes (and season 2+ episodes of shows you haven't started). Toggle on/off anytime.
 - **Library backdrop** — show ambient artwork from your library behind the Library page. Off by default; the darkened background depth is there either way.
 - **Incoming backdrop** — the same, for the Incoming page.
-- **Interface scale** — enlarge the interface, from 100% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away or personal taste. Browser zoom still works independently. The change applies instantly, no restart.
+- **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
 ### Controls
 
