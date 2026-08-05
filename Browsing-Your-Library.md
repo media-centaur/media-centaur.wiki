@@ -58,7 +58,9 @@ The sidebar rests as an icon-only rail and expands to show labels while your poi
 
 Opening a TV series shows where you are in it at the top of the page: the Play button names the next episode by position (`Play S4E10` — never the title, so spoiler-free mode holds), and a progress line along the bottom edge of the artwork shows how far through the current season you are. A fully watched series offers **Watch again**. The description sits beside the play controls.
 
-Seasons open collapsed. Each header row shows the season and how much of it remains ("13 remaining", or a check once it's fully watched); click a season to expand it into one-line episode rows — number, title, runtime, watched toggle. Clicking a row plays it. The small chevron on a row reveals that episode's synopsis and thumbnail; **Show details** above the season list opens them for every row at once. Spoiler-free blurring applies there the same as anywhere else.
+A series you're partway through opens on the season holding your next episode, scrolled to it — the block at the top stays pinned there as you scroll, so you can see where you are and what's next at the same time. A series you haven't started opens on the artwork with its first season expanded below. A fully watched series opens with every season collapsed.
+
+Each header row shows the season and how much of it remains ("13 remaining", or a check once it's fully watched); click a season to expand or collapse it. Episodes are one-line rows — number, title, runtime, watched toggle. Clicking a row plays it. The small chevron on a row reveals that episode's synopsis and thumbnail; **Show details** above the season list opens them for every row at once. Spoiler-free blurring applies there the same as anywhere else.
 
 Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
 
