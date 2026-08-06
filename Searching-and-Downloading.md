@@ -18,7 +18,7 @@ The acquisition side revolves around three ideas: the **search box**, **download
 
 The search box at the top of the page has two modes:
 
-- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB and the results list right in the page — no floating panel; clearing the query is the only dismissal. Each row carries the one verb that fits it: **Plan** for a released title (starts a **download plan**), **Track** for one that isn't out yet (hands it to release tracking). Chips above the results narrow them to upcoming or released titles.
+- **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB and the results list right in the page — no floating panel; clearing the query is the only dismissal. Each row carries the one verb that fits it: **Download** for a released title (which opens a **download plan** to steer first), **Track release** for one that isn't out yet (hands it to release tracking). Chips above the results narrow them to upcoming or released titles.
 - **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
 The mode switch is the hint line under the box — the inactive mode's name is the link.
@@ -40,8 +40,8 @@ When you pick a title in media mode, the plan opens in a modal:
 - **Options** opens the swap picker with every alternative the searches have already seen. Because the search stops as soon as everything is covered, the picker can start sparse or empty — **Find more** runs that span's own searches on demand and fills it (already-fresh searches are reused, so it's cheap).
 - **✕** on a release row removes it: the release is excluded from the whole plan and the planner re-solves without it. Don't want the all-in-one pack at all? Remove it and the next search drills down to season packs instead.
 - **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
-- **Track only** (on a show's episode picker) and **Track release** (on a movie's confirmation) follow the title's future releases through release tracking without downloading anything now.
-- **Approve & grab** sends every assigned release to your download client as one tracked download (a *pursuit*).
+- **Track only** (on a show's episode picker) follows the show's future episodes through release tracking without downloading anything now. A movie's confirmation carries the same offer as **Track release**, but only while the movie isn't out yet — once it's released there's no future release to wait for.
+- **Approve plan** sends every assigned release to your download client as one tracked download (a *pursuit*). The footer beside it shows what you're approving: coverage, release count, total size.
 - **Discard** drops the proposal — nothing was grabbed.
 
 Two handoffs connect plans to [Release Tracking](Release-Tracking):
