@@ -19,7 +19,7 @@ Every control on the page — filter pills, search input, date badge, event list
 
 ## Pruning history
 
-To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row, press Enter / A on the delete affordance, and confirm.
+To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row and press Enter / A on the delete affordance. It goes immediately — there is no confirmation and no undo, so the row is gone once you press it. Watching the title again records a new event.
 
 There is currently no bulk-delete; the page is meant for review and ad-hoc cleanup, not mass editing.
 

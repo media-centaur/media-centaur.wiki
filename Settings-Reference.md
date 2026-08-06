@@ -62,7 +62,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
 - **Media Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
-- **Excluded Directories** — paths (and their subtrees) inside a media directory that the watcher ignores entirely. Add or remove via the dialog. Changes take effect immediately — no restart.
+- **Excluded Directories** — paths (and their subtrees) inside a media directory that the watcher ignores entirely. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
 
@@ -168,8 +168,8 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 
 #### Danger Zone (destructive — cannot be undone)
 
-- **Clear database** — permanently deletes every entity, file, image, and watch progress record.
-- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
+- **Clear database** — permanently deletes every entry, file, image, and watch progress record. Your video files are untouched, and a rescan re-imports them, but your watch history and any matches you corrected by hand do not come back. Opens a confirmation you have to answer: Escape and clicking outside it both do nothing, so only **Clear database** or **Cancel** closes it.
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The button arms on the first press and runs on **Confirm**. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
 
 ## Settings edited outside the UI
 
