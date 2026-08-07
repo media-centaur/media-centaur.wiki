@@ -36,7 +36,7 @@ All bindings shown here are **defaults**. Every one of them can be remapped at *
 |---|---|---|
 | Arrow keys | D-pad / Left stick | Move focus |
 | `Enter` | A (button 0) | Select — confirm or activate the focused item |
-| `Esc` | B (button 1) | Back — close a modal or leave the sidebar; press Left at a page's left edge to reach the sidebar |
+| `Esc` | B (button 1) | Back — leave the region you're in; press Left at a page's left edge to reach the sidebar |
 | `Backspace` | Y (button 3) | Clear — clear the current search or filter |
 | `Tab` / `Shift+Tab` | — | Walk focus through the page (web default) |
 | `` ` `` | — | Toggle the Console drawer |
@@ -59,6 +59,23 @@ Zones are the major regions of a page (sidebar, toolbar, grid, detail). Use thes
 `Enter` / A on a card opens its detail view; press Play (`p` / Menu) from the grid or detail view to start playback directly.
 
 The focus context is aware of which page you're on — the input system's nav graph routes the key/button to the right behaviour for that screen.
+
+### In a title's detail view
+
+A detail view has two parts: the row of buttons (Play, More info, Manage) and the list below it — seasons and episodes for a series, the films in a collection, extras for anything.
+
+| Keyboard | Gamepad | Where | Action |
+|---|---|---|---|
+| Left / Right | D-pad | Button row | Move between Play, More info and Manage |
+| Down | D-pad | Button row | Enter the list, on the episode Play would play |
+| Up / Down | D-pad | List | Move through seasons and episodes |
+| Right | D-pad | List | Open the season under the cursor, or reach an episode's own controls |
+| Left | D-pad | List | Close the season you're in, landing on its heading |
+| `Enter` | A | Season heading | Open or close it |
+| `Esc` | B | List | Back to the Play button, from wherever you are in the list |
+| `Esc` | B | Button row | Close the detail view |
+
+Coming back down to the list returns you to where you left off, not to the top.
 
 ## In mpv (during playback)
 
