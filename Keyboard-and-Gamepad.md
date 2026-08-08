@@ -62,17 +62,21 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ### In a title's detail view
 
-A detail view has two parts: the row of buttons (Play, Cast, Manage) and the list below it — seasons and episodes for a series, the films in a collection, extras for anything.
+A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, the films in a collection, extras for anything. The Cast button swaps the body for the cast grid.
 
 | Keyboard | Gamepad | Where | Action |
 |---|---|---|---|
 | Left / Right | D-pad | Button row | Move between Play, Cast and Manage |
-| Down | D-pad | Button row | Enter the list, on the episode Play would play |
+| Down | D-pad | Button row | Enter the body — the list on the episode Play would play, the cast grid on its first card |
 | Up / Down | D-pad | List | Move through seasons and episodes |
 | Right | D-pad | List | Open the season under the cursor, or reach an episode's own controls |
 | Left | D-pad | List | Close the season you're in, landing on its heading |
 | `Enter` | A | Season heading | Open or close it |
-| `Esc` | B | List | Back to the Play button, from wherever you are in the list |
+| Arrows | D-pad | Cast grid | Move between cast members, including the Show more button at the bottom |
+| Up | D-pad | Cast grid, top row | Back up to the button row |
+| `Enter` | A | Cast member | Open their TMDB page |
+| `Enter` | A | Show more button | Reveal more cast; the cursor returns to the card you came from |
+| `Esc` | B | List or cast grid | Back to the Play button, from wherever you are |
 | `Esc` | B | Button row | Close the detail view |
 
 Coming back down to the list returns you to where you left off, not to the top.
