@@ -72,6 +72,7 @@ A detail view has two parts: the row of buttons (Play, Cast, Manage) and the bod
 | Right | D-pad | List | Open the season under the cursor, or reach an episode's own controls |
 | Left | D-pad | List | Close the season you're in, landing on its heading |
 | `Enter` | A | Season heading | Open or close it |
+| Right / Left | D-pad | Manage folder row | Open or close the folder — same as seasons; Right again reaches its Delete |
 | Arrows | D-pad | Cast grid | Move between cast members, including the Show more button at the bottom |
 | Up | D-pad | Cast grid, top row | Back up to the button row |
 | `Enter` | A | Cast member | Open their TMDB page |
