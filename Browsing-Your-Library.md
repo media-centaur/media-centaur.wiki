@@ -56,7 +56,7 @@ The sidebar rests as an icon-only rail and expands to show labels while your poi
 
 ## Entity pages
 
-Opening a TV series shows where you are in it at the top of the page: the Play button names the next episode by position (`Play S4E10` — never the title, so spoiler-free mode holds), and a progress line along the bottom edge of the artwork shows how far through the current season you are. A fully watched series offers **Watch again**. The description sits beside the play controls.
+Opening a TV series shows where you are in it at the top of the page: the Play button names the next episode by position (`Play S4E10` — never the title, so spoiler-free mode holds), and a progress line along the bottom edge of the artwork shows how much of the series you have watched. A fully watched series offers **Watch again**. The description sits beside the play controls.
 
 A series you're partway through opens on the season holding your next episode, scrolled to it — the block at the top stays pinned there as you scroll, so you can see where you are and what's next at the same time. A series you haven't started opens on the artwork with its first season expanded below. A fully watched series opens with every season collapsed.
 
