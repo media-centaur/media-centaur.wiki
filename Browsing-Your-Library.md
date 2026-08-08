@@ -62,7 +62,9 @@ A series you're partway through opens on the season holding your next episode, s
 
 Each header row shows the season and how much of it remains ("13 remaining", or a check once it's fully watched); click a season to expand or collapse it. Episodes are one-line rows — number, title, runtime, watched toggle. Clicking a row plays it. The small chevron on a row reveals that episode's synopsis and thumbnail; **Show details** above the season list opens them for every row at once. Spoiler-free blurring applies there the same as anywhere else.
 
-Opening a movie series shows the child films. Each leaf item shows its file, resolution, and whether you've watched it.
+Opening a movie collection works the same way: the page opens at the film you'd continue with, the progress line under the artwork spans the whole collection, and the films are one-line rows — title, year, runtime, watched toggle. The chevron on a row reveals that film's poster and synopsis.
+
+Opening a movie shows the essentials — artwork, Play, and the synopsis — with the cast one press away behind the **Cast** button.
 
 [![Movie detail](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/library-detail-movie.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/library-detail-movie.png)
 
