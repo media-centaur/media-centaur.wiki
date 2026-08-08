@@ -62,11 +62,11 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ### In a title's detail view
 
-A detail view has two parts: the row of buttons (Play, More info, Manage) and the list below it — seasons and episodes for a series, the films in a collection, extras for anything.
+A detail view has two parts: the row of buttons (Play, Cast, Manage) and the list below it — seasons and episodes for a series, the films in a collection, extras for anything.
 
 | Keyboard | Gamepad | Where | Action |
 |---|---|---|---|
-| Left / Right | D-pad | Button row | Move between Play, More info and Manage |
+| Left / Right | D-pad | Button row | Move between Play, Cast and Manage |
 | Down | D-pad | Button row | Enter the list, on the episode Play would play |
 | Up / Down | D-pad | List | Move through seasons and episodes |
 | Right | D-pad | List | Open the season under the cursor, or reach an episode's own controls |
