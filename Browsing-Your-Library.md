@@ -75,7 +75,7 @@ Indie and public-domain content that TMDB doesn't carry episode stills for still
 From an entity page, you can:
 
 - **Play** — start playback with resume handled automatically.
-- **Cast** — who's in it: the cast with photos and character names (with a filter and **Show more** for long-running series), plus the director and writers for a movie. Each card links to the person's TMDB page.
+- **Cast** — who's in it: the cast with photos, character names, and episode counts. For a series, the cast of the episode you'd get by pressing Play leads, with everyone else under *Other episodes* — both ordered by how many episodes each person appears in (with a filter and **Show more** for long-running series). Movies show the director and writers above the grid. Each card links to the person's TMDB page.
 - **Manage** (the cog) — your files, with each file's technical details probed from the file itself: resolution, video codec, audio format, and subtitle languages. Existing libraries are probed once in the background after updating, so details may take a little while to fill in on a large library.
 - **Mark watched** / **mark unwatched** — manually adjust progress.
 - **View identifiers** — the TMDB ID and any other linked external IDs.
