@@ -76,6 +76,7 @@ A detail view has two parts: the row of buttons (Play, Cast, Manage) and the bod
 | Down | D-pad | Manage tool row | Drop into the folder list |
 | Right / Left | D-pad | Manage folder row | Open or close the folder — same as seasons; Right again reaches its Delete |
 | Arrows | D-pad | Cast grid | Move between cast members, including the Show more button at the bottom |
+| Up | D-pad | List, top row | Back up to what's above — the Manage tool row when it's showing, else the button row |
 | Up | D-pad | Cast grid, top row | Back up to the button row |
 | `Enter` | A | Cast member | Open their TMDB page |
 | `Enter` | A | Show more button | Reveal more cast; the cursor returns to the card you came from |
