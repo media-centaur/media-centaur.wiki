@@ -9,7 +9,7 @@ The Library page (`/library`) is the catalog browser — a grid of every top-lev
 The Library page is a single-purpose surface: a poster grid with a toolbar.
 
 - **Type tabs** — All / Movies / TV / Movie Series / Videos. Counts shown per tab.
-- **Sort** — recently added, alphabetical, or by year.
+- **Sort** — recently added, recently watched, alphabetical, or by year. Recently watched puts the titles you played most recently first; titles you have never played sort last.
 - **Filter** — text search across titles.
 - **Poster grid** — every entity, with poster artwork, title, year, and a small progress indicator if you've started watching.
 
