@@ -9,7 +9,7 @@ The Home page (`/`) is your cinematic landing — the first thing you see when y
 Top to bottom:
 
 1. **Hero** — one large rotating featured title, with backdrop, year, runtime, genre, overview, and Play / Details actions. The hero rotates day-by-day so it's stable while you're browsing but fresh tomorrow.
-2. **Continue Watching** — backdrop cards for in-progress titles, with progress bars. Resume what you were watching in one click. *See all →* goes to [Library](Browsing-Your-Library) pre-filtered to in-progress.
+2. **Continue Watching** — backdrop cards for in-progress titles, with progress bars. Resume what you were watching in one click. *See all →* goes to [Library](Browsing-Your-Library) sorted by recently watched.
 3. **Recently Added** — newest titles in your library, as posters. *See all →* goes to [Library](Browsing-Your-Library).
 4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live acquisition badge: **Completed** (in library), **Downloading**, **Watching** (aired — release tracking grabs it when a release appears), or **Searching**. *See all →* goes to [Incoming](Release-Tracking).
 
