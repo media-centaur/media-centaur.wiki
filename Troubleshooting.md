@@ -193,7 +193,7 @@ Reports help the project.
 
 ## Reporting a problem to the developer
 
-The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (File Watcher, Import, Metadata, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears.
+The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (File Watcher, Import, Metadata, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears. While any tile shows an error, the Status icon also carries a small red dot; it stays until the underlying issue is resolved or dismissed, so a glance at the sidebar tells you whether something is broken right now.
 
 The board keeps itself tidy so it reflects what's happening **now**, not a growing pile of history:
 
