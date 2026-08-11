@@ -8,6 +8,7 @@ Your library data lives in three places. Back up all three and you can restore a
 |---|---|
 | `~/.local/share/media-centaur/media-centaur.db` | The SQLite database — library entities, watch progress, watch history, media directories, excluded directories, all settings edited in the UI (TMDB key, Prowlarr credentials, mpv paths, etc.), release tracking, acquisition grabs. **This is by far the most important file** — virtually everything you've configured lives here. |
 | `<media_dir>/.media-centaur/images/` | Downloaded artwork (posters, backdrops, logos, thumbs). One such directory lives inside **each** of your media directories (override-able per-directory in Settings). Losing these means re-downloading from TMDB — bandwidth and time, not catastrophic. |
+| `~/.local/share/media-centaur/images/tmdb/` | **Skippable.** Temporary artwork for titles you track or download that aren't in your library yet. Media Centaur re-downloads it on demand and cleans it up automatically (7 days after last use, once nothing references the title), so there's no need to back it up. |
 | `~/.config/media-centaur/media-centaur.toml` | Tiny config file — only `port` and an optional `database_path` live here. Trivially easy to recreate by hand, but backing it up avoids retyping. |
 
 ## Notes
