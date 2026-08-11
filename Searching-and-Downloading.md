@@ -31,6 +31,14 @@ When the only release covering a wanted episode is an over-broad pack — no sin
 
 When releases exist but none matches your quality preference, the board says so instead of leaving a bare gap — *"Nothing matching your quality preference"* — and **Show them** lists the lower-quality candidates with their real resolution. Grabbing one takes it for that title only; your quality preference is unchanged.
 
+When something can't be found at all, the gap banner states what the search actually established, not a generic "not available":
+
+- *"N results came back, but none looked like this movie"* — releases exist under similar names but none passed the title match. The line beneath shows the exact queries that ran and when. **Show them anyway** lists every rejected release with the reason it was rejected (didn't match this title / flagged suspicious / you excluded this earlier) — if the matcher got one wrong, choosing it assigns it to the plan. That's the recourse when you're sure a release *is* the right title.
+- *"No indexer had anything for this title"* — the searches ran and genuinely returned nothing. Searching by hand with the same queries won't find more; a different query might.
+- *"Nothing in the last known results (from N hours ago)"* — the emptiness is cached knowledge, not a fresh check. **Search again** asks your indexers live.
+
+TV plans show the same diagnosis summed across the missing episodes (with the episode list in the evidence line); the rejected-release list is currently movie-only.
+
 The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered (or left as a too-small slice of a pack). A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered.
 
 When you pick a title in media mode, the plan opens in a modal:
