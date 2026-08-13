@@ -62,7 +62,7 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ### In a title's detail view
 
-A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, the films in a collection, extras for anything. The Cast button swaps the body for the cast grid.
+A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, extras for anything. The Cast button swaps the body for the cast grid. A movie collection adds a poster strip between the two: **Down** from the buttons lands on the poster of the film currently showing, **Left**/**Right** move along the strip, and **A**/**Enter** switches the page to that film.
 
 | Keyboard | Gamepad | Where | Action |
 |---|---|---|---|

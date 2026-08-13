@@ -62,7 +62,7 @@ A series you're partway through opens on the season holding your next episode, s
 
 Each header row shows the season and how much of it remains ("13 remaining", or a check once it's fully watched); click a season to expand or collapse it. Episodes are one-line rows — number, title, runtime, watched toggle. Clicking a row plays it. The small chevron on a row reveals that episode's synopsis and thumbnail; **Show details** above the season list opens them for every row at once. Spoiler-free blurring applies there the same as anywhere else.
 
-Opening a movie collection works the same way: the page opens at the film you'd continue with, the progress line under the artwork spans the whole collection, and the films are one-line rows — title, year, runtime, watched toggle. The chevron on a row reveals that film's poster and synopsis.
+Opening a movie collection shows one film at full size — the one you'd continue with — exactly as if you had opened that movie on its own: its artwork, synopsis, runtime, Play button, and its own **Cast** view. A line above the title says where you are in the collection ("Part 2 of 3"). Below the play controls, a strip of posters covers the whole collection: a check marks films you've watched, a progress line marks the one you're partway through, and an announced-but-unreleased part appears as a muted tile with its release date. Clicking a poster switches the page to that film — it never starts playback; Play does that. The watched toggle next to Play applies to the film currently showing.
 
 Opening a movie shows the essentials — artwork, Play, and the synopsis — with the cast one press away behind the **Cast** button.
 
