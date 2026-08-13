@@ -64,7 +64,7 @@ Each header row shows the season and how much of it remains ("13 remaining", or 
 
 Opening a movie collection shows one film at full size — the one you'd continue with — exactly as if you had opened that movie on its own: its artwork, synopsis, runtime, Play button, and its own **Cast** view. A line above the title says where you are in the collection ("Part 2 of 3"). Below the play controls, a strip of posters covers the whole collection: a check marks films you've watched, a progress line marks the one you're partway through, and an announced-but-unreleased part appears as a muted tile with its release date. Clicking a poster switches the page to that film — it never starts playback; Play does that. The watched toggle next to Play applies to the film currently showing.
 
-Opening a movie shows the essentials — artwork, Play, and the synopsis — with the cast one press away behind the **Cast** button.
+Opening a movie shows the essentials — artwork, Play, and the synopsis — with the cast one press away behind the **Cast** button. A movie you're partway through carries the same progress line along the bottom edge of the artwork a series does, and the facts line under it shows the time left ("29m left") in place of the release status. This applies to a collection's films too: the line shows the film currently on the page, while the poster strip below keeps the per-film marks.
 
 [![Movie detail](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/library-detail-movie.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/library-detail-movie.png)
 
