@@ -24,7 +24,7 @@ Some films TMDB tracks are part of a collection — a trilogy's three parts, a f
 
 Add a second film from the same collection later and the two regroup automatically. Remove one and a singleton collection ungroups back into a regular movie tile.
 
-The same rule applies on the [Home page](Home-Page) — Recently added, Continue watching, and the hero rotation all surface single-film collections as the film itself.
+The collection tile is a Library-grid concept. On the [Home page](Home-Page), Continue watching, Recently added, and the hero rotation always show the individual film — its own artwork, its own progress bar — never the collection wrapper. A film you're partway through appears on Continue watching as that film; clicking it opens the collection page with that film already showing. Finish a film and the collection drops off Continue watching until you start the next one — the next part is on the collection page's poster strip when you want it.
 
 ## What it no longer does
 
