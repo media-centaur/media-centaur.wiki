@@ -39,7 +39,7 @@ For each item you can:
 
 ## After confirming
 
-Once confirmed, the Pipeline re-runs metadata and artwork for that file. Within seconds it appears in the library grid.
+Once confirmed, media import re-runs metadata and artwork for that file. Within seconds it appears in the library grid.
 
 ## When new files are added
 

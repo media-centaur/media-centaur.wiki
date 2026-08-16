@@ -29,7 +29,7 @@ Organised sub-folders (one per title, one per season) produce the best matches, 
 
 ## Excluding folders
 
-Some folders are worth skipping entirely. Go to **Settings → Library → Excluded Directories** and add any path you want the watcher to ignore. Files inside excluded directories (and their subdirectories) are skipped by both inotify and manual scans.
+Some folders are worth skipping entirely. Go to **Settings → Library → Excluded Directories** and add any path you want Media Centaur to ignore. Files inside excluded directories (and their subdirectories) are skipped by both inotify and manual scans.
 
 Common candidates: incomplete-download directories, personal videos, behind-the-scenes extras you don't want catalogued.
 
@@ -41,13 +41,13 @@ Files that are explicitly deleted are removed from the library immediately regar
 
 ## After adding a directory
 
-The Watcher starts scanning the new directory immediately. To check progress:
+File watching starts scanning the new directory immediately. To check progress:
 
 - The **Status** page (`/status`) shows per-directory file counts and last-scan times.
 - **Settings → Library → Scan now** forces a full re-scan of every media directory.
 - Open the Console (`` ` ``) and filter to `:watcher` to watch events in real time.
 
-Library cards appear as the Pipeline identifies each file. No page refresh needed — updates push live via Phoenix LiveView.
+Library cards appear as media import identifies each file. No page refresh needed — updates push live via Phoenix LiveView.
 
 ## Related
 

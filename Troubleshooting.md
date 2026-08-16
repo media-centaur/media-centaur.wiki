@@ -43,12 +43,12 @@ Common causes:
 - **`No such file or directory: ~/.config/media-centaur/media-centaur.toml`** — config wasn't seeded. Copy the default: `cp ~/.local/lib/media-centaur/current/share/defaults/media-centaur.toml ~/.config/media-centaur/media-centaur.toml`.
 - **`SECRET_KEY_BASE not set`** — regenerate it: `mix phx.gen.secret` → paste into `~/.config/media-centaur/secrets.env`.
 
-## The Watcher isn't detecting my files
+## New files aren't being detected
 
 - Confirm the directory is listed in **Settings → Library → Media Directories**.
-- Confirm the **Watchers** toggle is on in **Settings → Services**.
+- Confirm the **File watching** toggle is on in **Settings → Services**.
 - Confirm the file is actually *inside* a media directory (not a symlink into one — inotify doesn't follow symlinks reliably).
-- Check the **Status** page (`/status`) and click the **File Watcher** tile. For each folder it shows what the watcher is actually doing (**v0.86.0 and later**):
+- Check the **Status** page (`/status`) and click the **File watching** tile. For each folder it shows what the watcher is actually doing (**v0.86.0 and later**):
   - **Last scan** — when it last looked and what it found, e.g. *"Last scan 2m ago · 1,432 files · 3 new"*. If this timestamp never advances, the watcher is stuck, not idle.
   - **Files settling** — a freshly added file is held briefly while it finishes copying before it's imported, shown as e.g. *"2 files settling"*. If you just dropped a file, this is the expected, healthy in-between state — give it a few seconds.
   - **A reason when a folder is unavailable** — instead of a bare *"unavailable"*, you'll see why: *"drive not mounted — waiting for it to come back"* (re-attach the drive) or *"inotify-tools not installed — live detection off"* (install it, below).
@@ -193,7 +193,7 @@ Reports help the project.
 
 ## Reporting a problem to the developer
 
-The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (File Watcher, Import, Metadata, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears. While any tile shows an error, the Status icon also carries a small red dot; it stays until the underlying issue is resolved or dismissed, so a glance at the sidebar tells you whether something is broken right now.
+The **Status** page (⚙ Status in the nav) is your health dashboard: one tile per subsystem (File watching, Media import, Metadata, Playback, Updates, …), calm when everything's fine and coloured only when something needs attention. When Media Centaur detects a problem you haven't looked at yet, a small red count appears on the **Status** item in the sidebar — visit the Status page and it clears. While any tile shows an error, the Status icon also carries a small red dot; it stays until the underlying issue is resolved or dismissed, so a glance at the sidebar tells you whether something is broken right now.
 
 The board keeps itself tidy so it reflects what's happening **now**, not a growing pile of history:
 

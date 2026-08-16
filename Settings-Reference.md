@@ -33,9 +33,9 @@ The Health Check card has a **Run setup tour** button that opens the [Setup Tour
 
 ### Services
 
-- **Watchers** — enable / disable the file watcher across all media directories.
-- **Pipeline** — enable / disable the identification pipeline.
-- **Image Pipeline** — enable / disable the background artwork downloader.
+- **File watching** — enable / disable detection of new files across all media directories.
+- **Media import** — enable / disable identifying new files and adding them to the library.
+- **Artwork downloads** — enable / disable the background artwork downloader.
 - **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Incoming page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
 
 Each toggle takes effect immediately and persists across restarts.
@@ -127,11 +127,11 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 ### Media Import
 
 - **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
-- **Skip directories** — folder names the pipeline ignores entirely.
+- **Skip directories** — folder names media import ignores entirely.
 - **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which TMDB matches go to the library automatically; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive.
 - **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
 
-The enable/disable toggle for the import pipeline lives under **Services**, not here.
+The **Media import** toggle lives under **Services**, not here.
 
 ### Playback
 

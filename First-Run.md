@@ -41,9 +41,9 @@ More detail: **[Adding Your Library](Adding-Your-Library)**.
 
 ## 4. Enable the Services
 
-Open **Settings → Services**. Turn on **Watchers**, **Pipeline**, and **Image Pipeline**. The Watcher scans your media directories for video files. The Pipeline identifies them via TMDB. The Image Pipeline downloads artwork.
+Open **Settings → Services**. Turn on **File watching**, **Media import**, and **Artwork downloads**. File watching detects video files in your media directories. Media import identifies them via TMDB. Artwork downloads fetches posters and backdrops.
 
-Give it a minute. Library cards will start to appear in real time as the Pipeline processes your files. No refresh needed — Phoenix LiveView pushes updates live.
+Give it a minute. Library cards will start to appear in real time as media import processes your files. No refresh needed — Phoenix LiveView pushes updates live.
 
 ## 5. (Optional) Configure Prowlarr
 
@@ -51,7 +51,7 @@ If you want Media Centaur to search and grab downloads too, see **[Prowlarr Inte
 
 ## What happens in the background
 
-As the Watcher finds files, the Pipeline processes each one through these stages:
+As file watching finds files, media import processes each one through these stages:
 
 1. **Parse** — extract title, year, season, episode from the filename.
 2. **Search** — look up candidates on TMDB.
@@ -63,4 +63,4 @@ Your files are never moved, renamed, or modified. Media Centaur only reads them.
 
 ## Troubleshooting
 
-See **[Troubleshooting](Troubleshooting)** if the Watcher doesn't detect your files, TMDB isn't matching, or the service won't start.
+See **[Troubleshooting](Troubleshooting)** if new files aren't being detected, TMDB isn't matching, or the service won't start.
