@@ -117,6 +117,9 @@ Defaults applied when a tracked release becomes available — see [Release Track
 - **4K patience (hours)** — wait this long for a 4K release before falling back to 1080p (default 48). Set to 0 to grab the best available immediately.
 - **Minimum quality (final fallback)** — the floor after patience expires: *1080p* or *4K only*.
 - **Maximum quality** — *4K* or *1080p (no 4K)*.
+- **Release size preference** — decides between releases at the same resolution:
+  - *Best fidelity (remuxes first)* (default) — untouched sources win: remux, then WEB-DL, then BluRay encode, then WEBRip/HDTV. Expect large files; a 1080p remux commonly runs 25–30 GB.
+  - *Save space (compact encodes first)* — BluRay encodes win, then WEB-DL, then WEBRip/HDTV, with remux as the last resort. Nothing is ever excluded by this setting — if a remux is the only release, it's still grabbed.
 - **Maximum search attempts** — how many failed search cycles before giving up on a release.
 - **Pack threshold (%)** — grab a season or series pack only when you want at least this share of the episodes it contains (default 75). Below it, picking a few episodes grabs them individually; if the only release covering an episode is an over-broad pack, it's offered as a one-click choice on the plan rather than grabbed for you. Stops one wanted episode from pulling a whole season or series.
 
