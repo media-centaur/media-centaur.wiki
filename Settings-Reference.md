@@ -12,7 +12,7 @@ The Settings page is organised into four groups in the sidebar:
 
 - **System** — version, updates, database, service control.
 - **General** — Services, Preferences, Controls.
-- **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Language, Release Tracking.
+- **Media** — Library, TMDB, Acquisition, Media Import, Playback, Language, Release Tracking.
 - **Infrastructure** — Maintenance, Danger Zone.
 
 Open each section by clicking the corresponding sidebar entry. The URL updates with `?section=<id>` so you can link directly to any tab (e.g. `/settings?section=system`).
@@ -120,14 +120,14 @@ Defaults applied when a tracked release becomes available — see [Release Track
 
 See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 
-### Pipeline
+### Media Import
 
 - **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
 - **Skip directories** — folder names the pipeline ignores entirely.
 - **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which TMDB matches go to the library automatically; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive.
 - **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
 
-The enable/disable toggle for the pipeline lives under **Services**, not here.
+The enable/disable toggle for the import pipeline lives under **Services**, not here.
 
 ### Playback
 
@@ -158,7 +158,7 @@ The audio/subtitle preferences save with their **Save** button; the language lis
 Recoverable repair actions for the library's metadata and cached artwork — every action here is safe to re-run.
 
 - **Repair missing images** — finds image rows referenced in the database but absent on disk and re-queues each one for download from TMDB.
-- **Re-fetch backdrops** — re-downloads every backdrop at the current [Artwork resolution](#pipeline) and clears the old cached copies to reclaim disk space. Use it after changing the resolution to bring your existing artwork in line with the new setting (changing the setting also triggers this automatically). Only backdrops are re-fetched — posters and thumbnails are left as they are.
+- **Re-fetch backdrops** — re-downloads every backdrop at the current [Artwork resolution](#media-import) and clears the old cached copies to reclaim disk space. Use it after changing the resolution to bring your existing artwork in line with the new setting (changing the setting also triggers this automatically). Only backdrops are re-fetched — posters and thumbnails are left as they are.
 - **Refresh movie credits** — backfills cast, crew (director, writers, composer, etc.), IMDb ids, and missing detail fields (genres, status, tagline, and similar) for movies whose import didn't capture them — including movies that are part of a collection, which older versions imported without credits. Shown on the *Cast* view of the movie detail modal. Skips movies that already have credits.
 - **Refresh series credits** — backfills creators, aggregate cast (across all seasons) with per-person episode counts, per-episode cast membership, and IMDb ids for TV series imported before the current Cast view existed. Shown on the *Cast* view of the series detail modal. Skips series whose credits already carry episode counts; older imports are re-fetched once to pick them up.
 - **Re-derive bonus-feature names** — re-reads each bonus feature's name from its file path, healing names left blank or wrong by an earlier naming bug. A badge shows how many names are currently blank. It re-reads from disk only — no internet access — and is safe to run anytime; it also picks up naming improvements shipped in an update. This same repair runs automatically in the background each time the app starts, so in most cases you never need the button.

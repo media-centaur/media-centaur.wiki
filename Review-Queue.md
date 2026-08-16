@@ -49,7 +49,7 @@ The queue also fills up when you tweak the confidence threshold downward, or whe
 
 ## Adjusting auto-approve sensitivity
 
-The threshold lives in **Settings → Pipeline → Auto-approve threshold**, with the rest of the ingestion behaviour. Higher means stricter (more items go to review); lower means looser (more auto-approvals, more chance of wrong matches). Default 0.85 works well for most libraries.
+The threshold lives in **Settings → Media Import → Auto-approve threshold**, with the rest of the import behaviour. Higher means stricter (more items go to review); lower means looser (more auto-approvals, more chance of wrong matches). Default 0.85 works well for most libraries.
 
 ## Related
 
