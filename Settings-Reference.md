@@ -10,9 +10,9 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 
 The Settings page is organised into four groups in the sidebar:
 
-- **System** — version, updates, database, service control.
-- **General** — Services, Preferences, Controls.
-- **Media** — Library, TMDB, Acquisition, Media Import, Playback, Language, Release Tracking.
+- **Operational** — System (version, updates, database, service control), Services.
+- **General** — Preferences, Controls.
+- **Media** — Library, TMDB, Acquisition, Media Import, Playback, Language.
 - **Infrastructure** — Maintenance, Danger Zone.
 
 Open each section by clicking the corresponding sidebar entry. The URL updates with `?section=<id>` so you can link directly to any tab (e.g. `/settings?section=system`).
@@ -37,7 +37,6 @@ The Health Check card has a **Run setup tour** button that opens the [Setup Tour
 - **Pipeline** — enable / disable the identification pipeline.
 - **Image Pipeline** — enable / disable the background artwork downloader.
 - **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Incoming page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
-- **Scan now** — force a full re-scan of every media directory. Useful after bulk file moves.
 
 Each toggle takes effect immediately and persists across restarts.
 
@@ -58,6 +57,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
 - **Media Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
+- **Scan now** — force a full re-scan of every media directory. Useful after bulk file moves.
 - **Excluded Directories** — paths (and their subtrees) inside a media directory that the watcher ignores entirely. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
@@ -118,6 +118,10 @@ Defaults applied when a tracked release becomes available — see [Release Track
 - **Maximum search attempts** — how many failed search cycles before giving up on a release.
 - **Pack threshold (%)** — grab a season or series pack only when you want at least this share of the episodes it contains (default 75). Below it, picking a few episodes grabs them individually; if the only release covering an episode is an over-broad pack, it's offered as a one-click choice on the plan rather than grabbed for you. Stops one wanted episode from pulling a whole season or series.
 
+**Release tracking**
+
+- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 6).
+
 See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 
 ### Media Import
@@ -148,10 +152,6 @@ The policy that picks audio and subtitle tracks automatically at playback. See *
 - **Forced subtitles** — whether to also pull in "forced" subtitles for foreign-dialog scenes when the rest of the audio is understood: *fill gaps* (default), *always*, or *never*.
 
 The audio/subtitle preferences save with their **Save** button; the language list saves instantly. Everything is stored in the database and applies the moment you save — no restart. Individual shows and movies can override this policy; see Playback.
-
-### Release Tracking
-
-- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 6).
 
 ### Maintenance
 

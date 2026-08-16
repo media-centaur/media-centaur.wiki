@@ -30,7 +30,7 @@ Older bookmarks pointing at `/upcoming` or `/?zone=upcoming` redirect to `/incom
 
 ## Tuning the schedule
 
-Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Release Tracking → Refresh interval (hours)** (default 6). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
+Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Acquisition → Release tracking → Refresh interval (hours)** (default 6). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
 
 ## Adding and removing tracked items
 

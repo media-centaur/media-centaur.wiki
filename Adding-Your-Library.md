@@ -44,7 +44,7 @@ Files that are explicitly deleted are removed from the library immediately regar
 The Watcher starts scanning the new directory immediately. To check progress:
 
 - The **Status** page (`/status`) shows per-directory file counts and last-scan times.
-- **Settings → Services → Scan now** forces a full re-scan of every media directory.
+- **Settings → Library → Scan now** forces a full re-scan of every media directory.
 - Open the Console (`` ` ``) and filter to `:watcher` to watch events in real time.
 
 Library cards appear as the Pipeline identifies each file. No page refresh needed — updates push live via Phoenix LiveView.

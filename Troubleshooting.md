@@ -52,7 +52,7 @@ Common causes:
   - **Last scan** — when it last looked and what it found, e.g. *"Last scan 2m ago · 1,432 files · 3 new"*. If this timestamp never advances, the watcher is stuck, not idle.
   - **Files settling** — a freshly added file is held briefly while it finishes copying before it's imported, shown as e.g. *"2 files settling"*. If you just dropped a file, this is the expected, healthy in-between state — give it a few seconds.
   - **A reason when a folder is unavailable** — instead of a bare *"unavailable"*, you'll see why: *"drive not mounted — waiting for it to come back"* (re-attach the drive) or *"inotify-tools not installed — live detection off"* (install it, below).
-- Press **Scan now** in **Settings → Services** to force a full re-scan of every media directory.
+- Press **Scan now** in **Settings → Library** to force a full re-scan of every media directory.
 - Open the Console (`` ` ``), filter to `:watcher`, and watch for events as you drop a file in.
 
 Linux kernel limits can bite large libraries. If inotify reports "watch limit reached", raise it:
@@ -67,7 +67,7 @@ Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf
 
 If a file was added while the TMDB metadata service was briefly unreachable, older versions could detect the file but then quietly drop it — so it landed in neither your library nor the Review Queue. A related bug could record a single TV season twice, which blocked every episode of that show from importing.
 
-Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Services** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
+Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Library** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
 
 ### I moved my media to a new drive and the library looks empty
 
