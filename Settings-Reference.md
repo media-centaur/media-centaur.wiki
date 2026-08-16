@@ -8,13 +8,12 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 
 ## Settings sections
 
-The Settings page is organised into three groups in the sidebar:
+The Settings page is organised into four groups in the sidebar:
 
-- **System** — version, update check, database, service control.
-- **Updates** — automatic update checking and installation.
+- **System** — version, updates, database, service control.
 - **General** — Services, Preferences, Controls.
 - **Media** — Library, TMDB, Acquisition, Pipeline, Playback, Language, Release Tracking.
-- **Infrastructure** — Danger Zone.
+- **Infrastructure** — Maintenance, Danger Zone.
 
 Open each section by clicking the corresponding sidebar entry. The URL updates with `?section=<id>` so you can link directly to any tab (e.g. `/settings?section=system`).
 
@@ -22,19 +21,15 @@ Open each section by clicking the corresponding sidebar entry. The URL updates w
 
 Version / build info, database stats, and — when running under systemd — a **Service** card with Restart and Stop buttons. Also includes an **Integrations** readout showing the readiness of TMDB, Prowlarr, Download Client, and mpv at a glance (green / amber / red).
 
-The **Updates** card is the place to check for and install a new version by hand: press **Check for updates**, and if one is available press **Update now**. Updates are published on GitHub; Media Centaur downloads, verifies, and installs each release in place, then restarts to finish — usually under a minute, with your library and settings preserved. How often it checks and whether it installs on its own is configured in the **Updates** section (below).
+The **Updates** card is the place to check for and install a new version by hand: press **Check for updates**, and if one is available press **Update now**. Updates are published on GitHub; Media Centaur downloads, verifies, and installs each release in place, then restarts to finish — usually under a minute, with your library and settings preserved. The same card carries the automation preferences:
+
+- **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates**.
+- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when it last checked.
+- **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
 
 The Health Check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
 
 > **Note for dev builds:** Update checking is inactive in dev builds. Upgrade dev builds by rebuilding from source.
-
-### Updates
-
-Controls how Media Centaur keeps itself up to date. (Inactive in dev builds, which upgrade by rebuilding from source.)
-
-- **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates** on the System card.
-- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when it last checked.
-- **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
 
 ### Services
 
@@ -51,6 +46,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Spoiler-free mode** — hide episode titles, descriptions, and thumbnails for unwatched episodes (and season 2+ episodes of shows you haven't started). Toggle on/off anytime.
 - **Library backdrop** — show ambient artwork from your library behind the Library page. Off by default; the darkened background depth is there either way.
 - **Incoming backdrop** — the same, for the Incoming page.
+- **Show titles below posters** (default on) — the title and year caption under each poster in the Library grid. Turn it off for a clean wall-of-posters view.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
 ### Controls
@@ -72,7 +68,6 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 - **API Key** — paste your key here. Get one at [themoviedb.org](https://www.themoviedb.org/settings/api). See [TMDB API Key](TMDB-API-Key).
 - **Test connection** — verifies reachability and the key. A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
-- **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which matches go to the library automatically. Lower = more permissive. See [Review Queue](Review-Queue).
 
 ### Acquisition
 
@@ -129,6 +124,7 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 
 - **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
 - **Skip directories** — folder names the pipeline ignores entirely.
+- **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which TMDB matches go to the library automatically; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive.
 - **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
 
 The enable/disable toggle for the pipeline lives under **Services**, not here.
@@ -157,11 +153,9 @@ The audio/subtitle preferences save with their **Save** button; the language lis
 
 - **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 6).
 
-### Danger Zone
+### Maintenance
 
-This sidebar section holds two panels — a non-destructive **Library maintenance** block at the top, and the actual **Danger Zone** below.
-
-#### Library maintenance (non-destructive — safe to re-run)
+Recoverable repair actions for the library's metadata and cached artwork — every action here is safe to re-run.
 
 - **Repair missing images** — finds image rows referenced in the database but absent on disk and re-queues each one for download from TMDB.
 - **Re-fetch backdrops** — re-downloads every backdrop at the current [Artwork resolution](#pipeline) and clears the old cached copies to reclaim disk space. Use it after changing the resolution to bring your existing artwork in line with the new setting (changing the setting also triggers this automatically). Only backdrops are re-fetched — posters and thumbnails are left as they are.
@@ -169,10 +163,13 @@ This sidebar section holds two panels — a non-destructive **Library maintenanc
 - **Refresh series credits** — backfills creators, aggregate cast (across all seasons) with per-person episode counts, per-episode cast membership, and IMDb ids for TV series imported before the current Cast view existed. Shown on the *Cast* view of the series detail modal. Skips series whose credits already carry episode counts; older imports are re-fetched once to pick them up.
 - **Re-derive bonus-feature names** — re-reads each bonus feature's name from its file path, healing names left blank or wrong by an earlier naming bug. A badge shows how many names are currently blank. It re-reads from disk only — no internet access — and is safe to run anytime; it also picks up naming improvements shipped in an update. This same repair runs automatically in the background each time the app starts, so in most cases you never need the button.
 
-#### Danger Zone (destructive — cannot be undone)
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The button arms on the first press and runs on **Confirm**. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
+
+### Danger Zone
+
+Destructive actions that cannot be undone.
 
 - **Clear database** — permanently deletes every entry, file, image, and watch progress record. Your video files are untouched, and a rescan re-imports them, but your watch history and any matches you corrected by hand do not come back. Opens a confirmation you have to answer: Escape and clicking outside it both do nothing, so only **Clear database** or **Cancel** closes it.
-- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The button arms on the first press and runs on **Confirm**. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
 
 ## Settings edited outside the UI
 

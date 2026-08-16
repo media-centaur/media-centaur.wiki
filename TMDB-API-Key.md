@@ -20,7 +20,7 @@ Then click **Test connection** to verify the key works. **TMDB-dependent UI surf
 
 The key takes effect immediately. The first Pipeline run will use it to match files and download artwork.
 
-The auto-approve confidence threshold (default 0.85) lives in this same section — see [Review Queue](Review-Queue) for what it controls.
+The auto-approve confidence threshold (default 0.85) lives under **Settings → Pipeline** — see [Review Queue](Review-Queue) for what it controls.
 
 ## Alternative: environment variable
 
