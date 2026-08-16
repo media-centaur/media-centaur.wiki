@@ -58,7 +58,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 - **Media Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
 - **Scan now** — force a full re-scan of every media directory. Useful after bulk file moves.
-- **Excluded Directories** — paths (and their subtrees) inside a media directory that the watcher ignores entirely. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
+- **Excluded Directories** — specific paths (and their subtrees) inside a media directory that are never scanned. To ignore folders by name wherever they appear, see **Media Import → Ignored folder names**. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
 
@@ -126,8 +126,8 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 
 ### Media Import
 
-- **Extras directories** — folder names treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
-- **Skip directories** — folder names media import ignores entirely.
+- **Extras folder names** — folder names found within your media treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
+- **Ignored folder names** — folder names ignored wherever they appear within your media (e.g. `Sample`). To exclude a specific path, use **Library → Excluded Directories**.
 - **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which TMDB matches go to the library automatically; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive.
 - **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
 
