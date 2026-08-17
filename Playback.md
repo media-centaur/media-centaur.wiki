@@ -8,7 +8,7 @@ mpv renders every subtitle format correctly (ASS typesetting, SRT, PGS/SUP image
 
 ## Starting playback
 
-From any entity — movie, episode, movie series, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). An mpv window opens fullscreen on the local display.
+From any entity — movie, episode, movie series, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). Playback starts right where you are: no detail page opens first. With a mouse you can also hover any card on the Home or Library page and click the play button that appears. An mpv window opens fullscreen on the local display.
 
 Media Centaur figures out *what* to play for you:
 
