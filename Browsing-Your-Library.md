@@ -40,7 +40,7 @@ Old `/?zone=continue`, `/?zone=upcoming`, and `/?zone=library` URLs redirect aut
 
 Use keyboard or gamepad (see [Keyboard & Gamepad](Keyboard-and-Gamepad)) or click with a mouse. Selecting a card opens its detail panel; press Play (`p` / Start) from there to begin playback at the correct resume point (see [Playback](Playback)).
 
-With a mouse, hovering a card also reveals a play button: clicking it starts playback immediately, at the correct resume point, without opening the detail panel. Clicking anywhere else on the card opens the detail panel. Collection tiles have no play button — open the collection and pick a film.
+With a mouse, hovering a card also reveals a play button: clicking it starts playback immediately, at the correct resume point, without opening the detail panel. Clicking anywhere else on the card opens the detail panel. Collection tiles have no play button — open the collection and pick a film. The button can be turned off under [Settings → Preferences](Settings-Reference#preferences).
 
 ## Search and filters
 

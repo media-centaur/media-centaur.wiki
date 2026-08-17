@@ -46,6 +46,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Library backdrop** — show ambient artwork from your library behind the Library page. Off by default; the darkened background depth is there either way.
 - **Incoming backdrop** — the same, for the Incoming page.
 - **Show titles below posters** (default on) — the title and year caption under each poster in the Library grid. Turn it off for a clean wall-of-posters view.
+- **Play button on cards** (default on) — the play button that appears when you hover a card with the mouse, starting playback in one click. Turn it off to make the detail page the only route from a card to Play.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
 ### Controls
