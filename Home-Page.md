@@ -22,6 +22,7 @@ Home is the **only assembled** surface in the app. Every other page does one thi
 | Page | Does |
 |---|---|
 | [Library](Browsing-Your-Library) | Catalog browse (filters, sort, type tabs) |
+| [Watchlist](Watchlist) | Titles saved for later — download, track, or open them when you're ready |
 | [Incoming](Release-Tracking) | Everything arriving: search to add or plan, tracked releases coming up, live downloads, what recently landed |
 | [Watch History](Watch-History) | Stats + heatmap + activity log |
 | Status, Review, Settings | Operator surfaces |
@@ -32,7 +33,7 @@ Think of Home as the Netflix-style front door, and the other Watch pages as the 
 
 The sidebar splits links into two groups:
 
-- **Watch** — Home, Library, Incoming (the surfaces for using your library)
+- **Watch** — Home, Library, Watchlist, Incoming (the surfaces for using your library)
 - **System** — Status, Review, Settings (the operator surfaces, smaller and dimmer)
 
 This visual split makes it clear which side of the app you're on at a glance.

@@ -21,6 +21,7 @@
 
 - [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
+- [Watchlist](Watchlist)
 - [Release Tracking](Release-Tracking)
 - [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)

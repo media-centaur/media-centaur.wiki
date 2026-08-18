@@ -52,7 +52,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Sidebar grouping
 
-The sidebar groups Watch surfaces (Home, Library, Incoming) at the top and System surfaces (Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
+The sidebar groups Watch surfaces (Home, Library, [Watchlist](Watchlist), Incoming) at the top and System surfaces (Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 The sidebar rests as an icon-only rail and expands to show labels while your pointer is over it — or, with the keyboard or a controller, while the highlight is inside it. The **Collapse** control at the bottom pins it as a rail instead: it never expands, and pointing at an icon (or highlighting it) shows its label in a small tooltip next to it. **Expand** switches back. The choice persists across restarts.
 
