@@ -48,6 +48,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Show titles below posters** (default on) — the title and year caption under each poster in the Library grid. Turn it off for a clean wall-of-posters view.
 - **Play button on cards** (default on) — the play button that appears when you hover a card with the mouse, starting playback in one click. Turn it off to make the detail page the only route from a card to Play.
 - **Auto-play next episode** (default on) — when a TV episode ends, the next one starts in the same player window, and a **Next Episode** button appears in mpv while the credits roll. Turn it off to stop playback at the end of every episode. Takes effect at the next episode boundary — no restart needed.
+- **Letterboxd links** (default on) — movie pages carry a small Letterboxd button beside the Manage cog, opening the film's Letterboxd page in a new tab — log a diary entry or read ratings there. Movies only; Letterboxd doesn't cover TV. No Letterboxd account or API key is involved — it's a plain link.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
 ### Controls
