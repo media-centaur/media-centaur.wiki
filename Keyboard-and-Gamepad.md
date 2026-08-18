@@ -129,6 +129,8 @@ When the track menu is open: **Up/Down** to move within a column, **Left/Right**
 
 If a file has chapter markers and an intro is detected (titled `Intro`, `Opening`, `OP`, `Prologue`, etc.), a *Skip Intro* pill appears bottom-right. **Enter** skips to the next chapter. The pill auto-dismisses when the intro ends.
 
+During a credits chapter (titled `Credits`, `End Credits`, `Outro`, etc.), a *Next Episode* pill appears in the same spot when the next episode is queued. **Enter** or a click starts it immediately; otherwise it starts on its own when the file ends. See [Playback → Next episode](Playback#next-episode).
+
 ### Window
 
 | Key | Action |

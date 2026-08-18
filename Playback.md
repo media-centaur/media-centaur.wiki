@@ -41,7 +41,9 @@ An item is marked **complete** when you reach its closing credits — if the fil
 
 ## Next episode
 
-When you finish an episode (90% watched), Media Centaur quietly marks the next episode as the resume target. Press **Play** on the series card and the next episode starts.
+When a TV episode ends, the next one starts in the same player window — no relaunch, no black screen. While the credits roll (for files with a credits chapter), a **Next Episode** button appears in the bottom-right; press **Enter** or click it to jump ahead. If you do nothing, the credits play out and the next episode follows. Nothing is ever skipped for you.
+
+The chain stops on its own at the end of a season or series, and when the next episode isn't downloaded — playback never jumps over a missing episode. Turn auto-advance off in **Settings → Preferences → Auto-play next episode**; finishing an episode then still marks the next one as the resume target, so **Play** on the series card picks up where the chain left off.
 
 ## Offline storage
 
@@ -77,7 +79,7 @@ The highlights:
 
 ## After mpv closes
 
-When mpv exits (end-of-file or manual quit), Media Centaur saves the final position and returns you to the browser. If auto-advance is enabled and you just finished an episode, the next episode becomes the new resume target.
+When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** always resumes at the next unfinished episode, so quitting mid-credits or mid-episode loses nothing.
 
 ## Recovery
 
