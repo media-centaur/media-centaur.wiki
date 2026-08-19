@@ -36,7 +36,7 @@ All bindings shown here are **defaults**. Every one of them can be remapped at *
 |---|---|---|
 | Arrow keys | D-pad / Left stick | Move focus |
 | `Enter` | A (button 0) | Select — confirm or activate the focused item |
-| `Esc` | B (button 1) | Back — leave the region you're in; press Left at a page's left edge to reach the sidebar |
+| `Esc` | B (button 1) | Back — close the open dialog, or jump to the main menu; press it in the menu to return to where you were |
 | `Backspace` | Y (button 3) | Clear — clear the current search or filter |
 | `Tab` / `Shift+Tab` | — | Walk focus through the page (web default) |
 | `` ` `` | — | Toggle the Console drawer |
