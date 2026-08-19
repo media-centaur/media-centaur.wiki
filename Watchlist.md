@@ -1,6 +1,8 @@
 # Watchlist
 
-The **Watchlist** (`/watchlist`, in the sidebar's Watch group) holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
+The **Watchlist** (`/watchlist`) holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
+
+The feature is an early preview and may still change shape, so its sidebar entry is off by default — turn on **Watchlist** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group. The page itself stays reachable at `/watchlist`, and the bookmark controls work either way.
 
 ## Saving a title
 
