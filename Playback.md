@@ -43,6 +43,8 @@ An item is marked **complete** when you reach its closing credits — if the fil
 
 When a TV episode ends, the next one starts in the same player window — no relaunch, no black screen. While the credits roll (for files with a credits chapter), a **Next Episode** button appears in the bottom-right; press **Enter** or click it to jump ahead. If you do nothing, the credits play out and the next episode follows. Nothing is ever skipped for you.
 
+In the last 20 seconds of an episode the button becomes a countdown — **"Next episode in Ns"** — whether or not the file has chapters, so auto-play never starts unannounced. Press **Enter** to play the next episode right away, or simply exit the player as usual if you're done watching. Pausing pauses the countdown.
+
 The chain stops on its own at the end of a season or series, and when the next episode isn't downloaded — playback never jumps over a missing episode. Turn auto-advance off in **Settings → Preferences → Auto-play next episode**; finishing an episode then still marks the next one as the resume target, so **Play** on the series card picks up where the chain left off.
 
 ## Offline storage
