@@ -1,0 +1,33 @@
+# Apps
+
+A launcher for programs that live outside your media library — Steam games, emulators, anything you can start with a shell command. Click a card (or press Select on a gamepad) and the program starts; Media Centaur doesn't track or manage it after that.
+
+The page lives at `/apps`. To put it in the sidebar, turn on **Settings → Preferences → Apps** (off by default).
+
+## Adding a Steam game
+
+1. Open **Apps** and click **Manage**, then **Add app**.
+2. The **Steam** tab lists your installed Steam games with their artwork. Games you've already added are marked.
+3. Click a game to add it.
+
+Media Centaur finds Steam in its usual install locations (native, XDG, and Flatpak) and reads the list of installed games from Steam's own files — no Steam login or API key is involved. Artwork is copied from Steam's local cache; if a game's art isn't cached locally, it's downloaded from Steam's servers in the background.
+
+Launching a Steam game starts it through the Steam client, so Steam must be able to run on the machine.
+
+## Adding any other app
+
+1. Open **Apps** and click **Manage**, then **Add app**, then the **Manual** tab.
+2. Enter a **Name** and the **Command** that starts the program — one line, exactly as you'd type it in a terminal. `env` variables, quoting, and `&&` chains all work.
+3. **Save**.
+
+Manual apps show a monogram tile until artwork exists for them.
+
+## Editing and removing
+
+In **Manage** mode, clicking a card opens it for editing (name and command), and each card carries a remove button. Removing an app deletes its entry and cached artwork; the program itself is untouched.
+
+## How launching works
+
+The command is started detached, in its own session — it keeps running if Media Centaur restarts, and closing Media Centaur never closes the app. There is no "running" indicator and no close button: for Steam games the Steam client owns the process, so Media Centaur genuinely can't know whether the game is still open, and it doesn't pretend otherwise for other apps either.
+
+If a launch appears to do nothing, run the app's command in a terminal — whatever error it prints there is the actual problem. Launch attempts are also logged in the [Console](Troubleshooting) under the `apps` component.

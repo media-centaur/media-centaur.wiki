@@ -26,6 +26,7 @@
 - [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)
 - [Playback](Playback)
+- [Apps](Apps)
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)
 - [Review Queue](Review-Queue)
 - [Episode Mapping](Episode-Mapping)
