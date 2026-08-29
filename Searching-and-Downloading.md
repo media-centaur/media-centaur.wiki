@@ -21,7 +21,7 @@ The search box at the top of the page has two modes:
 - **Media mode** (default) asks *"What do you want to watch?"* Typing searches TMDB and the results list right in the page — no floating panel; clearing the query is the only dismissal. Each row carries the one verb that fits it: **Download** for a released title (which opens a **download plan** to steer first), **Track release** for one that isn't out yet (hands it to release tracking). Every row also carries a bookmark that saves the title to your [Watchlist](Watchlist) for later — filled means it's saved — and titles your library already has show a quiet **In library** marker. Chips above the results narrow them to upcoming or released titles.
 - **Release mode** is the raw release-name search for when you know exactly what you're looking for. The box flips to a query field — type and press Enter to search your indexers directly; matching releases list below, pick one to grab it. Supports brace expansion — `Show S0{1,2}` runs both searches at once.
 
-The mode switch is the hint line under the box — the inactive mode's name is the link.
+The mode switch is the hint line under the box — the inactive mode's name is the link. Whenever the box has text in it, an ✕ at its right edge clears the search — box, results, and all — and refocuses the input for the next one.
 
 ## Download plans
 

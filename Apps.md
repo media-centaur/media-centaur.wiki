@@ -10,7 +10,7 @@ The page lives at `/apps`. To put it in the sidebar, turn on **Settings → Pref
 2. The **Steam** tab lists your installed Steam games with their artwork. Games you've already added are marked.
 3. Click a game to add it.
 
-Media Centaur finds Steam in its usual install locations (native, XDG, and Flatpak) and reads the list of installed games from Steam's own files — no Steam login or API key is involved. Artwork is copied from Steam's local cache; if a game's art isn't cached locally, it's downloaded from Steam's servers in the background.
+Media Centaur finds Steam in its usual install locations (native, XDG, and Flatpak) and reads the list of installed games from Steam's own files — no Steam login or API key is involved. Artwork comes from each game's current Steam store listing, with Steam's local cache and servers as fallbacks, so tiles match what the store shows today. Added apps keep up on their own: launching one refreshes its stored art in the background, so cards stay current as publishers rotate their banners.
 
 Launching a Steam game starts it through the Steam client, so Steam must be able to run on the machine.
 
