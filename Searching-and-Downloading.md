@@ -29,7 +29,7 @@ A plan is Media Centaur's proposal for how to get a title: which episodes (or wh
 
 When the only release covering a wanted episode is an over-broad pack — no single-episode release exists — the episode is left as a gap and the pack is surfaced as an explicit **offer** ("only a Season 1 pack covers it … Grab the pack"), so the over-grab is your choice, not an automatic one.
 
-When releases exist but none matches your quality preference, the board says so instead of leaving a bare gap — *"Nothing matching your quality preference"* — and **Show them** lists the lower-quality candidates with their real resolution. Grabbing one takes it for that title only; your quality preference is unchanged.
+When releases exist but none matches your quality preference, the board says so instead of leaving bare gaps. The verdict at the top of the board states it plainly — *"1 episode was found at your quality preference — the other 21 are available only in lower quality."* — and one row totals the affected episodes with the decision attached: **Take lower quality for this show** grabs the best release that exists for each of them and stores the acceptance on the title, so later seasons and re-searches of the same show don't ask again. Your quality preference for everything else is unchanged, and the board shows an accepted line with **Undo**. Accepting on a show you weren't tracking starts tracking it (the acceptance has to live somewhere durable — that place is the tracked title). On the episode grid these episodes render as blue-outlined cells rather than amber gaps; when a single episode (or a movie) is affected, **Show them** lists the lower-quality candidates with their real resolution and grabbing one takes it for that title without storing anything.
 
 When something can't be found at all, the gap banner states what the search actually established, not a generic "not available":
 
@@ -39,7 +39,7 @@ When something can't be found at all, the gap banner states what the search actu
 
 TV plans show the same diagnosis summed across the missing episodes (with the episode list in the evidence line); the rejected-release list is currently movie-only.
 
-The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered (or left as a too-small slice of a pack). A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered.
+The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered (or left as a too-small slice of a pack). A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered. Once the plan is ready that narration folds into a collapsed **How we searched** line at the bottom of the board — the verdict and the grid carry the story; the step-by-step is there when you want the receipts. A search in progress can be stopped with one press of **Stop searching** (nothing has been grabbed, so there is nothing to confirm); it takes effect within one search, not at the end of the ladder.
 
 When you pick a title in media mode, the plan opens in a modal:
 
@@ -50,7 +50,7 @@ When you pick a title in media mode, the plan opens in a modal:
 - **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
 - **Track only** (on a show's episode picker) follows the show's future episodes through release tracking without downloading anything now. A movie's confirmation carries the same offer as **Track release**, but only while the movie isn't out yet — once it's released there's no future release to wait for.
 - **Approve plan** sends every assigned release to your download client as one tracked download (a *pursuit*). The footer beside it shows what you're approving: coverage, release count, total size.
-- **Discard** drops the proposal — nothing was grabbed.
+- **Discard** (on a ready plan) drops the proposal — nothing was grabbed. While the search is still running the footer offers **Stop searching** instead: one press, no confirmation.
 
 Two handoffs connect plans to [Release Tracking](Release-Tracking):
 

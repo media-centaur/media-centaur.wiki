@@ -72,6 +72,10 @@ The page is always in the sidebar. Without Prowlarr it's a release forecast — 
 
 Plan searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
 
+## Why does the board say a show is only available in lower quality?
+
+Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. If the show wasn't tracked, accepting starts tracking it — that's where the per-title acceptance is stored, and where you can reverse it.
+
 ## Why didn't my season pack finish the show?
 
 Some shows air in multiple runs (cours) months apart, but TMDB numbers them as one continuous season — while the release world packages each run separately. A "Season 01 COMPLETE" pack is often just the first run, encoded before the later episodes aired, so it physically can't contain them.
