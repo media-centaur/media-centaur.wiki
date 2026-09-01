@@ -85,6 +85,10 @@ A detail view has two parts: the row of buttons (Play, Cast, Manage) and the bod
 
 Coming back down to the list returns you to where you left off, not to the top.
 
+### On a plan board
+
+A plan board has three parts stacked top to bottom: the status line and verdict with their buttons, the episode grid, and the releases with the footer (Discard, Approve plan). **Up**/**Down** move between the parts; inside the grid the arrows move between episodes in every direction, and the line under the grid names the episode under the cursor and its best release. A movie plan has no grid. `Esc` / B closes the board from anywhere — while it is still searching, **Stop searching** in the footer is what stops it.
+
 ## In mpv (during playback)
 
 These come from the stock mpv configuration plus a small couch-mode layer shipped by Media Centaur.
