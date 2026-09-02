@@ -48,13 +48,13 @@ Changes to this file take effect when the relay restarts: `docker compose restar
 
 ## Adding and removing members
 
-Admins add and remove members while the relay runs, with the same binary, signing with their secret key. The key is under **Settings → Social → Secret key → Show secret key** in Media Centaur.
+Admins add and remove members while the relay runs, with the same image, from any machine, signing with their secret key. The key is under **Settings → Social → Secret key → Show secret key** in Media Centaur.
 
 ```sh
 export SOCIAL_RELAY_ADMIN_KEY=nsec1...
-docker compose exec -e SOCIAL_RELAY_ADMIN_KEY relay /social-relay members -relay wss://relay.example.com add npub1... "Alice"
-docker compose exec -e SOCIAL_RELAY_ADMIN_KEY relay /social-relay members -relay wss://relay.example.com list
-docker compose exec -e SOCIAL_RELAY_ADMIN_KEY relay /social-relay members -relay wss://relay.example.com remove npub1...
+docker run --rm -e SOCIAL_RELAY_ADMIN_KEY ghcr.io/media-centaur/social-relay members -relay wss://relay.example.com add npub1... "Alice"
+docker run --rm -e SOCIAL_RELAY_ADMIN_KEY ghcr.io/media-centaur/social-relay members -relay wss://relay.example.com list
+docker run --rm -e SOCIAL_RELAY_ADMIN_KEY ghcr.io/media-centaur/social-relay members -relay wss://relay.example.com remove npub1...
 ```
 
 Changes apply at once. A member whose Media Centaur is already connected starts reading without reconnecting; a removed member stops receiving immediately. Members survive relay restarts.
