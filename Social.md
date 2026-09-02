@@ -80,6 +80,10 @@ To move the identity to another machine:
 
 Your npub updates immediately and relay connections re-sign with the new key. Friends do not need to re-add you. The old key is gone from this install once replaced, so keep the backup until you are sure.
 
+## The wire protocol
+
+Every message kind, its fields, how deletion and sync work, and what a relay must implement: [Social Protocol](Social-Protocol).
+
 ## Running a relay
 
 A relay with a pubkey allowlist keeps your group's recommendations between you: only listed keys can connect, so nothing you publish is world-readable. [`social-relay`](https://github.com/media-centaur/social-relay) is that relay, packaged for Media Centaur groups: one container, one config file listing the members' npubs. Setup is on **[Hosting a Private Relay](Hosting-a-Private-Relay)**.

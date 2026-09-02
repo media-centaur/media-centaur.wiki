@@ -23,6 +23,7 @@
 - [Browsing Your Library](Browsing-Your-Library)
 - [Watchlist](Watchlist)
 - [Social](Social)
+- [Social Protocol](Social-Protocol)
 - [Release Tracking](Release-Tracking)
 - [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)
