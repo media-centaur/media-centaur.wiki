@@ -20,7 +20,7 @@ Your recommendations are readable by anyone who can read the relays you publish 
 1. Turn on **Discovery** under **Settings → Preferences**.
 2. Open **Settings → Social**. Your identity is created the first time you open the section. Press **Copy** beside your npub under **Your identity** and give it to your friends.
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
-4. Open **Discovery → Social** and, under **Friends**, paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
+4. Open **Discovery → Friends** and paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
 
 Ask your friends to add your npub the same way, on the same relay. The Feed stays empty until you have at least one relay and one friend.
 

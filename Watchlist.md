@@ -28,6 +28,6 @@ Rows update on their own: when a download completes and the title lands in your 
 
 ## Related
 
-- **[Social](Social)** — the Feed and Social tabs of the same page.
+- **[Social](Social)** — the Feed and Friends tabs of the same page.
 - **[Searching & Downloading](Searching-and-Downloading)** — media search, download plans.
 - **[Release Tracking](Release-Tracking)** — automatic grabs for tracked titles.
