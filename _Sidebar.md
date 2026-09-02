@@ -39,6 +39,7 @@
 - [Prowlarr Integration](Prowlarr-Integration)
 - [Download Clients](Download-Clients)
 - [Backup & Restore](Backup-and-Restore)
+- [Hosting a Private Relay](Hosting-a-Private-Relay)
 - [Running as a Service](Running-as-a-Service)
 
 ### Reference

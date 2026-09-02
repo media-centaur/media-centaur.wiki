@@ -82,9 +82,9 @@ Your npub updates immediately and relay connections re-sign with the new key. Fr
 
 ## Running a relay
 
-A relay with a pubkey allowlist keeps your group's recommendations between you: only listed keys can connect, so nothing you publish is world-readable. Media Centaur speaks NIP-01 and the NIP-42 authentication handshake, so any relay implementation supporting a pubkey allowlist works — [`strfry`](https://github.com/hoytech/strfry) and [`khatru`](https://github.com/fiatjaf/khatru) both do. A packaged relay setup for Media Centaur groups is planned but not published yet.
+A relay with a pubkey allowlist keeps your group's recommendations between you: only listed keys can connect, so nothing you publish is world-readable. [`social-relay`](https://github.com/media-centaur/social-relay) is that relay, packaged for Media Centaur groups: one container, one config file listing the members' npubs. Setup is on **[Hosting a Private Relay](Hosting-a-Private-Relay)**.
 
-Public relays work too, and need nothing set up. The trade is visibility: a public relay serves your recommendations to anyone who asks for them.
+Any other relay that supports NIP-42 authentication with a pubkey allowlist works too, since Media Centaur speaks standard NIP-01 and NIP-42. Public relays need nothing set up; the trade is visibility, since a public relay serves your recommendations to anyone who asks.
 
 ## Troubleshooting
 
