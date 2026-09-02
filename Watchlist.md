@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** of what your friends recommended and the **Social** tab where you set that up — see [Social](Social). It holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside **Recommendations** (what your friends recommended) and the **Friends** tab — see [Social](Social). It holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
 
 Discovery is an early preview and may still change shape, so its sidebar entry is off by default — turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group. The page stays reachable at `/discovery/watchlist`, and the bookmark controls work either way.
 
@@ -8,7 +8,7 @@ Discovery is an early preview and may still change shape, so its sidebar entry i
 
 - **From a search** — every result row in [media search](Searching-and-Downloading#the-search-box) carries a bookmark. Click it to save the title; the bookmark fills. Click it again to remove. Rows for titles your library already has carry a quiet **In library** marker.
 - **From a title's page** — movie and TV series pages have the same bookmark in the row of controls next to Cast and Manage. Filled means on the watchlist; press again to take it off.
-- **From the Feed** — **Add to watchlist** on a friend's recommendation saves it, and the row keeps who recommended it.
+- **From Recommendations** — **Add to watchlist** on a friend's recommendation saves it, and the row keeps who recommended it.
 
 A saved title keeps its name, year, poster, and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 
@@ -28,6 +28,6 @@ Rows update on their own: when a download completes and the title lands in your 
 
 ## Related
 
-- **[Social](Social)** — the Feed and Friends tabs of the same page.
+- **[Social](Social)** — the Recommendations and Friends tabs of the same page.
 - **[Searching & Downloading](Searching-and-Downloading)** — media search, download plans.
 - **[Release Tracking](Release-Tracking)** — automatic grabs for tracked titles.

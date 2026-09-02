@@ -22,22 +22,24 @@ Your recommendations are readable by anyone who can read the relays you publish 
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
 4. Open **Discovery → Friends** and paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
 
-Ask your friends to add your npub the same way, on the same relay. The Feed stays empty until you have at least one relay and one friend.
+Ask your friends to add your npub the same way, on the same relay. Incoming stays empty until you have at least one relay and one friend.
 
 ## Recommending a title
 
-| From | How |
-|---|---|
-| A movie or series page | Press the paper-plane **Recommend** control beside the bookmark |
-| A watchlist row | Press **Recommend** in the row's actions, beside **Remove** |
+Open the movie or series page and press the paper-plane **Recommend** control beside the bookmark. The dialog shows the title, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
 
-Both open the **Recommend to your friends** dialog: the title, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
+Recommending the same title again replaces your earlier recommendation, note included, for everyone.
 
-The Recommend control on movie and series pages only appears while the **Discovery** preference is on. Watchlist rows always carry it — that page is part of Discovery already.
+The Recommend control only appears while the **Discovery** preference is on.
 
 ## Reading recommendations
 
-**Discovery → Feed** lists recommendations newest first, with who sent it, how long ago, and their note. Your own recommendations appear in the same list, marked **You**. A row from a friend you have since removed reads *from a former friend* — the recommendation is kept, the name is not.
+**Discovery → Recommendations** lists recommendations newest first, with who sent it, how long ago, and their note. Two scopes at the top of the list:
+
+| Scope | Shows |
+|---|---|
+| **Incoming** (default) | What your friends recommended. The tab's count is this number. A row from a friend you have since removed reads *from a former friend* — the recommendation is kept, the name is not. |
+| **Yours** | What you recommended, marked **You**. |
 
 Each row offers the one action its state allows:
 
@@ -46,8 +48,11 @@ Each row offers the one action its state allows:
 | **Add to watchlist** | The title is neither in your library nor on your watchlist |
 | **On watchlist** | You already saved it — nothing to do |
 | **In library** | Your library already has the title; opens it in the [Library](Browsing-Your-Library) |
+| **Delete** | Your own rows only. Withdraws the recommendation: it leaves every relay and your friends' lists, and your row goes. Recommend the title again to bring it back. Needs a relay that accepts deletions; see [Social Protocol](Social-Protocol). |
 
-A title added from the Feed keeps who recommended it: the watchlist row carries a quiet *from <name>* marker, and the note travels with it.
+A friend deleting their recommendation removes it from your list too, even if you were offline at the time.
+
+A title added from Recommendations keeps who recommended it: the watchlist row carries a quiet *from <name>* marker, and the note travels with it.
 
 ## Relay status
 
