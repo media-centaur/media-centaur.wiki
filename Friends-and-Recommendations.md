@@ -58,7 +58,7 @@ Each row under **Relays** shows the relay's live connection state, and the relay
 | **Connected** | The relay accepted the connection and, where it requires one, your key |
 | **Connecting** | Trying to reach it. Retries back off from 1 second up to a minute |
 | **Not connected** | Unreachable right now — the row shows the last error |
-| **Rejected** | The relay refused your key. On an allowlist relay, ask the operator to add your npub |
+| **Rejected** | The relay refused your key. On an allowlist relay, ask the operator to add your npub — nothing re-authenticates automatically once they do, so remove the relay and add it again (or restart Media Centaur) |
 
 **Remove** on a row drops the relay and closes its connection. Adding a relay you already have changes nothing.
 
