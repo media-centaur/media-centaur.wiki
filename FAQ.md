@@ -90,6 +90,10 @@ By design. Continue Watching is the list of "things you're in the middle of," no
 
 The Library page works the other way: it only shows titles whose files are currently present, because Library is a catalogue of what's playable.
 
+## Who can see my recommendations?
+
+Anyone who can read the relays you publish to. A recommendation is a signed message pushed to the relays configured under **Discovery → Friends**; whoever can read a relay can read what you put on it. On a relay with a pubkey allowlist that is your group and nobody else. On a public relay it is everyone. Nothing leaves your machine until you add a relay, and nothing is sent to any server we operate — there isn't one. See [Friends & Recommendations](Friends-and-Recommendations).
+
 ## Does Media Centaur modify my files?
 
 **No.** It only reads them. No renaming, no moving, no re-encoding. Metadata lives in Media Centaur's own SQLite database; artwork lives in a `.media-centaur/images/` directory next to your video files. Your video files themselves are untouched.
