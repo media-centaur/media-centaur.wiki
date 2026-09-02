@@ -1,8 +1,8 @@
 # Watchlist
 
-The **Watchlist** (`/watchlist`) holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`). It holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
 
-The feature is an early preview and may still change shape, so its sidebar entry is off by default — turn on **Watchlist** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group. The page itself stays reachable at `/watchlist`, and the bookmark controls work either way.
+Discovery is an early preview and may still change shape, so its sidebar entry is off by default — turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group. The page stays reachable at `/discovery/watchlist`, and the bookmark controls work either way.
 
 ## Saving a title
 
@@ -11,7 +11,7 @@ The feature is an early preview and may still change shape, so its sidebar entry
 
 A saved title keeps its name, year, poster, and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 
-## The Watchlist page
+## The Watchlist tab
 
 Each row shows the poster, title, and synopsis, plus one action matched to the title's state:
 
