@@ -22,7 +22,7 @@
 - [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
 - [Watchlist](Watchlist)
-- [Friends & Recommendations](Friends-and-Recommendations)
+- [Social](Social)
 - [Release Tracking](Release-Tracking)
 - [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)

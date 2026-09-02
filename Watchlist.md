@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** of what your friends recommended and the **Friends** tab where you set that up — see [Friends & Recommendations](Friends-and-Recommendations). It holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** of what your friends recommended and the **Social** tab where you set that up — see [Social](Social). It holds titles you want to watch but haven't acted on yet — saved with a bookmark from a search or from a title's page, whether or not the title is in your library. Saving is intent only: nothing is searched or downloaded until you act on a row.
 
 Discovery is an early preview and may still change shape, so its sidebar entry is off by default — turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group. The page stays reachable at `/discovery/watchlist`, and the bookmark controls work either way.
 
@@ -22,12 +22,12 @@ Each row shows the poster, title, and synopsis — with a quiet *from <name>* ma
 | **Track release** | The title isn't out yet — or no indexer is configured | Hands it to [Release Tracking](Release-Tracking), which watches indexers and grabs it when it appears |
 | **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
 
-**Recommend** on every row sends the title to your friends — see [Friends & Recommendations](Friends-and-Recommendations#recommending-a-title). **Remove** takes the title off the list — removal is deletion, so save it again any time.
+**Recommend** on every row sends the title to your friends — see [Social](Social#recommending-a-title). **Remove** takes the title off the list — removal is deletion, so save it again any time.
 
 Rows update on their own: when a download completes and the title lands in your library, its action flips to **In library** without a reload.
 
 ## Related
 
-- **[Friends & Recommendations](Friends-and-Recommendations)** — the Feed and Friends tabs of the same page.
+- **[Social](Social)** — the Feed and Social tabs of the same page.
 - **[Searching & Downloading](Searching-and-Downloading)** — media search, download plans.
 - **[Release Tracking](Release-Tracking)** — automatic grabs for tracked titles.

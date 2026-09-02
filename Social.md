@@ -1,6 +1,6 @@
-# Friends and Recommendations
+# Social
 
-Recommend a title to your friends, and read what they recommend to you — with no account and no server run by us. Everything lives on the **Discovery** page: the **Feed** (what your friends sent), the **Watchlist** (what you saved), and **Friends** (your identity, your relays, your friends).
+Recommend a title to your friends, and read what they recommend to you — with no account and no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the recommendations that travel between you. Everything lives on the **Discovery** page: the **Feed** (what your friends sent), the **Watchlist** (what you saved), and **Social** (your identity, your relays, your friends).
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
@@ -18,7 +18,7 @@ Your recommendations are readable by anyone who can read the relays you publish 
 ## Setup
 
 1. Turn on **Discovery** under **Settings → Preferences**.
-2. Open **Discovery → Friends**. Your identity is created the first time you open the tab. Press **Copy** beside your npub under **Your identity** and give it to your friends.
+2. Open **Discovery → Social**. Your identity is created the first time you open the tab. Press **Copy** beside your npub under **Your identity** and give it to your friends.
 3. Under **Relays**, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
 4. Under **Friends**, paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
 
@@ -62,19 +62,19 @@ Each row under **Relays** shows the relay's live connection state, and the relay
 
 **Remove** on a row drops the relay and closes its connection. Adding a relay you already have changes nothing.
 
-The **Status** page carries a **Friends** tile summarising the same thing: how many relays are connected out of how many, the newest relay error, your friend count, and how many recommendations you have sent and received. Drill into the tile to read it. The tile itself does not turn amber or red when relays are down — relay health is recorded, but subsystem health does not colour the board yet, so read the relay rows on the Friends tab (or the tile's details) rather than the tile's colour.
+The **Status** page carries a **Social** tile summarising the same thing: how many relays are connected out of how many, the newest relay error, your friend count, and how many recommendations you have sent and received. Drill into the tile to read it. The tile itself does not turn amber or red when relays are down — relay health is recorded, but subsystem health does not colour the board yet, so read the relay rows on the Social tab (or the tile's details) rather than the tile's colour.
 
 ## Moving or backing up your identity
 
 Your identity is a single secret key. Back it up: it is the only way to keep the same identity on another machine, and losing it means your friends have to add you again under a new npub.
 
-1. On **Discovery → Friends**, expand **Secret key** and press **Show secret key**.
+1. On **Discovery → Social**, expand **Secret key** and press **Show secret key**.
 2. Press **Copy** and store the `nsec1…` value somewhere safe — a password manager, not a note file next to your library.
 3. Press **Hide** when you are done.
 
 To move the identity to another machine:
 
-1. On the new machine, open **Discovery → Friends** and expand **Secret key**.
+1. On the new machine, open **Discovery → Social** and expand **Secret key**.
 2. Paste the `nsec1…` value into **Import a secret key**.
 3. Press **Replace identity**. The button becomes **Click again to replace** — press it again to confirm.
 

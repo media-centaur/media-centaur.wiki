@@ -138,16 +138,16 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 - Release Tracking only tracks *follow-ups* to titles already in your library. If you haven't added anything yet, it's empty by design.
 - Filter the Console to `:release_tracking` and wait for the next refresh (default 24h) — or restart the service to trigger a fresh refresh on boot.
 
-## Friends and relays
+## Social and relays
 
-Recommendations only move when a relay is connected and both people have added each other's key. See [Friends & Recommendations](Friends-and-Recommendations) for the setup.
+Recommendations only move when a relay is connected and both people have added each other's key. See [Social](Social) for the setup.
 
-- **A relay row shows "Rejected"** — the relay refused your key. That is an allowlist relay doing its job: send its operator your npub (**Discovery → Friends → Your identity → Copy**) and ask to be added. Nothing re-authenticates automatically once they do — remove the relay and add it again (or restart Media Centaur) to pick up the new access.
+- **A relay row shows "Rejected"** — the relay refused your key. That is an allowlist relay doing its job: send its operator your npub (**Discovery → Social → Your identity → Copy**) and ask to be added. Nothing re-authenticates automatically once they do — remove the relay and add it again (or restart Media Centaur) to pick up the new access.
 - **A relay row stays "Not connected"** — read the last error printed beside the row. Check the address: it must start with `wss://` or `ws://` (adding one that doesn't raises *Relay addresses start with wss:// or ws://* and saves nothing). Confirm the host is reachable from the Media Centaur machine, and that a firewall or VPN isn't blocking the outbound WebSocket. Reconnects back off from 1 second to a minute, so give a restarted relay up to a minute — this is also the status shown while backing off between attempts.
 - **A relay row stays "Connecting"** — the server accepted the TCP connection but never completed the WebSocket upgrade. Check the address and port again, and look at the relay's own logs; this is not the backoff state (that shows as **Not connected**).
 - **A friend's recommendations never appear** — all four have to be true: you added their npub under **Friends**, they added yours, you are both on at least one relay in common, and that relay shows **Connected** on both sides. Recommendations from keys you haven't added are discarded on arrival, so a typo in the npub looks exactly like silence. Check the **Feed** tab — received recommendations land there, not on the watchlist.
 - **You sent a recommendation and nothing happened** — with no relay connected the recommendation is stored and published when one connects, so the Recommend dialog's relay line is the thing to read before sending. Your own recommendations show in your Feed marked **You** whether or not a relay took them.
-- **The Friends tile stays calm while relays are down** — expected for now. Relay faults are recorded but don't colour the subsystem tile; drill into the tile, or read the relay rows on the Friends tab, for the live state.
+- **The Social tile stays calm while relays are down** — expected for now. Relay faults are recorded but don't colour the subsystem tile; drill into the tile, or read the relay rows on the Social tab, for the live state.
 
 ## The UI feels stale
 
@@ -171,7 +171,7 @@ Most tiles stay calm and only colour when something needs attention — but you 
 - **Playback** — what's playing now with progress, or, when idle, what you've recently watched plus lifetime totals (hours watched, titles completed, day streak).
 - **Downloads** — whether your download client and Prowlarr indexers are reachable, plus throughput totals (acquired, success rate, and how many are active — which links through to the Incoming page).
 - **Updates** — see above: current version, check schedule, what's new in an available update, and an expandable per-version history.
-- **Friends** — relay connectivity (connected out of configured), the newest relay error, your friend count, and how many recommendations you've sent and received.
+- **Social** — relay connectivity (connected out of configured), the newest relay error, your friend count, and how many recommendations you've sent and received.
 - **System** — runtime health: uptime, memory and process counts, your database size, and host details (OS, Erlang/Elixir versions).
 
 ## Data retention — what's kept, what's pruned
