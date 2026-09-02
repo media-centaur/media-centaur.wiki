@@ -9,7 +9,7 @@ The relay is [`social-relay`](https://github.com/media-centaur/social-relay): on
 - A machine reachable by every member, with a hostname pointing at it.
 - Ports 80 and 443 open, or an existing reverse proxy that forwards WebSocket connections.
 - Docker with Compose.
-- Every member's npub: in Media Centaur, **Settings → Social → Your identity → Copy**.
+- Your npub, to be the relay's first admin: in Media Centaur, **Settings → Social → Your identity → Copy**. Members' npubs come from the same place on their installs.
 
 ## Setup
 
