@@ -26,7 +26,7 @@ Click any row to open the **title modal** — the next release up top, the title
 
 A movie with both a digital and a physical date grabs **once**. In the timeline the earliest date shows **Will grab**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
 
-Older bookmarks pointing at `/upcoming` or `/?zone=upcoming` redirect to `/incoming` automatically.
+Older bookmarks pointing at `/?zone=upcoming` redirect to `/incoming`. A bookmark to `/upcoming` no longer does as of v1.8.0 — point it at `/incoming`.
 
 ## Tuning the schedule
 

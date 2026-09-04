@@ -44,7 +44,7 @@ For most installs, `database_path` and `port` are all you need — the Setup wiz
 
 Older versions kept media directories, TMDB key, pipeline, and playback settings in the TOML file. **You do not need to clean these up** — leftover runtime keys are simply ignored.
 
-Media directories were previously called *watch directories*, and the old `watch_dirs` key is still accepted: if your TOML has `watch_dirs` instead of `media_dirs`, it keeps working unchanged (the startup log suggests the new spelling). Settings stored in the database are renamed automatically on update.
+Media directories were previously called *watch directories*. As of v1.8.0 the old `watch_dirs` key is no longer accepted: a TOML that still carries it stops startup with a message naming `media_dirs`. Rename the key and start the service again. Settings stored in the database are renamed automatically on update.
 
 - **Media directories** are still seeded from the TOML on first boot, so they carry over automatically.
 - **Other settings** are no longer imported from the TOML. If you upgraded through earlier versions (v0.14 – v0.83), those values were already imported into your database and are preserved. If you are jumping from a very old version straight to the current one, re-enter any non-default preferences once on the **Settings** page.

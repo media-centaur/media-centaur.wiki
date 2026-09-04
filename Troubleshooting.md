@@ -83,6 +83,7 @@ Caveats: a file you *renamed* or re-encoded no longer matches and is imported as
 - Filter the Console to `:tmdb` and look for rate-limit or auth errors.
 - Files with generic names (`video.mkv`) won't match — rename them to something like `Sample Movie (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
 - Low-confidence matches wait in the [Review Queue](Review-Queue) — they don't go to the library until you confirm.
+- Search results and title details are cached for as long as TMDB marks them fresh: about an hour for a search, about eight hours for details. A title added to TMDB in the last hour can be missing from a repeated search until that hour passes. The **Connections** tile on the Status page shows how many TMDB answers came from the cache.
 
 ## A title is missing its poster or has the wrong artwork
 

@@ -49,6 +49,8 @@ Bookmarks pointing at old URLs still work — they redirect:
 | `/?zone=upcoming` | `/incoming` |
 | `/upcoming`, `/download` | `/incoming` |
 
+As of v1.8.0, `/upcoming` and `/download` no longer redirect and return not found. Update any bookmark to `/incoming`.
+
 ## Related
 
 - [Browsing Your Library](Browsing-Your-Library)
