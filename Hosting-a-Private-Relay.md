@@ -30,7 +30,7 @@ The relay is [`social-relay`](https://github.com/media-centaur/social-relay): on
    curl -H 'Accept: application/nostr+json' https://relay.example.com
    ```
 
-   A JSON document with `"supported_nips":[1,11,42]` means the relay and the proxy are working.
+   A JSON document with `"supported_nips":[1,9,11,42,86]` and a `"version"` means the relay and the proxy are working.
 
 6. Add each member (next section), then they add `wss://relay.example.com` under **Settings → Social → Relays**. The row reads **Connected** once the relay has accepted their key. Members also add each other under **Friends**; the relay does not do that for them.
 
@@ -65,7 +65,7 @@ A removed member's earlier recommendations stay on the relay until the same titl
 
 **Backup:** stop the relay, copy the database file off the volume, start it again. Losing the database is recoverable without a backup: every member's Media Centaur republishes its own recommendations to a relay that lacks them the next time it connects.
 
-**Upgrade:** `docker compose pull && docker compose up -d`.
+**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing a recommendation needs **v0.3.0 or later**; until a relay is upgraded, members' Delete actions are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*) and are sent again automatically once it is.
 
 ## When a member's row is not Connected
 

@@ -48,7 +48,7 @@ Each row offers the one action its state allows:
 | **Add to watchlist** | The title is neither in your library nor on your watchlist |
 | **On watchlist** | You already saved it — nothing to do |
 | **In library** | Your library already has the title; opens it in the [Library](Browsing-Your-Library) |
-| **Delete** | Your own rows only. Withdraws the recommendation: it leaves every relay and your friends' lists, and your row goes. Recommend the title again to bring it back. Needs a relay that accepts deletions; see [Social Protocol](Social-Protocol). |
+| **Delete** | Your own rows only. Withdraws the recommendation: it leaves every relay and your friends' lists, and your row goes. Recommend the title again to bring it back. Needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. See [Social Protocol](Social-Protocol). |
 
 A friend deleting their recommendation removes it from your list too, even if you were offline at the time.
 
