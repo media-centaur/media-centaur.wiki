@@ -8,7 +8,7 @@ mpv renders every subtitle format correctly (ASS typesetting, SRT, PGS/SUP image
 
 ## Starting playback
 
-From any entity — movie, episode, movie series, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). Playback starts right where you are: no detail page opens first. With a mouse you can also hover any card on the Home or Library page and click the play button that appears. An mpv window opens fullscreen on the local display.
+From any entry — movie, episode, collection, TV series — press **Play** (Enter on keyboard, A on gamepad, click with mouse). Playback starts right where you are: no detail page opens first. With a mouse you can also hover any card on the Home or Library page and click the play button that appears. An mpv window opens fullscreen on the local display.
 
 Media Centaur figures out *what* to play for you:
 
@@ -25,7 +25,7 @@ Media Centaur figures out *what* to play for you:
 
 Media Centaur also figures out *which tracks* to play. A per-install **policy** (Settings → Playback → **Language & Subtitles**) decides the audio language and whether subtitles appear — for example "original audio when available, English subtitles only when the audio isn't a language I understand." The matching tracks are selected automatically when mpv launches, so you don't re-pick them every time.
 
-**Per-entity overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centaur remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
+**Per-title overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centaur remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
 
 A remembered override shows up in the show or movie's detail view: open **Manage** (the cog) and look for the **Remembered tracks** line (for example *"Japanese audio · English subtitles"*). Press **Reset to default** there to forget it and go back to following your policy.
 

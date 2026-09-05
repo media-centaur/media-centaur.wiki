@@ -75,7 +75,7 @@ Equivalent from the command line:
 
 This resolves the latest release tag, downloads it, verifies the checksum, and runs the same atomic install flow as a fresh install.
 
-There is no auto-update — you control when updates happen.
+Updates are manual by default — **Settings → System → Update now**, or the command above. Turn on **Install updates automatically** in the same card to have new releases installed in the background (it waits for playback to finish).
 
 To install a specific version instead of latest, re-run the bootstrap with `--version`:
 

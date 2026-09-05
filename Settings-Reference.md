@@ -4,7 +4,7 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 
 [![Settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-overview.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-overview.png)
 
-> The only settings that still live in the TOML file are `port` and `database_path` — the two keys needed before the database opens. Everything else is here. See [Configuration File](Configuration-File).
+> The only settings that still live in the TOML file are `port` and `database_path` — the two keys needed before the database opens — plus a one-time `media_dirs` seed that is imported on first boot and managed here afterwards. Everything else is here. See [Configuration File](Configuration-File).
 
 ## Settings sections
 
@@ -66,6 +66,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 - **Excluded Directories** — specific paths (and their subtrees) inside a media directory that are never scanned. To ignore folders by name wherever they appear, see **Media Import → Ignored folder names**. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
 - **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
 - **Recent changes window (days)** — how many days back the "Recently added" view considers.
+- **Data directory** — where Media Centaur keeps app-managed files that are not part of your library: artwork for tracked-but-not-owned titles, cached TMDB and app art, and the width derivatives the pages serve. Defaults to the folder the database lives in. Changing it does not move existing files.
 
 ### TMDB
 
@@ -122,7 +123,7 @@ Defaults applied when a tracked release becomes available — see [Release Track
   - *Ask first (plans await approval)* — plans park as drafts on the Incoming page for you to approve.
   - *Off (notify only)* — tracking is informational; nothing is grabbed.
 - **4K patience (hours)** — wait this long for a 4K release before falling back to 1080p (default 48). Set to 0 to grab the best available immediately.
-- **Minimum quality (final fallback)** — the floor after patience expires: *1080p* or *4K only*.
+- **Minimum quality (final fallback)** — the lowest quality accepted once patience expires: *1080p* or *4K only*.
 - **Maximum quality** — *4K* or *1080p (no 4K)*.
 - **Release size preference** — decides between releases at the same resolution:
   - *Best fidelity (remuxes first)* (default) — untouched sources win: remux, then WEB-DL, then BluRay encode and DVD rip, then WEBRip/HDTV. Expect large files; a 1080p remux commonly runs 25–30 GB.
@@ -154,7 +155,7 @@ The **Media import** toggle lives under **Services**, not here.
 
 ### Language
 
-The policy that picks audio and subtitle tracks automatically at playback. See **[Playback → Language & subtitle preferences](Playback#language--subtitle-preferences)** for how it behaves and how per-entity overrides work.
+The policy that picks audio and subtitle tracks automatically at playback. See **[Playback → Language & subtitle preferences](Playback#language--subtitle-preferences)** for how it behaves and how per-title overrides work.
 
 - **Languages you understand** — a searchable, ordered list of the languages you can follow without subtitles, most-preferred first. Type a name (or code) and pick it to add a chip; reorder with the up/down arrows; remove with ×. This list **saves as you edit** — there's no Save button for it. It drives audio selection and the subtitle-language fallback.
 - **Audio preference** — which audio track to prefer: *original language first* (subtitles do the work), *my languages first* (prefer dubs in a language you understand), or *no preference*.

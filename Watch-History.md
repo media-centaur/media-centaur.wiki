@@ -10,7 +10,7 @@ The Watch History page (`/history`) is a chronological record of everything you'
 - **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover (or focus with the keyboard) any cell to see that day's totals.
 - **Filter pills** — narrow the list by event type (started / completed / etc.) or by date.
 - **Search** — free-text filter across titles in the visible window.
-- **Event list** — every event in reverse-chronological order. Each row links back to the entity it concerns and includes a per-event delete button when focused.
+- **Event list** — every event in reverse-chronological order. Each row links back to the entry it concerns and includes a per-event delete button when focused.
 - **Re-watch badge** — a small `Nx` badge (e.g. `3×`) appears next to titles you've completed two or more times. The count is the total across history, so you can spot the things you keep coming back to.
 
 ## Keyboard and gamepad navigation

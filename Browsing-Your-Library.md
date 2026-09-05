@@ -1,6 +1,6 @@
 # Browsing Your Library
 
-The Library page (`/library`) is the catalog browser — a grid of every top-level entity in your library, designed for keyboard, gamepad, or mouse from across the room.
+The Library page (`/library`) is the catalog browser — a grid of every entry in your library, designed for keyboard, gamepad, or mouse from across the room.
 
 [![Library grid](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/library-grid.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/library-grid.png)
 
@@ -11,9 +11,9 @@ The Library page is a single-purpose surface: a poster grid with a toolbar.
 - **Type tabs** — All / Movies / TV / Movie Series / Videos. Counts shown per tab.
 - **Sort** — recently added, recently watched, alphabetical, or by year. Recently watched puts the titles you played most recently first; titles you have never played sort last.
 - **Filter** — text search across titles.
-- **Poster grid** — every entity, with poster artwork, title, year, and a small progress indicator if you've started watching.
+- **Poster grid** — every entry, with poster artwork, title, year, and a small progress indicator if you've started watching.
 
-Newly-added and newly-scraped entries appear live via Phoenix LiveView — no refresh needed.
+Newly-added and newly-scraped entries appear live — no refresh needed.
 
 ## Movies that belong to TMDB collections
 
@@ -56,7 +56,7 @@ The sidebar groups Watch surfaces (Home, Library, [Watchlist](Watchlist), Incomi
 
 The sidebar rests as an icon-only rail and expands to show labels while your pointer is over it — or, with the keyboard or a controller, while the highlight is inside it. The **Collapse** control at the bottom pins it as a rail instead: it never expands, and pointing at an icon (or highlighting it) shows its label in a small tooltip next to it. **Expand** switches back. The control is a menu item like the rest — walk down to it and press Select (`Enter` / A) to toggle. The choice persists across restarts.
 
-## Entity pages
+## Entry pages
 
 Opening a TV series shows where you are in it at the top of the page: the Play button names the next episode by position (`Play S4E10` — never the title, so spoiler-free mode holds), and a progress line along the bottom edge of the artwork shows how much of the series you have watched. A fully watched series offers **Watch again**. The description sits beside the play controls.
 
@@ -76,7 +76,7 @@ Indie and public-domain content that TMDB doesn't carry episode stills for still
 
 [![Indie TV detail](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/library-detail-tv-pioneer.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/library-detail-tv-pioneer.png)
 
-From an entity page, you can:
+From an entry's detail view, you can:
 
 - **Play** — start playback with resume handled automatically.
 - **Cast** — who's in it: the cast with photos, character names, and episode counts. For a series, the cast of the episode you'd get by pressing Play leads under that episode's heading (*Season 2, Episode 7*), with everyone else under *Other episodes* — both ordered by how many episodes each person appears in (with **Show more** for long-running series). Long casts get a filter box, kept beneath the series description so it stays at hand while you scroll the grid. Movies show the director and writers above the grid; the **Cast** button beside Play opens it, and **Overview** returns to the title page. Each card links to the person's TMDB page.

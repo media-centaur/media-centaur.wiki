@@ -43,7 +43,7 @@ More detail: **[Adding Your Library](Adding-Your-Library)**.
 
 Open **Settings → Services**. Turn on **File watching**, **Media import**, and **Artwork downloads**. File watching detects video files in your media directories. Media import identifies them via TMDB. Artwork downloads fetches posters and backdrops.
 
-Give it a minute. Library cards will start to appear in real time as media import processes your files. No refresh needed — Phoenix LiveView pushes updates live.
+Give it a minute. Library cards will start to appear in real time as media import processes your files. No refresh needed — updates push live.
 
 ## 5. (Optional) Configure Prowlarr
 
