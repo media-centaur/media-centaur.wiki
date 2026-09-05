@@ -18,7 +18,7 @@ Each row shows the poster, title, and synopsis — with a quiet *from <name>* ma
 
 ## Opening a title
 
-A row opens a detail view with the title's backdrop, synopsis, and — for a recommendation — who recommended it and their note. The primary action matches the title's state:
+A row opens a detail view with the title's backdrop and logo, synopsis, director, rating, genres and top cast — the same facts a title in your library shows — and, for a recommendation, who recommended it and their note. The primary action matches the title's state:
 
 | Action | When | What it does |
 |---|---|---|
