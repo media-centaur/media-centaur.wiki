@@ -84,6 +84,10 @@ Media Centaur checks each release's publish date against every episode's air dat
 
 In short, a "complete" first-run pack won't make the show look finished while a later cour is still missing — the remaining episodes stay on the plan as offers you confirm.
 
+## Why did a button change its label instead of doing what it says?
+
+Actions that cannot be undone — Dismiss all on Reconcile, Dismiss on Review, Reset all in Settings › Controls, removing a Watch History row, Stop tracking, Cancel pursuit — ask twice in place. The first press arms the button and changes its label to say so; the second press fires. Clicking or moving anywhere else stands it down. There is no separate confirmation dialog.
+
 ## Why does Continue Watching still show a movie when its drive is unplugged?
 
 By design. Continue Watching is the list of "things you're in the middle of," not "things you can play right now." If a drive momentarily disconnects or you move a file mid-session, your in-progress titles stay where they are — your progress isn't erased by transient file changes. Plug the drive back in and Play resumes normally.

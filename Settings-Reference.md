@@ -55,7 +55,7 @@ Each toggle takes effect immediately and persists across restarts.
 
 ### Controls
 
-Remap every keyboard and gamepad binding. Each row has separate KEY and PAD columns — click the pencil icon to listen for a new key or pad button, click the X to clear a binding. Choose **Xbox** or **PlayStation** glyph style at the top. Reset per-category or all at once. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
+Remap every keyboard and gamepad binding. Each row has separate KEY and PAD columns — click the pencil icon to listen for a new key or pad button, click the X to clear a binding. Choose **Xbox** or **PlayStation** glyph style at the top. Reset per-category or all at once; **Reset all** arms on the first press and resets on the second. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
 
 ### Library
 

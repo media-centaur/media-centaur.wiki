@@ -13,7 +13,7 @@ Top to bottom:
 3. **Recently Added** — newest titles in your library, as posters. *See all →* goes to [Library](Browsing-Your-Library).
 4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live acquisition badge: **Completed** (in library), **Downloading**, **Watching** (aired — release tracking grabs it when a release appears), or **Searching**. Episodes read **Tonight** on their air date; movies read **Today**. A movie's theatrical date is labeled **In theaters** — that date is informational only, and downloading starts when a home release arrives. *See all →* goes to [Incoming](Release-Tracking).
 
-Each row hides itself when there's nothing to show — an empty library shows a friendly "your home will populate as you add media and watch" placeholder.
+Each row hides itself when there's nothing to show. With no media directory yet, the page says what fills it and offers **Add a media directory**, which opens Settings › Library.
 
 ## How it relates to other pages
 

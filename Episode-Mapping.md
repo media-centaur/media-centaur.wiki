@@ -22,7 +22,7 @@ For each show you can:
 - **Change one file** — pick a different episode in that file's picker, then confirm.
 - **Use a different interpretation** — under *Other interpretations*, Media Centaur lists other ways it could read the batch (by gap-fill order, by episode titles), each with a confidence percentage. Click **Use these** to fill every picker from that interpretation, then confirm.
 - **Leave a file for later** — set its picker to **— don't map yet —**. Confirming maps the rest and leaves that file waiting. Use this when only part of a batch is clear.
-- **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue.
+- **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue. Press it twice: the first press arms it, the second clears. There is no undo.
 
 ## What confirming does
 

@@ -10,16 +10,18 @@ The Watch History page (`/history`) is a chronological record of everything you'
 - **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover (or focus with the keyboard) any cell to see that day's totals.
 - **Filter pills** — narrow the list by event type (started / completed / etc.) or by date.
 - **Search** — free-text filter across titles in the visible window.
-- **Event list** — every event in reverse-chronological order. Each row links back to the entry it concerns and includes a per-event delete button when focused.
+- **Event list** — every event in reverse-chronological order. Each row links back to the entry it concerns and includes a per-event remove button when focused.
 - **Re-watch badge** — a small `Nx` badge (e.g. `3×`) appears next to titles you've completed two or more times. The count is the total across history, so you can spot the things you keep coming back to.
 
 ## Keyboard and gamepad navigation
 
-Every control on the page — filter pills, search input, date badge, event list, pagination — responds to arrow keys and the gamepad d-pad. The per-event delete button reveals itself when its row takes focus, so you can prune a mis-recorded watch without reaching for a mouse.
+Every control on the page — filter pills, search input, date badge, event list, pagination — responds to arrow keys and the gamepad d-pad. The per-event remove button reveals itself when its row takes focus, so you can prune a mis-recorded watch without reaching for a mouse.
 
 ## Pruning history
 
-To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row and press Enter / A on the delete affordance. It goes immediately — there is no confirmation and no undo, so the row is gone once you press it. Watching the title again records a new event.
+To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row and press Enter / A on the remove button. The first press arms it — the label changes to confirm — and the second press removes the row. Moving away stands it down. There is no undo once it goes; watching the title again records a new event.
+
+When there is no history yet the page says so and offers **Browse the library**.
 
 There is currently no bulk-delete; the page is meant for review and ad-hoc cleanup, not mass editing.
 
