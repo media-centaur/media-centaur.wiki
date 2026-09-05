@@ -59,6 +59,8 @@ Two handoffs connect plans to [Release Tracking](Release-Tracking):
 
 Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 
+Drafts also arrive from one-click downloads on the [Watchlist](Watchlist#what-happens-after-download) and [Recommendations](Social#reading-recommendations) tabs: those commit themselves when the search finds everything at your quality preference, and park here as a draft when anything needs your decision. Whenever a draft is waiting, the **Incoming** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
+
 ## Pursuits
 
 Every approved plan and every release-mode grab becomes a **pursuit** — a tracked download with live queue status, a timeline, and intervention controls (swap release, cancel). Cancel asks twice — the first press arms the button, the second cancels. Cancelling a pursuit also stops its in-flight downloads in your download client (partial data is deleted; anything already imported into your library stays). The same cleanup applies when a release is *replaced*: swap to an alternative release — or let Media Centaur abandon a dead one (no seeders) and search again — and the old download is removed from your client rather than lingering there ownerless. The lifecycle from grab to library is described in [Prowlarr Integration → How a grab completes](Prowlarr-Integration#how-a-grab-completes).

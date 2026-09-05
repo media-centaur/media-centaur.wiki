@@ -14,17 +14,26 @@ A saved title keeps its name, year, poster, and synopsis from the moment you sav
 
 ## The Watchlist tab
 
-Each row shows the poster, title, and synopsis — with a quiet *from <name>* marker when the title came from a friend's recommendation — plus one action matched to the title's state:
+Each row shows the poster, title, and synopsis — with a quiet *from <name>* marker when the title came from a friend's recommendation, and a state marker when something is happening to it (**Planning**, **Downloading**, **Needs review**, or **In library**). The whole row is the control: click it to open the title.
+
+## Opening a title
+
+A row opens a detail view with the title's backdrop, synopsis, and — for a recommendation — who recommended it and their note. The primary action matches the title's state:
 
 | Action | When | What it does |
 |---|---|---|
-| **Download** | The title is out, and [Prowlarr and a download client](Prowlarr-Integration) pass their connection tests | Opens a [download plan](Searching-and-Downloading#download-plans) to steer and approve |
+| **Download** | The title is out, and [Prowlarr and a download client](Prowlarr-Integration) pass their connection tests | Searches for a release and, when a good one is found, starts the download by itself — see below |
 | **Track release** | The title isn't out yet — or no indexer is configured | Hands it to [Release Tracking](Release-Tracking), which watches indexers and grabs it when it appears |
 | **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
+| **Needs review** | A download plan for the title is waiting on you | Takes you to [Downloads](Searching-and-Downloading#download-plans) to approve or discard it |
 
-**Recommend** on every row sends the title to your friends — see [Social](Social#recommending-a-title). **Remove** takes the title off the list — removal is deletion, so save it again any time.
+For a series, **Download** means season 1. The chevron next to it offers **Download all** — every aired episode not already in your library — which also starts following the show, so new episodes arrive on their own.
 
-Rows update on their own: when a download completes and the title lands in your library, its action flips to **In library** without a reload.
+**Add to watchlist** is the secondary action; once saved it reads **On watchlist** and a quiet **Remove from watchlist** appears. Removal is deletion, so save it again any time. Recommending a title to your friends happens on its page in the Library — see [Social](Social#recommending-a-title).
+
+## What happens after Download
+
+The view closes and a search starts in the background. A clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking. Anything that needs a decision (a missing episode, only lower-quality releases, a title already being downloaded) parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the row reads **Needs review**, and the **Incoming** entry in the sidebar shows how many are waiting. Rows update on their own as the search runs and when the file lands.
 
 ## Related
 

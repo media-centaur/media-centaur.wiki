@@ -89,6 +89,10 @@ Coming back down to the list returns you to where you left off, not to the top.
 
 A plan board has three parts stacked top to bottom: the status line and verdict with their buttons, the episode grid, and the releases with the footer (Discard, Approve plan). **Up**/**Down** move between the parts; inside the grid the arrows move between episodes in every direction, and the line under the grid names the episode under the cursor and its best release. A movie plan has no grid. `Esc` / B closes the board from anywhere — while it is still searching, **Stop searching** in the footer is what stops it.
 
+### In the Discovery title view
+
+Opening a row on the Watchlist or Recommendations tab lands on its first action. **Left**/**Right** move along the row of actions — Download, Add to watchlist, and the quiet Remove or Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. `Esc` / B closes the view and puts the cursor back on the row you opened.
+
 ## In mpv (during playback)
 
 These come from the stock mpv configuration plus a small couch-mode layer shipped by Media Centaur.
