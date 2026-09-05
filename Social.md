@@ -1,19 +1,22 @@
 # Social
 
-Recommend a title to your friends, and read what they recommend to you — with no account and no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the recommendations that travel between you. Everything lives on the **Discovery** page: the **Feed** (what your friends sent), the **Watchlist** (what you saved), and **Social** (your identity, your relays, your friends).
+Recommend a title to your friends, read what they recommend to you, and — if you choose to share it — let them see what you finish watching and what releases you start tracking. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what your friends did), the **Watchlist** (what you saved), and **Friends** (who you follow); your identity, relays and sharing choices are under **Settings → Social**.
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
 ## How it works
 
-Recommendations travel over [Nostr](https://nostr.com) relays that you choose.
+Activity travels over [Nostr](https://nostr.com) relays that you choose.
 
 - Your install has one **identity**: a key pair. The public half is your **npub** — the thing friends add. The private half is your **secret key** (`nsec1…`); anyone who has it can publish as you.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries.
-- A **friend** is a public key you follow, under a name you choose. You only read recommendations from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
-- A **recommendation** is one signed message: the title, plus an optional note of up to 500 characters. Recommending the same title again replaces your earlier message rather than adding a second one.
+- A **friend** is a public key you follow, under a name you choose. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
+- An **activity** is one signed message about one title. Three kinds:
+  - A **recommendation**: the title, plus an optional note of up to 500 characters. Recommending the same title again replaces your earlier message rather than adding a second one.
+  - **Watched**: you finished a movie, or an episode of a series. On a series the message names the episode, and finishing the next one replaces it — your friends see the latest episode you finished, not every one. Sent only while **Share what you watch** is on.
+  - **Tracking**: you started tracking a release. Sent only while **Share what you track** is on. Stopping tracking later sends nothing.
 
-Your recommendations are readable by anyone who can read the relays you publish to. On a private allowlist relay that is your group; on a public relay that is everyone.
+Whatever you publish is readable by anyone who can read the relays you publish to. On a private allowlist relay that is your group; on a public relay that is everyone.
 
 ## Setup
 
@@ -32,20 +35,31 @@ Recommending the same title again replaces your earlier recommendation, note inc
 
 The Recommend control only appears while the **Discovery** preference is on.
 
-## Reading recommendations
+## Sharing what you watch and track
 
-**Discovery → Recommendations** lists recommendations newest first, with who sent it, how long ago, and their note. Two scopes at the top of the list:
+Recommending is always shared — it is the act of sharing. Two more kinds are off until you turn them on under **Settings → Social → Sharing**:
+
+| Toggle | Sends |
+|---|---|
+| **Share what you watch** | A *watched* message when you finish a movie or an episode. A series carries the latest episode finished. |
+| **Share what you track** | A *tracking* message when you start tracking a release — from a search, from the Discovery page, or the tracking a one-click download sets up. Titles the library scan tracks on its own are never shared. |
+
+Turning one on shares from then on, not what you watched or tracked before. Turning it off stops new messages; what was already sent stays on the relays and in your friends' feeds until you delete it from **Yours**.
+
+## Reading the feed
+
+**Discovery → Feed** lists activity newest first, each row leading with who did what and how long ago — *Sam recommended · 2h ago*, *Sam watched S02E05 · yesterday*, *Sam started tracking · 3d ago*. Two scopes at the top of the list:
 
 | Scope | Shows |
 |---|---|
-| **Incoming** (default) | What your friends recommended. The tab's count is this number. A row from a friend you have since removed reads *from a former friend* — the recommendation is kept, the name is not. |
-| **Yours** | What you recommended, marked **You**. |
+| **Incoming** (default) | What your friends did. The tab's count is this number. A row from a friend you have since removed reads *a former friend* — the activity is kept, the name is not. |
+| **Yours** | What you did, marked **You**. |
 
-Each row shows the title, who sent it and when, their note, and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist** — plus, on your own recommendations, **Delete recommendation**, which withdraws it: it leaves every relay and your friends' lists, and your row goes. Recommend the title again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. See [Social Protocol](Social-Protocol).
+Each row shows the title, the statement, a recommendation's note, and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist** — plus, on your own rows, **Delete recommendation** / **Delete watched activity** / **Delete tracking activity**, which withdraws it: it leaves every relay and your friends' feeds, and your row goes. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched and tracking messages need v0.4.0 or later the same way. See [Social Protocol](Social-Protocol).
 
-A friend deleting their recommendation removes it from your list too, even if you were offline at the time.
+A friend deleting their activity removes it from your feed too, even if you were offline at the time.
 
-A title added from Recommendations keeps who recommended it: the watchlist row carries a quiet *from <name>* marker, and the note travels with it.
+A title added from the Feed keeps who it came from: the watchlist row carries a quiet *from <name>* marker, and a recommendation's note travels with it.
 
 ## Relay status
 
@@ -60,7 +74,7 @@ Each row under **Relays** shows the relay's live connection state, and the relay
 
 **Remove** on a row drops the relay and closes its connection. Adding a relay you already have changes nothing.
 
-The **Status** page carries a **Social** tile summarising the same thing: how many relays are connected out of how many, the newest relay error, your friend count, and how many recommendations you have sent and received. Drill into the tile to read it. The tile itself does not turn amber or red when relays are down — relay health is recorded, but subsystem health does not colour the board yet, so read the relay rows under **Settings → Social** (or the tile's details) rather than the tile's colour.
+The **Status** page carries a **Social** tile summarising the same thing: how many relays are connected out of how many, the newest relay error, your friend count, and how many activities you have sent and received. Drill into the tile to read it. The tile itself does not turn amber or red when relays are down — relay health is recorded, but subsystem health does not colour the board yet, so read the relay rows under **Settings → Social** (or the tile's details) rather than the tile's colour.
 
 ## Moving or backing up your identity
 
@@ -84,16 +98,16 @@ Every message kind, its fields, how deletion and sync work, and what a relay mus
 
 ## Running a relay
 
-A relay with a pubkey allowlist keeps your group's recommendations between you: only listed keys can connect, so nothing you publish is world-readable. [`social-relay`](https://github.com/media-centaur/social-relay) is that relay, packaged for Media Centaur groups: one container, one config file listing the members' npubs. Setup is on **[Hosting a Private Relay](Hosting-a-Private-Relay)**.
+A relay with a pubkey allowlist keeps your group's activity between you: only listed keys can connect, so nothing you publish is world-readable. [`social-relay`](https://github.com/media-centaur/social-relay) is that relay, packaged for Media Centaur groups: one container, one config file listing the members' npubs. Setup is on **[Hosting a Private Relay](Hosting-a-Private-Relay)**.
 
-Any other relay that supports NIP-42 authentication with a pubkey allowlist works too, since Media Centaur speaks standard NIP-01 and NIP-42. Public relays need nothing set up; the trade is visibility, since a public relay serves your recommendations to anyone who asks.
+Any other relay that supports NIP-42 authentication with a pubkey allowlist works too, since Media Centaur speaks standard NIP-01 and NIP-42. Public relays need nothing set up; the trade is visibility, since a public relay serves your activity to anyone who asks.
 
 ## Troubleshooting
 
-Common failures — a relay stuck on **Rejected** or **Not connected**, or a friend's recommendations never arriving — are covered under [Troubleshooting → Friends and relays](Troubleshooting#friends-and-relays).
+Common failures — a relay stuck on **Rejected** or **Not connected**, or a friend's activity never arriving — are covered under [Troubleshooting → Friends and relays](Troubleshooting#friends-and-relays).
 
 ## Related
 
 - **[Watchlist](Watchlist)** — the Discovery tab where saved titles land.
 - **[Settings Reference](Settings-Reference#preferences)** — the Discovery preference.
-- **[FAQ](FAQ#who-can-see-my-recommendations)** — who can read what you send.
+- **[FAQ](FAQ#who-can-see-my-activity)** — who can read what you send.

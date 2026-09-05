@@ -1,6 +1,6 @@
 # Hosting a Private Relay
 
-A private relay keeps your group's recommendations between you. One person runs it and adds the members; everyone pastes its address under **Settings → Social → Relays**. Only members can read or write, and it stores nothing but recommendations.
+A private relay keeps your group's activity between you. One person runs it and adds the members; everyone pastes its address under **Settings → Social → Relays**. Only members can read or write, and it stores nothing but Media Centaur's activity messages — recommendations, watched titles, tracked releases — and their deletions.
 
 The relay is [`social-relay`](https://github.com/media-centaur/social-relay): one small container or binary, one config file. This page covers the container setup. The [operating guide](https://github.com/media-centaur/social-relay/blob/main/docs/operating.md) in that repository covers the bare binary, systemd, nginx and the full configuration reference.
 
@@ -59,13 +59,13 @@ docker run --rm -e SOCIAL_RELAY_ADMIN_KEY ghcr.io/media-centaur/social-relay mem
 
 Changes apply at once. A member whose Media Centaur is already connected starts reading without reconnecting; a removed member stops receiving immediately. Members survive relay restarts.
 
-A removed member's earlier recommendations stay on the relay until the same title is recommended again by them; they cannot delete them and neither can you, short of stopping the relay and deleting the database file.
+A removed member's earlier activity stays on the relay until they make the same statement again; they cannot delete them and neither can you, short of stopping the relay and deleting the database file.
 
 ## Backup and upgrades
 
-**Backup:** stop the relay, copy the database file off the volume, start it again. Losing the database is recoverable without a backup: every member's Media Centaur republishes its own recommendations to a relay that lacks them the next time it connects.
+**Backup:** stop the relay, copy the database file off the volume, start it again. Losing the database is recoverable without a backup: every member's Media Centaur republishes its own activity to a relay that lacks it the next time it connects.
 
-**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing a recommendation needs **v0.3.0 or later**; until a relay is upgraded, members' Delete actions are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*) and are sent again automatically once it is.
+**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing a recommendation needs **v0.3.0 or later**; watched and tracking messages need **v0.4.0 or later**. Until a relay is upgraded, those are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*, or *kind 32161* / *32162*) and are sent again automatically once it is.
 
 ## When a member's row is not Connected
 
