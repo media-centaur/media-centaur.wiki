@@ -91,7 +91,7 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### In the Discovery title view
 
-Opening a row on the Watchlist or Feed tab lands on its first action. **Left**/**Right** move along the row of actions — Download, Add to watchlist, and the quiet Remove or Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. `Esc` / B closes the view and puts the cursor back on the row you opened.
+Opening a row on the Watchlist or Recommendations tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, Add to watchlist, and the quiet Remove or Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. `Esc` / B closes the view and puts the cursor back on the row you opened.
 
 ## In mpv (during playback)
 

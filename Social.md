@@ -1,6 +1,6 @@
 # Social
 
-Recommend a title to your friends, read what they recommend to you, and — if you choose to share it — let them see what you finish watching and what releases you start tracking. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what your friends did), the **Watchlist** (what you saved), and **Friends** (who you follow); your identity, relays and sharing choices are under **Settings → Social**.
+Recommend a title to your friends, read what they recommend to you, and — if you choose to share it — let them see what you finish watching and what releases you start tracking. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: **Recommendations** (what your friends recommend), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and tracking); your identity, relays and sharing choices are under **Settings → Social**.
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
@@ -25,7 +25,7 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
 4. Open **Discovery → Friends** and paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
 
-Ask your friends to add your npub the same way, on the same relay. Incoming stays empty until you have at least one relay and one friend.
+Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend.
 
 ## Recommending a title
 
@@ -44,26 +44,39 @@ Recommending is always shared — it is the act of sharing. Two more kinds are o
 | **Share what you watch** | A *watched* message when you finish a movie or an episode. A series carries the latest episode finished. |
 | **Share what you track** | A *tracking* message when you start tracking a release — from a search, from the Discovery page, or the tracking a one-click download sets up. Titles the library scan tracks on its own are never shared. |
 
-Turning one on shares from then on, not what you watched or tracked before. Turning it off stops new messages; what was already sent stays on the relays and in your friends' feeds until you delete it from **Yours**.
+Turning one on shares from then on, not what you watched or tracked before. Turning it off stops new messages; what was already sent stays on the relays and on your friends' Friends tab until you delete it from your own card there (see [Friends](#friends)).
 
-## Reading the feed
+## Recommendations
 
-**Discovery → Feed** lists activity newest first, each row leading with who did what and how long ago — *Sam recommended · 2h ago*, *Sam watched S02E05 · yesterday*, *Sam started tracking · 3d ago*. Two scopes at the top of the list:
+**Discovery → Recommendations** lists what your friends recommend, one row per title, the most recently recommended first. A row shows the title, who recommended it and how long ago (*Sam · 2h ago*; *Sam, Nick · 2h ago* when several friends did), each friend's note, a pennant per friend flying from the row's right edge (a thumbs up for Like, a heart for Love), and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). When a second friend recommends a title already listed, its row moves to the top. The tab's count is the number of titles.
 
-| Scope | Shows |
+The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist**. A title added from here keeps who it came from: the watchlist row flies the friend's pennant, and the note travels with it.
+
+Your own recommendations, and what your friends watch and track, are not rows here — they are on the Friends tab.
+
+## Friends
+
+**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. Each card:
+
+| Part | Shows |
 |---|---|
-| **Incoming** (default) | What your friends did. The tab's count is this number. A row from a friend you have since removed reads *a former friend* — the activity is kept, the name is not. |
-| **Yours** | What you did, marked **You**. |
+| Header | The name, and on the right the person's latest act — *watched S02E05 of Sample Show · 2h ago*, *recommended Movie B · 3d ago*, *started tracking Show F · 1w ago*. |
+| **Recently watched** | Up to five posters of what they finished, newest first; a series shows the latest episode on the poster. **all N** shows the rest in place. |
+| **Tracking** | Releases they are tracking, by name; **N more** shows the rest. |
+| **Recommended** | Titles they recommended, by name, with a thumbs up (Like) or heart (Love). |
+| Footer | The friend's key, when you added them, and **Remove friend**. |
 
-Each row shows the title, the statement, a recommendation's note, its pennant flying from the row's right edge (a thumbs up for Like, a heart for Love), and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist** — plus, on your own rows, **Delete recommendation** / **Delete watched activity** / **Delete tracking activity**, which withdraws it: it leaves every relay and your friends' feeds, and your row goes. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched and tracking messages need v0.4.0 or later the same way. See [Social Protocol](Social-Protocol).
+Every poster and name opens the title with that person's act at the top — *Sam watched S02E05 · 2h ago* — and the same actions as everywhere else. A friend who has shared nothing shows the header and footer only. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-A friend deleting their activity removes it from your feed too, even if you were offline at the time.
+**Your card** shows what your friends see about you: what you recommended, and — once sharing is on — what you watched and tracked. Opening one of your own titles adds **Delete recommendation** / **Delete watched activity** / **Delete tracking activity**, which withdraws it: it leaves every relay and your friends' Friends tab, and it leaves your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched and tracking messages need v0.4.0 or later the same way. See [Social Protocol](Social-Protocol).
 
-A title added from the Feed keeps who it came from: the watchlist row flies the friend's pennant, and a recommendation's note travels with it.
+A friend deleting their activity removes it from your Recommendations and from their card too, even if you were offline at the time.
+
+Below the cards: **Add friend** takes a friend's npub and the name you want to see them under. The name is local — only you see it.
 
 ## Where a recommendation shows
 
-Wherever a recommended title appears, a **pennant** flies from the right edge naming who recommended it and how much: the friend's name with a thumbs up for Like, or with a heart on rose for Love, and **You** for your own. Several friends stack on the same edge, Love above Like; past two names the pennant counts (*Nick +2*). The pennant appears on Feed rows (without the name — the row already says who), watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A recommendation from someone no longer on your Friends list shows no pennant.
+Wherever a recommended title appears, a **pennant** flies from the right edge naming who recommended it and how much: the friend's name with a thumbs up for Like, or with a heart on rose for Love, and **You** for your own. Several friends stack on the same edge, Love above Like; past two names the pennant counts (*Nick +2*). The pennant appears on Recommendations rows, watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A recommendation from someone no longer on your Friends list shows no pennant.
 
 ## Relay status
 
