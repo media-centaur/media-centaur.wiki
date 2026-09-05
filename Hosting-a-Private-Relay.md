@@ -65,7 +65,7 @@ A removed member's earlier activity stays on the relay until they make the same 
 
 **Backup:** stop the relay, copy the database file off the volume, start it again. Losing the database is recoverable without a backup: every member's Media Centaur republishes its own activity to a relay that lacks it the next time it connects.
 
-**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing a recommendation needs **v0.3.0 or later**; watched and tracking messages need **v0.4.0 or later**. Until a relay is upgraded, those are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*, or *kind 32161* / *32162*) and are sent again automatically once it is.
+**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing a recommendation needs **v0.3.0 or later**; watched and tracking messages need **v0.4.0 or later**. Until a relay is upgraded, those are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*, or *kind 32161* / *32162*; a v0.3.0 relay answers the deletion of a watched or tracking message with *blocked: only the author may delete an event*) and are sent again automatically once it is.
 
 ## When a member's row is not Connected
 
