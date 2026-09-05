@@ -12,7 +12,7 @@ Activity travels over [Nostr](https://nostr.com) relays that you choose.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries.
 - A **friend** is a public key you follow, under a name you choose. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
 - An **activity** is one signed message about one title. Three kinds:
-  - A **recommendation**: the title, plus an optional note of up to 500 characters. Recommending the same title again replaces your earlier message rather than adding a second one.
+  - A **recommendation**: the title, how much you recommend it — **Like** or **Love** — and an optional note of up to 500 characters. Recommending the same title again replaces your earlier message rather than adding a second one.
   - **Watched**: you finished a movie, or an episode of a series. On a series the message names the episode, and finishing the next one replaces it — your friends see the latest episode you finished, not every one. Sent only while **Share what you watch** is on.
   - **Tracking**: you started tracking a release. Sent only while **Share what you track** is on. Stopping tracking later sends nothing.
 
@@ -29,7 +29,7 @@ Ask your friends to add your npub the same way, on the same relay. Incoming stay
 
 ## Recommending a title
 
-Open the movie or series page and press the paper-plane **Recommend** control beside the bookmark. The dialog shows the title, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
+Open the movie or series page and press the paper-plane **Recommend** control beside the bookmark. The dialog shows the title, two pennants to say how much — **Like** (a thumbs up, preselected) or **Love** (a heart on rose) — exactly as your friends will see it, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
 
 Recommending the same title again replaces your earlier recommendation, note included, for everyone.
 
@@ -55,11 +55,15 @@ Turning one on shares from then on, not what you watched or tracked before. Turn
 | **Incoming** (default) | What your friends did. The tab's count is this number. A row from a friend you have since removed reads *a former friend* — the activity is kept, the name is not. |
 | **Yours** | What you did, marked **You**. |
 
-Each row shows the title, the statement, a recommendation's note, and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist** — plus, on your own rows, **Delete recommendation** / **Delete watched activity** / **Delete tracking activity**, which withdraws it: it leaves every relay and your friends' feeds, and your row goes. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched and tracking messages need v0.4.0 or later the same way. See [Social Protocol](Social-Protocol).
+Each row shows the title, the statement, a recommendation's note, its pennant flying from the row's right edge (a thumbs up for Like, a heart for Love), and a quiet state marker — **On watchlist**, **In library**, or what is happening to it (**Planning**, **Downloading**, **Needs review**). The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1 or **Download all** from the chevron), **Track release**, **In library**, **Add to watchlist** — plus, on your own rows, **Delete recommendation** / **Delete watched activity** / **Delete tracking activity**, which withdraws it: it leaves every relay and your friends' feeds, and your row goes. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched and tracking messages need v0.4.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your feed too, even if you were offline at the time.
 
-A title added from the Feed keeps who it came from: the watchlist row carries a quiet *from <name>* marker, and a recommendation's note travels with it.
+A title added from the Feed keeps who it came from: the watchlist row flies the friend's pennant, and a recommendation's note travels with it.
+
+## Where a recommendation shows
+
+Wherever a recommended title appears, a **pennant** flies from the right edge naming who recommended it and how much: the friend's name with a thumbs up for Like, or with a heart on rose for Love, and **You** for your own. Several friends stack on the same edge, Love above Like; past two names the pennant counts (*Nick +2*). The pennant appears on Feed rows (without the name — the row already says who), watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A recommendation from someone no longer on your Friends list shows no pennant.
 
 ## Relay status
 

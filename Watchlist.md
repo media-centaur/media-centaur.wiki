@@ -14,7 +14,7 @@ A saved title keeps its name, year, poster, and synopsis from the moment you sav
 
 ## The Watchlist tab
 
-Each row shows the poster, title, and synopsis — with a quiet *from <name>* marker when the title came from a friend's recommendation, and a state marker when something is happening to it (**Planning**, **Downloading**, **Needs review**, or **In library**). The whole row is the control: click it to open the title.
+Each row shows the poster, title, and synopsis — with a friend's pennant flying from the right edge when they recommended it (see [Social](Social#where-a-recommendation-shows)), and a state marker when something is happening to it (**Planning**, **Downloading**, **Needs review**, or **In library**). The whole row is the control: click it to open the title.
 
 ## Opening a title
 
