@@ -49,8 +49,8 @@ When you pick a title in media mode, the plan opens in a modal:
 - **✕** on a release row removes it: the release is excluded from the whole plan and the planner re-solves without it. Don't want the all-in-one pack at all? Remove it and the next search drills down to season packs instead.
 - **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
 - **Track only** (on a show's episode picker) follows the show's future episodes through release tracking without downloading anything now. A movie's confirmation carries the same offer as **Track release**, but only while the movie isn't out yet — once it's released there's no future release to wait for.
-- **Approve plan** sends every assigned release to your download client as one tracked download (a *pursuit*). The footer beside it shows what you're approving: coverage, release count, total size.
-- **Discard** (on a ready plan) drops the proposal — nothing was grabbed. While the search is still running the footer offers **Stop searching** instead: one press, no confirmation.
+- **Approve plan** sends every assigned release to your download client as one tracked download (a *pursuit*). The footer beside it shows what you're approving: coverage, release count, total size. Approving closes the plan and puts you back on **Activity**, where the download appears as an in-flight row — it proceeds on its own, and the row is there to click into when you want the detail.
+- **Discard** (on a ready plan) drops the proposal — nothing was grabbed. It asks twice: the first press arms the button and relabels it *Click again to discard*, and anything else you touch cancels that. While the search is still running the footer offers **Stop searching** instead: one press, no confirmation.
 
 Two handoffs connect plans to [Release Tracking](Release-Tracking):
 
