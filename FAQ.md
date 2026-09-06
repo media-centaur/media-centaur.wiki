@@ -70,7 +70,11 @@ The page is always in the sidebar. Without Prowlarr it's a release forecast — 
 
 ## Why does a plan's swap picker sometimes start empty?
 
-Plan searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
+A TV plan's searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. A movie plan doesn't stop early — both of its searches always run — so its picker is full as soon as the plan is ready. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
+
+## Why is the movie it grabbed labelled with a different year than the film?
+
+Release groups tag a film with whichever year their source carried, so the same film circulates as both 2020 and 2021. We search the title with its year and again without it, then take the best release across both, matching on the title and allowing a year either side. Searching only with the year would hide every copy the groups labelled differently — which is usually where the 4K releases are.
 
 ## Why does the board say a show is only available in lower quality?
 
