@@ -70,11 +70,19 @@ The page is always in the sidebar. Without Prowlarr it's a release forecast — 
 
 ## Why does a plan's swap picker sometimes start empty?
 
-A TV plan's searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. A movie plan doesn't stop early — both of its searches always run — so its picker is full as soon as the plan is ready. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
+A TV plan's searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. A movie plan doesn't stop early — all of its searches always run (the title with its year and without, plus the original-language title when the film is listed under a different one) — so its picker is full as soon as the plan is ready. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
 
 ## Why is the movie it grabbed labelled with a different year than the film?
 
-Release groups tag a film with whichever year their source carried, so the same film circulates as both 2020 and 2021. We search the title with its year and again without it, then take the best release across both, matching on the title and allowing a year either side. Searching only with the year would hide every copy the groups labelled differently — which is usually where the 4K releases are.
+Release groups tag a film with whichever year their source carried, so the same film circulates as both 2020 and 2021. We search the title with its year and again without it, then take the best release across both. Searching only with the year would hide every copy the groups labelled differently — which is usually where the 4K releases are. The year is only weighed when a release carries no id to identify it by — see below.
+
+## How does Media Centaur know a release really is the title I asked for?
+
+Indexers state which film or show each release belongs to — an IMDb or TVDB id — and where a release carries one that settles it. A release with the right id counts even when its name is mangled or prefixed with a tracker's address, and a release carrying another title's id is turned down however right its name looks.
+
+Releases that carry no id — most of what public torrent indexers return — are matched on the name: the title as TMDB lists it, or the film's original-language title, with accents folded to plain letters and, for a movie, a year either side allowed. A TV release also has to name the season and episode you asked for; an id identifies the series, not the episode.
+
+When the match gets one wrong, the gap banner's **Show them anyway** lists every rejected release with the reason, and choosing one assigns it to the plan.
 
 ## Why does the board say a show is only available in lower quality?
 
