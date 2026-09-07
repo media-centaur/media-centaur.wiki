@@ -15,11 +15,15 @@ Open the listed URL and Media Centaur will redirect you to a guided **Setup Tour
 7. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
 8. **Summary** — review every component with status glyphs (✓ / ! / ✗ / —) and an Edit link back to anything that still needs work.
 
-Each configuration step shows three short blocks at the top — **What this is**, **Why it matters**, and **What you'll need** — followed by a prominent color-coded callout indicating whether the step is currently configured (green), partially configured (amber), broken (red), or not yet configured (grey). Inputs and the **Test connection** button live below.
+Each configuration step names what it is, states its current status, and lists **What you'll need**. Inputs and the **Test connection** button live below.
 
 Binary steps (mpv, ffprobe) auto-detect the executable across `/usr/bin`, `/usr/local/bin`, `/opt/homebrew/bin`, `/snap/bin`, and `~/.local/bin` — pick one of the detected paths or type your own.
 
-Click **Finish** on the summary screen (or **Skip** at any time) and the tour stays out of the way on subsequent launches. You can re-run it anytime from **Settings → Overview → Run setup tour**. If you finish or skip with required pieces still broken, Settings → Overview shows a dismissible red banner so the situation doesn't quietly persist.
+Media directories and TMDB are required: **Next** stays disabled on those two steps until they're satisfied, and neither offers a per-step **Skip**. The optional steps do.
+
+**Skip the tour**, in the header, jumps straight to the summary from wherever you are — use it if you don't have a media path or a TMDB key to hand yet. The summary lists what's still incomplete, with an **Edit** link per item, and **Finish** works from there regardless. Nothing is lost: everything the tour sets can be set later in Settings.
+
+Click **Finish** and the tour stays out of the way on subsequent launches. You can re-run it anytime from **Settings → Overview → Run setup tour**. If you finish with required pieces still broken, Settings → Overview shows a dismissible red banner so the situation doesn't quietly persist.
 
 The rest of this page covers each piece in more detail — useful if you want to skip the tour or reconfigure something later.
 

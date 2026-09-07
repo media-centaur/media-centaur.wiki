@@ -10,7 +10,7 @@ Media Centaur uses [The Movie Database](https://www.themoviedb.org/) for all its
 2. Go to **Settings → API** at [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api).
 3. Click **Request an API Key** and pick **Developer**.
 4. Fill in the short form. "Type of use" can be *Personal* / *Media centre for personal use*. "Application URL" can be any URL you control (or even `http://localhost`) — TMDB approves most requests instantly.
-5. Copy the **API Read Access Token** (v4 auth) or the shorter v3 key. Media Centaur accepts the v3 key.
+5. Copy either the **API Read Access Token** (v4 auth) or the shorter v3 key — Media Centaur accepts both.
 
 ## Add it to Media Centaur
 

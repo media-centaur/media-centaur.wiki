@@ -168,7 +168,11 @@ Drill into the tile for the live details — current version, when it last check
 
 ## What the subsystem tiles show
 
-Most tiles stay calm and only colour when something needs attention — but you can drill into any of them for a live readout of what that part of Media Centaur is doing:
+Most tiles stay calm and only colour when something needs attention — but you can drill into any of them for a live readout of what that part of Media Centaur is doing.
+
+A tile reads one of three ways. **Green** means the subsystem is set up and nothing has gone wrong. **Amber or red** means something has. **Grey — "Not configured"** means the subsystem can't do anything yet because a prerequisite is missing: File watching and Media import need a media directory, Metadata needs a TMDB key, Downloads needs Prowlarr or a download client, Social needs a relay. Drill in and the tile names the one setting that starts it. On a fresh install most tiles are grey, which is the honest reading — green would say everything is fine when in fact nothing is running yet.
+
+Per-tile detail:
 
 - **Playback** — what's playing now with progress, or, when idle, what you've recently watched plus lifetime totals (hours watched, titles completed, day streak).
 - **Downloads** — whether your download client and Prowlarr indexers are reachable, plus throughput totals (acquired, success rate, and how many are active — which links through to the Incoming page).
