@@ -19,6 +19,8 @@ Tracked titles with a dated release fill the **Coming up** tab on the [Incoming]
 
 Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — do not appear here. Coming up is the schedule, and they have nothing to schedule. They are on your [Watchlist](Watchlist), or in your [Library](Browsing-Your-Library), with their tracking mode on the row.
 
+A release that has already come out stays on Coming up for a week after its date — long enough to see it land or be grabbed. Older than that and still missing, it is a gap in your library rather than something coming up: it leaves the shelf, and the title's library detail lists the missing episode. A download that is actually running stays until it finishes, whatever the date.
+
 The status pills:
 
 | Pill | Meaning |
