@@ -19,7 +19,7 @@ Tracked titles with a dated release fill the **Coming up** tab on the [Incoming]
 
 Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — do not appear here. Coming up is the schedule, and they have nothing to schedule. They are on your [Watchlist](Watchlist), or in your [Library](Browsing-Your-Library), with their tracking mode on the row.
 
-A release that has already come out stays on Coming up for a week after its date — long enough to see it land or be grabbed. Older than that and still missing, it is a gap in your library rather than something coming up: it leaves the shelf, and the title's library detail lists the missing episode. A download that is actually running stays until it finishes, whatever the date.
+A release that has already come out and is still missing stays on Coming up for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: an owned series is tracked, and in Global or Grab mode every episode it is missing is wanted. If you do not want those searched for, open the row and set the title's tracking mode to Watch or Off; the row leaves the shelf when the searching stops. A release that landed stays for a week as a **Landed** row, then it is the History tab's.
 
 The status pills:
 
