@@ -98,7 +98,7 @@ In short, a "complete" first-run pack won't make the show look finished while a 
 
 ## Why did a button change its label instead of doing what it says?
 
-Actions that cannot be undone — Dismiss all on Reconcile, Dismiss on Review, Reset all in Settings › Controls, removing a Watch History row, Stop tracking, Cancel pursuit — ask twice in place. The first press arms the button and changes its label to say so; the second press fires. Clicking or moving anywhere else stands it down. There is no separate confirmation dialog.
+Actions that cannot be undone — Dismiss all on Reconcile, Dismiss on Review, Reset all in Settings › Controls, removing a Watch History row, Cancel pursuit — ask twice in place. The first press arms the button and changes its label to say so; the second press fires. Clicking or moving anywhere else stands it down. There is no separate confirmation dialog.
 
 ## Why does Continue Watching still show a movie when its drive is unplugged?
 
