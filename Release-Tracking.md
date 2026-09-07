@@ -4,12 +4,12 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## What gets tracked, and why it stops
 
-A title is tracked while there is a reason to track it. There are two, and they behave differently:
+A title is tracked because you set it to **Follow** or higher, and for no other reason. Adding a series to your library does not start following it; neither does downloading one. See [Tracking](Watchlist#tracking) for the settings and what each does.
 
-- **You own it.** New TV seasons for any series in your library, and upcoming movies linked to a movie series you own, are followed automatically. This is Media Centaur's default, so it goes away when the reason does: delete the series from your library and tracking stops.
-- **You armed it.** Setting a tracking mode from the [Watchlist](Watchlist#tracking-modes) is your decision, so it outlives the library. Delete an armed series and it keeps its place on your watchlist and the mode you set; new seasons still arrive. Take it off the watchlist to stop it.
+That cuts both ways:
 
-Turning a title's tracking **Off** is remembered whatever else happens to it — deleting it, re-acquiring it, taking it off the watchlist and putting it back. Nothing but you turns it back on.
+- **Deleting a series from your library does not stop tracking it.** Your setting is yours, and losing the files says nothing about whether you still want new episodes.
+- **Setting a title to Off stops it, and deletes it.** The title leaves your list and Media Centaur stops keeping its release calendar. There is no "off but remembered" state, because nothing can turn tracking back on except you.
 
 **Release dates** are as TMDB knows them — which sometimes shift; tracking updates automatically.
 
@@ -17,9 +17,9 @@ Turning a title's tracking **Off** is remembered whatever else happens to it —
 
 Tracked titles with a dated release fill the **Coming up** tab on the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group). One row per title, nearest first, carrying its next release: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6) and a status pill. A whole season dropping on one day collapses into one "all N episodes at once" row. Past the first six titles the list caps — **Show all N** grows it in place.
 
-Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — do not appear here. Coming up is the schedule, and they have nothing to schedule. They are on your [Watchlist](Watchlist), or in your [Library](Browsing-Your-Library), with their tracking mode on the row.
+Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — do not appear here. Coming up is the schedule, and they have nothing to schedule. They are on your [Watchlist](Watchlist), or in your [Library](Browsing-Your-Library), with their tracking level on the row.
 
-A release that has already come out and is still missing stays on Coming up for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: an owned series is tracked, and in Global or Grab mode every episode it is missing is wanted. If you do not want those searched for, open the row and set the title's tracking mode to Watch or Off; the row leaves the shelf when the searching stops. A release that landed stays for a week as a **Landed** row, then it is the History tab's.
+A release that has already come out and is still missing stays on Coming up for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a followed series in Default or Grab wants every episode it is missing. If you do not want those searched for, open the row and set the title's tracking to Follow or Off; the row leaves the shelf when the searching stops. A release that landed stays for a week as a **Landed** row, then it is the History tab's.
 
 The status pills:
 
@@ -45,9 +45,9 @@ Tracking is enabled by default. Adjust how often Media Centaur refreshes from TM
 
 Tracking starts on its own for a series you own, or for a movie added to a movie series you own.
 
-To track anything else — an upcoming movie, a show you don't have — open it and set a tracking mode. That is the same act as putting it on your [Watchlist](Watchlist), and Media Centaur says so before you press it: your list and the titles it watches for are one record. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
+To track anything — a show you own, an upcoming movie, something a friend recommended — open it and set its tracking to **Follow** or higher. That is the same act as putting it on your [Watchlist](Watchlist): your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
 
-From a show's episode picker you can also take future episodes without downloading anything now — **Watch for releases**, which arms the show and adds it to your watchlist.
+From a show's episode picker you can also take future episodes without downloading anything now — **Watch for releases**, which sets the show to Follow and puts it on your list.
 
 To stop, set the title's mode to **Off**. Its row stays on your watchlist, and the choice sticks — see above.
 
@@ -55,13 +55,13 @@ To stop, set the title's mode to **Off**. Its row stays on your watchlist, and t
 
 When Prowlarr + a download client are configured and tested green, release tracking can download new episodes and movies for you. As tracked releases air, Media Centaur batches what's newly available into a **download plan** — the same plan you'd get from a manual search (see [Searching & Downloading](Searching-and-Downloading)) — so a whole season dropping at once is consolidated into a season pack instead of ten separate downloads.
 
-What happens to that plan depends on the title's [tracking mode](Watchlist#tracking-modes). A title left on **Default** follows the global setting at **Settings → Acquisition → Auto-acquisition defaults**, and changes when you change it:
+What happens to that plan depends on the title's [tracking setting](Watchlist#tracking). A title left on **Default** follows the global setting at **Settings → Acquisition → Auto-acquisition defaults**, and changes when you change it:
 
 - **Auto-grab all releases** (default) — the plan is approved and grabbed automatically. Every grab shows up on the Incoming page with full provenance, so you can always see what was decided and why.
 - **Ask first** — the plan parks as a ready draft on the Incoming page; you review and approve (or steer, or discard) it yourself. Parked drafts never expire.
 - **Off (notify only)** — tracking is informational; nothing is planned or grabbed. Searching from the Incoming page still works.
 
-A title set to **Watch**, **Ask** or **Grab** uses that instead, and is unaffected by later changes to the global setting.
+A title set to **Follow**, **Ask** or **Grab** uses that instead, and is unaffected by later changes to the global setting.
 
 Quality is governed by the same settings: a **minimum** and **maximum** quality, plus **4K patience** — how long to hold out for a 4K release before settling for 1080p. A title can also carry its own acceptance below the global minimum: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from Coming up and press **Reset** on the acceptance row under *Automation*.
 
@@ -73,7 +73,7 @@ An episode that has aired but isn't on your indexers yet stays wanted — releas
 
 - **The tracking control** sets a single title's mode without leaving the page (it says nothing will download while Prowlarr isn't configured, since there is nothing to grab).
 - **Cancelling** a tracking-born download (in Incoming's In flight section) tells release tracking to stop wanting those episodes — they won't be re-grabbed on the next pass. (You can still get them later via a manual search.)
-- **Dropping a title to Watch or Off** stops still-searching downloads for it on the next sweep; anything actively downloading is left for you to cancel in In flight.
+- **Dropping a title to Follow or Off** stops still-searching downloads for it on the next sweep; anything actively downloading is left for you to cancel in In flight.
 
 If Prowlarr is not configured (or its connection test hasn't passed), tracking is informational only — no plans, no grabs, nothing lost: wants accumulate and the first healthy pass plans the backlog.
 
@@ -85,7 +85,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 
 ## Related
 
-- **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking modes.
+- **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking.
 - **[Searching & Downloading](Searching-and-Downloading)** — plans, pursuits, and the rest of the Incoming page.
 - **[Prowlarr Integration](Prowlarr-Integration)** — required for automatic downloads.
 - **[Settings Reference](Settings-Reference)** — refresh interval, auto-acquisition defaults.

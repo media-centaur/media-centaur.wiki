@@ -8,9 +8,11 @@ Discovery is an early preview and may still change shape, so its sidebar entry i
 
 ## Saving a title
 
-- **From a search** — every result row in [media search](Searching-and-Downloading#the-search-box) carries a bookmark. Click it to save the title; the bookmark fills. Click it again to remove. Rows for titles your library already has carry a quiet **In library** marker.
+- **From a search** — every result row in [media search](Searching-and-Downloading#the-search-box) carries a bookmark. Click it to save the title at **List**; the bookmark fills. Click it again to remove. Rows for titles your library already has carry a quiet **In library** marker.
 - **From a title's page** — movie and TV series pages have the same bookmark in the row of controls next to Cast and Manage.
-- **From Recommendations or a Friends card** — **Add to watchlist** on a friend's title saves it, and the row keeps who it came from.
+- **From Recommendations or a Friends card** — open a friend's title and set **List** (or higher); the row keeps who it came from.
+
+The bookmark works the bottom of the ladder only: it saves a title at **List** and removes one that is still at **List**. Once you have set a title to **Follow** or above, the bookmark reads as a marker and the Tracking control below is where you change it — a single click should not delete a release calendar you asked for.
 
 A saved title keeps its name, year, poster and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 
@@ -18,28 +20,30 @@ Titles you already own can stay on the list — owning something is not the same
 
 ## The Watchlist tab
 
-Each row shows the poster, title and synopsis — with a friend's pennant flying from the right edge when they recommended it (see [Social](Social#where-a-recommendation-shows)), and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), the tracking mode when the title is tracked, and the next release date when it has one. The whole row is the control: click it to open the title.
+Each row shows the poster, title and synopsis — with a friend's pennant flying from the right edge when they recommended it (see [Social](Social#where-a-recommendation-shows)), and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), the tracking level when the title is being followed, and the next release date when it has one. The whole row is the control: click it to open the title.
 
-Rows show the mode; they never set it. Every verb lives in the title view.
+Rows show the level; they never set it. Every verb lives in the title view.
 
-## Tracking modes
+## Tracking
 
-Open a row and the **Tracking** control decides what Media Centaur does about the title. Choosing anything above **Off** starts tracking it, and puts it on your watchlist if it isn't there yet — the control says so before you press it.
+Open a title and the **Tracking** control decides what Media Centaur does about it. There is one control and one setting — saving a title and following its releases are the same decision at different strengths.
 
-| Mode | What happens |
+| Setting | What happens |
 |---|---|
-| **Off** | Nothing. The title stays on your list; no release calendar is kept and nothing is grabbed |
-| **Watch** | New releases appear under **Coming up**; nothing is downloaded |
+| **Off** | Nothing. The title is not on your list at all |
+| **List** | On your list. No release calendar is kept and nothing is grabbed |
+| **Follow** | New releases appear under **Coming up**; nothing is downloaded |
 | **Ask** | A release drops and a draft plan parks on [Downloads](Searching-and-Downloading#download-plans) for you to approve |
 | **Grab** | A release drops and it is downloaded |
 | **Default** | Follows the global setting at **Settings → Acquisition → Auto-acquisition defaults**, and changes when you change it |
 
-Two rules are worth knowing:
+Three things are worth knowing:
 
-- **Arming never inherits your global default.** A watchlist entry you arm starts at **Watch**. Putting something on a list should not start a download. A series Media Centaur picks up on its own, because you own it, starts at **Default**.
-- **Off is remembered.** Turn tracking off for a title and it stays off — through deleting it from your library, re-acquiring it later, or taking it off the watchlist and putting it back. Nothing but you turns it back on.
+- **Off deletes.** Setting a title to Off removes it from your list along with the release calendar Media Centaur was keeping for it. There is no "off but remembered" state, because nothing can turn tracking on again except you.
+- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one. The only things that put a title on this ladder are this control, *Download all and track* in the download menu, *Also grab future episodes* in the episode picker, and *Track these* on a plan's missing units — each of which says so.
+- **Deleting a series from your library does not change its setting.** Losing the files says nothing about whether you still want new episodes. Set it to Off when you are done with it.
 
-With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have nothing to act on; the modes still record what you want, and the first healthy pass plans the backlog.
+With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have nothing to act on; the setting still records what you want, and the first healthy pass plans the backlog.
 
 ## Opening a title
 
@@ -55,11 +59,16 @@ The primary action matches the title's state:
 | **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
 | **Needs review** | A download plan for the title is waiting on you | Takes you to [Downloads](Searching-and-Downloading#download-plans) to approve or discard it |
 
-A title that isn't out yet, or has no indexer to search, offers no primary action — set a tracking mode instead and it arrives on its own.
+A title that isn't out yet, or has no indexer to search, offers no primary action — set its tracking to **Follow** or higher instead and it arrives on its own.
 
-For a series, **Download** means season 1. The chevron next to it offers **Download all** — every aired episode not already in your library — which also starts tracking the show, so new episodes arrive on their own.
+For a series, **Download** means season 1. The chevron next to it offers two more:
 
-**Add to watchlist** is the secondary action; once saved it reads **On watchlist** and a quiet **Remove from watchlist** appears. Removing a title is unrelated to its tracking mode: it deletes the list entry, and stops tracking only if nothing else was keeping it — see [Release Tracking](Release-Tracking#what-gets-tracked-and-why-it-stops). Recommending a title to your friends happens on its page in the Library — see [Social](Social#recommending-a-title).
+| Entry | What it does |
+|---|---|
+| **Download all** | Every aired episode not already in your library. Nothing else — it says nothing about episodes still to come |
+| **Download all and track** | The same download, and sets the show to **Follow**, so new episodes arrive on their own |
+
+Adding and removing from your list are settings on the Tracking control now, not separate buttons — **List** puts a title on your list, **Off** takes it off and stops anything Media Centaur was doing about it. Recommending a title to your friends happens on its page in the Library — see [Social](Social#recommending-a-title).
 
 ## What happens after Download
 
