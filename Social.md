@@ -74,9 +74,9 @@ A friend deleting their activity removes it from your Recommendations and from t
 
 Below the cards: **Add friend** takes a friend's npub and the name you want to see them under. The name is local — only you see it.
 
-## Where a recommendation shows
+## Where a friend's activity shows
 
-Wherever a recommended title appears, a **pennant** flies from the right edge naming who recommended it and how much: the friend's name with a thumbs up for Like, or with a heart on rose for Love, and **You** for your own. Several friends stack on the same edge, Love above Like; past two names the pennant counts (*Nick +2*). The pennant appears on Recommendations rows, watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A recommendation from someone no longer on your Friends list shows no pennant.
+Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a thumbs up for Like or a heart on rose for Love, an eye when they watched it, a bell when they are tracking it. **You** appears on your own recommendations only — your own watching and tracking never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*). The pennant appears on Recommendations rows, watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. Nothing else in the app says who did what — a friend's note is the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
 
 ## Relay status
 

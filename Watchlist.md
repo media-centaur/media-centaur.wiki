@@ -20,7 +20,7 @@ Titles you already own can stay on the list — owning something is not the same
 
 ## The Watchlist tab
 
-Each row shows the poster, title and synopsis — with a friend's pennant flying from the right edge when they recommended it (see [Social](Social#where-a-recommendation-shows)), and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), the tracking level when the title is being followed, and the next release date when it has one. The whole row is the control: click it to open the title.
+Each row shows the poster, title and synopsis — with a pennant flying from the right edge for each thing a friend did with it: recommended, watched, tracking (see [Social](Social#where-a-friends-activity-shows)) — and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), the tracking level when the title is being followed, and the next release date when it has one. The whole row is the control: click it to open the title.
 
 Rows show the level; they never set it. Every verb lives in the title view.
 
@@ -35,7 +35,7 @@ Open a title and the **Tracking** control decides what Media Centaur does about 
 | **Follow** | New releases appear under **Coming up**; nothing is downloaded |
 | **Ask** | A release drops and a draft plan parks on [Downloads](Searching-and-Downloading#download-plans) for you to approve |
 | **Grab** | A release drops and it is downloaded |
-| **Default** | Follows the global setting at **Settings → Acquisition → Auto-acquisition defaults**, and changes when you change it |
+| **Default** | Follows the global setting at **Settings → Acquisition → Auto-acquisition defaults**, and changes when you change it. The segment names what that is right now — *Default · Grab* |
 
 Three things are worth knowing:
 
@@ -47,7 +47,7 @@ With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have n
 
 ## Opening a title
 
-A row opens a detail view with the title's backdrop and logo, synopsis, director, rating, genres and top cast — the same facts a title in your library shows — and, for a title opened from Recommendations or a Friends card, who did what and a recommendation's note. Below that: the next release, the tracking control, and recent activity.
+A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts: the tracking control, and beneath it — once the title is followed — the next release, the release list, and recent activity. The control stays where it is when you change it; what it produces appears below.
 
 Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same release timeline and tracking control there.
 
