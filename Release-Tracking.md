@@ -28,6 +28,7 @@ The status pills:
 | **Landed** | You already have it |
 | **In pursuit** | Released and being grabbed now — click the pill to jump to the live download lower on the page |
 | **Will grab** | A future release that will be grabbed automatically the moment it appears — shown only when a grab will genuinely fire |
+| **Searching** | A release whose date has passed that you still don't have — indexers are being re-checked for it now |
 | **Tracked** | Dated, but won't auto-grab (auto-grab is off for it, or Prowlarr isn't configured) |
 | **In theaters** | A movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one |
 
@@ -43,13 +44,13 @@ Tracking is enabled by default. Adjust how often Media Centaur refreshes from TM
 
 ## Starting and stopping
 
-Tracking starts on its own for a series you own, or for a movie added to a movie series you own.
+Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
 To track anything — a show you own, an upcoming movie, something a friend recommended — open it and set its tracking to **Follow** or higher. That is the same act as putting it on your [Watchlist](Watchlist): your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
 
 From a show's episode picker you can also take future episodes without downloading anything now — **Watch for releases**, which sets the show to Follow and puts it on your list.
 
-To stop, set the title's mode to **Off**. Its row stays on your watchlist, and the choice sticks — see above.
+To stop, set the title to **Off**. That takes it off your list and deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
 ## Automatic downloads
 
@@ -80,7 +81,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 ## What it doesn't do
 
 - Release Tracking never notifies you by email, push, or SMS. Notifications are in-app only.
-- It doesn't add new titles to your library for you. On its own it only follows up on titles you already own — own the first film of a series and Media Centaur starts tracking its announced sequel; own nothing from the series and nothing is tracked until you arm it yourself.
+- It doesn't add new titles to your library for you, and it doesn't pick titles to track. It follows up only on the titles you set to **Follow** or higher yourself — including the announced sequel to a film series, once you have set that series to follow.
 - It doesn't grab anything without Prowlarr configured. With no Prowlarr, Release Tracking is informational only.
 
 ## Related

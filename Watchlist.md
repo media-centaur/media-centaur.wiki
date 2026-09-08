@@ -40,7 +40,7 @@ Open a title and the **Tracking** control decides what Media Centaur does about 
 Three things are worth knowing:
 
 - **Off deletes.** Setting a title to Off removes it from your list along with the release calendar Media Centaur was keeping for it. There is no "off but remembered" state, because nothing can turn tracking on again except you.
-- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one. The only things that put a title on this ladder are this control, *Download all and track* in the download menu, *Also grab future episodes* in the episode picker, and *Track these* on a plan's missing units — each of which says so.
+- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one. The only things that put a title on this ladder are this control, *Download all and track* in the download menu, *Also grab future episodes* and *Watch for releases* in the episode picker, and *Track these* on a plan's missing units — each of which says so.
 - **Deleting a series from your library does not change its setting.** Losing the files says nothing about whether you still want new episodes. Set it to Off when you are done with it.
 
 With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have nothing to act on; the setting still records what you want, and the first healthy pass plans the backlog.
