@@ -30,6 +30,7 @@ Open a title and the **Tracking** control decides what Media Centaur does about 
 
 | Setting | What happens |
 |---|---|
+| **Ignore** | Friends' recommendations of the title stay off the **Recommendations** tab. Not on your list; nothing is watched for |
 | **Off** | Nothing. The title is not on your list at all |
 | **List** | On your list. No release calendar is kept and nothing is grabbed |
 | **Follow** | New releases appear under **Coming up**; nothing is downloaded |

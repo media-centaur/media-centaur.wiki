@@ -52,6 +52,8 @@ Turning one on shares from then on, not what you watched or tracked before. Turn
 
 The whole row is the control: click it to open the title. The view carries the same actions as a [watchlist row's](Watchlist#opening-a-title) — **Download** (one click; for a series, season 1, **Download all**, or **Download all and track** from the chevron), **In library**, and the [tracking control](Watchlist#tracking), which is also how you put the title on your list. A title you list from here keeps who it came from: the watchlist row flies the friend's pennant, and the note travels with it.
 
+To drop a title from the tab, hover its row and click the **×** that appears just right of it, or set the tracking control to **Ignore** on its page. The row leaves and a toast offers **Undo** for a few seconds. An ignored title stays ignored whoever recommends it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings the row back.
+
 Your own recommendations, and what your friends watch and track, are not rows here — they are on the Friends tab.
 
 ## Friends
