@@ -8,7 +8,7 @@ Discovery is an early preview and may still change shape, so its sidebar entry i
 
 ## Saving a title
 
-- **From a search** — every result row in [media search](Searching-and-Downloading#the-search-box) carries a bookmark. Click it to save the title at **List**; the bookmark fills. Click it again to remove. Rows for titles your library already has carry a quiet **In library** marker.
+- **From a search** — click a result row in [media search](Searching-and-Downloading#the-search-box) to open the title, then set **Tracking** to **List**. A row already on your list says **On your list**; one your library has says **In library**.
 - **From a title's page** — movie and TV series pages have the same bookmark in the row of controls next to Cast and Manage.
 - **From Recommendations or a Friends card** — open a friend's title and set **List** (or higher); the row keeps who it came from.
 

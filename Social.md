@@ -29,7 +29,7 @@ Ask your friends to add your npub the same way, on the same relay. Nothing arriv
 
 ## Recommending a title
 
-Open the movie or series page and press the paper-plane **Recommend** control beside the bookmark. The dialog shows the title, two pennants to say how much — **Like** (a thumbs up, preselected) or **Love** (a heart on rose) — exactly as your friends will see it, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
+Open the movie or series and press **Recommend**. A title your library has opens the library detail page, where Recommend is the paper-plane beside the bookmark; a title it doesn't — from search results, the Recommendations tab, or your watchlist — opens the title view, where **Recommend** sits beside Download. Either way the dialog shows the title, two pennants to say how much — **Like** (a thumbs up, preselected) or **Love** (a heart on rose) — exactly as your friends will see it, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
 
 Recommending the same title again replaces your earlier recommendation, note included, for everyone.
 
