@@ -89,9 +89,13 @@ Coming back down to the list returns you to where you left off, not to the top.
 
 A plan board has three parts stacked top to bottom: the status line and verdict with their buttons, the episode grid, and the releases with the footer (Discard, Approve plan). **Up**/**Down** move between the parts; inside the grid the arrows move between episodes in every direction, and the line under the grid names the episode under the cursor and its best release. A movie plan has no grid. `Esc` / B closes the board from anywhere — while it is still searching, **Stop searching** in the footer is what stops it.
 
+### On the Discovery rows
+
+**Up**/**Down** walk the rows on the Recommendations and Watchlist tabs; **Enter** / A opens the title. On a Recommendations row, **Right** steps onto **Ignore** at the end of its first line — **Enter** / A ignores the title (the row leaves and a toast offers Undo), **Left** steps back to the row.
+
 ### In the Discovery title view
 
-Opening a row on the Watchlist or Recommendations tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, and the quiet Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all** and **Download all and track**, **Up** returns to the row. The Tracking control below the row is its own region: **Down** from the actions reaches it, and **Left**/**Right** move along Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
+Opening a row on the Watchlist or Recommendations tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, and the quiet Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all** and **Download all and track**, **Up** returns to the row. The Tracking control below the row is its own region: **Down** from the actions reaches it, and **Left**/**Right** move along Ignore · Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
 
 ## In mpv (during playback)
 
