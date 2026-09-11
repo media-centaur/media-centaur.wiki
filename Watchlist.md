@@ -41,7 +41,7 @@ Open a title and the **Tracking** control decides what Media Centaur does about 
 Three things are worth knowing:
 
 - **Off deletes.** Setting a title to Off removes it from your list along with the release calendar Media Centaur was keeping for it. There is no "off but remembered" state, because nothing can turn tracking on again except you.
-- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one. The only things that put a title on this ladder are this control, *Download all and track* in the download menu, *Also grab future episodes* and *Watch for releases* in the episode picker, and *Track these* on a plan's missing units — each of which says so.
+- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one — not from this view, not from the episode picker, not from a plan's missing episodes. The only thing that puts a title on this ladder is this control.
 - **Deleting a series from your library does not change its setting.** Losing the files says nothing about whether you still want new episodes. Set it to Off when you are done with it.
 
 With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have nothing to act on; the setting still records what you want, and the first healthy pass plans the backlog.
@@ -62,12 +62,7 @@ The primary action matches the title's state:
 
 A title that isn't out yet, or has no indexer to search, offers no primary action — set its tracking to **Follow** or higher instead and it arrives on its own.
 
-For a series, **Download** means season 1. The chevron next to it offers two more:
-
-| Entry | What it does |
-|---|---|
-| **Download all** | Every aired episode not already in your library. Nothing else — it says nothing about episodes still to come |
-| **Download all and track** | The same download, and sets the show to **Follow**, so new episodes arrive on their own |
+For a series, **Download** means season 1. The chevron next to it offers **Download all** — every aired episode not already in your library. Neither says anything about episodes still to come: new episodes are the Tracking control's business, and a download never changes it.
 
 Adding and removing from your list are settings on the Tracking control now, not separate buttons — **List** puts a title on your list, **Off** takes it off and stops anything Media Centaur was doing about it. Recommending a title to your friends happens on its page in the Library — see [Social](Social#recommending-a-title).
 

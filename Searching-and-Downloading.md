@@ -48,14 +48,10 @@ When you pick a title in media mode, the plan opens in a modal:
 - **Options** opens the swap picker: the release you currently have leads the list marked **Current**, alternatives the searches have already seen follow — pick one to swap and re-solve immediately. Because the search stops as soon as everything is covered, the picker can start sparse or empty — **Find more** runs that span's own searches on demand and fills it (already-fresh searches are reused, so it's cheap).
 - **✕** on a release row removes it: the release is excluded from the whole plan and the planner re-solves without it. Don't want the all-in-one pack at all? Remove it and the next search drills down to season packs instead.
 - **Overlap warnings.** Swapping one episode to its own release while a pack still covers that span means the pack would download those episodes anyway — duplicate data. The board flags this ("they'd download twice") with a one-click fix that removes the containing pack and re-solves, keeping your narrower choice.
-- **Watch for releases** (on a show's episode picker) follows the show's future episodes through [release tracking](Release-Tracking) without downloading anything now, and adds it to your [Watchlist](Watchlist). A movie's confirmation carries the same offer, but only while the movie isn't out yet — once it's released there's no future release to wait for.
 - **Approve plan** sends every assigned release to your download client as one tracked download (a *pursuit*). The footer beside it shows what you're approving: coverage, release count, total size. Approving closes the plan and puts you back on **Activity**, where the download appears as an in-flight row — it proceeds on its own, and the row is there to click into when you want the detail.
 - **Discard** (on a ready plan) drops the proposal — nothing was grabbed. It asks twice: the first press arms the button and relabels it *Click again to discard*, and anything else you touch cancels that. While the search is still running the footer offers **Stop searching** instead: one press, no confirmation.
 
-Two handoffs connect plans to [Release Tracking](Release-Tracking):
-
-- **Track these later** — when some episodes can't be found yet, one click hands the missing ones to release tracking, which keeps watching indexers and grabs them when they appear.
-- **Grab future episodes** — a toggle on the plan; when the download completes, the show is added to release tracking so future episodes arrive automatically.
+A plan is a download and nothing more: it never changes a title's tracking. Episodes it can't find stay missing until you **Search again** — unless the show is set to **Ask** or higher on your [Watchlist](Watchlist), in which case [release tracking](Release-Tracking) already wants every episode you're missing and keeps looking on its own.
 
 Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 

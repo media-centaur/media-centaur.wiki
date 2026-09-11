@@ -66,7 +66,7 @@ Hover an entry for its toolbar:
 | **Download** | The one-click download — the same as **Download** in the title view, season 1 for a series. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
 | **Ignore** | Removes every entry for the title, from every friend, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever recommends or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its entries back. |
 
-Click anywhere else on the entry to open the title view, which carries every other action — **Download all** and **Download all and track** for a series, the tracking control, and the friend's pennants.
+Click anywhere else on the entry to open the title view, which carries every other action — **Download all** for a series, the tracking control, and the friend's pennants.
 
 Past the newest fifty entries, **Show older** shows the next fifty.
 

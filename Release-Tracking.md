@@ -48,8 +48,6 @@ Nothing starts tracking on its own. Adding a series to your library, downloading
 
 To track anything — a show you own, an upcoming movie, something a friend recommended — open it and set its tracking to **Follow** or higher. That is the same act as putting it on your [Watchlist](Watchlist): your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
 
-From a show's episode picker you can also take future episodes without downloading anything now — **Watch for releases**, which sets the show to Follow and puts it on your list.
-
 To stop, set the title to **Off**. That takes it off your list and deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
 ## Automatic downloads
