@@ -8,11 +8,11 @@ Discovery is an early preview and may still change shape, so its sidebar entry i
 
 ## Saving a title
 
-- **From a search** — click a result row in [media search](Searching-and-Downloading#the-search-box) to open the title, then set **Tracking** to **List**. A row already on your list says **On your list**; one your library has says **In library**.
-- **From a title's page** — movie and TV series pages have the same bookmark in the row of controls next to Cast and Manage.
-- **From Recommendations or a Friends card** — open a friend's title and set **List** (or higher); the row keeps who it came from.
+Open the title and press **Add to watchlist**. That is the only thing a title not on your list offers — the tracking controls appear once it is on the list, so listing a title and following its releases are two acts, in that order.
 
-The bookmark works the bottom of the ladder only: it saves a title at **List** and removes one that is still at **List**. Once you have set a title to **Follow** or above, the bookmark reads as a marker and the Tracking control below is where you change it — a single click should not delete a release calendar you asked for.
+- **From a search** — click a result row in [media search](Searching-and-Downloading#the-search-box) to open the title. A row already on your list says **On your list**; one your library has says **In library**.
+- **From a title's page in the library** — the same button sits in the tracking block below the details.
+- **From the Feed or a Friends card** — open a friend's title; the row keeps who it came from. The Feed entry's own **List** does the same in one click.
 
 A saved title keeps its name, year, poster and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 
@@ -26,7 +26,7 @@ Rows show the level; they never set it. Every verb lives in the title view.
 
 ## Tracking
 
-Open a title and the **Tracking** control decides what Media Centaur does about it. There is one control and one setting — saving a title and following its releases are the same decision at different strengths.
+Once a title is on your list, its view shows the tracking controls in place of **Add to watchlist**. They decide what Media Centaur does about it. There is one control and one setting — saving a title and following its releases are the same decision at different strengths — and **Off** takes the title off your list and brings **Add to watchlist** back.
 
 | Setting | What happens |
 |---|---|
@@ -41,7 +41,7 @@ Open a title and the **Tracking** control decides what Media Centaur does about 
 Three things are worth knowing:
 
 - **Off deletes.** Setting a title to Off removes it from your list along with the release calendar Media Centaur was keeping for it. There is no "off but remembered" state, because nothing can turn tracking on again except you.
-- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one — not from this view, not from the episode picker, not from a plan's missing episodes. The only thing that puts a title on this ladder is this control.
+- **Nothing sets this but you.** Adding a series to your library does not start following it, and neither does downloading one — not from this view, not from the episode picker, not from a plan's missing episodes. The only thing that raises a title above List is this control, and it only appears once the title is on your list.
 - **Deleting a series from your library does not change its setting.** Losing the files says nothing about whether you still want new episodes. Set it to Off when you are done with it.
 
 With no [Prowlarr](Prowlarr-Integration) configured, **Ask** and **Grab** have nothing to act on; the setting still records what you want, and the first healthy pass plans the backlog.
