@@ -244,6 +244,31 @@ stayed on "Downloaded — still importing". As of the current release this is
 fixed for new grabs. A pursuit left stuck from before can simply be
 cancelled — the downloaded file is already safely in your library.
 
+## A download landed in Review instead of my library
+
+Media Centaur checks that a finished download is actually the title it was
+asked for. When a release names a different film or show — by IMDb/TMDB id, or
+by a release year that cannot be the tracked title's — the file waits in
+**Review** rather than being filed under the wrong entry.
+
+Two different works can share a title exactly. Before this check, a search for
+a tracked film could match a same-named film from another year, download it,
+and file it — leaving the tracked title still missing and the same release
+grabbed again on the next search.
+
+Open **Review**, confirm what the file actually is, and match it by hand. If it
+is genuinely the title you wanted, matching it there files it normally.
+
+## A tracked title downloads the same release over and over
+
+Fixed as of v1.22.1. A release already downloaded for a title you are still
+waiting on is not downloaded again — previously only a *failed* download was
+remembered, so one that finished without delivering the title could be picked
+again on every search.
+
+If you have duplicate copies from before the fix, delete the extras from the
+title's entry; the first copy is the one to keep.
+
 ## A season pack completed but the show is still missing later episodes
 
 Shows that air in multiple runs (cours) are numbered as one season by TMDB, but
