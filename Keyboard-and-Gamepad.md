@@ -91,11 +91,11 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### On the Discovery rows
 
-**Up**/**Down** walk the rows on the Recommendations and Watchlist tabs; **Enter** / A opens the title. On a Recommendations row, **Right** steps onto **Ignore** at the end of its first line — **Enter** / A ignores the title (the row leaves and a toast offers Undo), **Left** steps back to the row.
+**Up**/**Down** walk the rows on the Watchlist tab; **Enter** / A opens the title. The Feed's entries are mouse-only for now.
 
 ### In the Discovery title view
 
-Opening a row on the Watchlist or Recommendations tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Recommend, and the quiet Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Left**/**Right** move along Ignore · Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
+Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Left**/**Right** move along Ignore · Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
 
 ## In mpv (during playback)
 

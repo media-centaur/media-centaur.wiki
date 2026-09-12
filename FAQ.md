@@ -108,7 +108,7 @@ The Library page works the other way: it only shows titles whose files are curre
 
 ## Who can see my activity?
 
-Anyone who can read the relays you publish to. A recommendation — and, if you turn those on, a watched or tracking message — is a signed message pushed to the relays configured under **Settings → Social**; whoever can read a relay can read what you put on it. On a relay with a pubkey allowlist that is your group and nobody else. On a public relay it is everyone. Nothing leaves your machine until you add a relay, and nothing is sent to any server we operate — there isn't one. See [Social](Social).
+Anyone who can read the relays you publish to. A review — and, if you turn those on, a watched or listing message — is a signed message pushed to the relays configured under **Settings → Social**; whoever can read a relay can read what you put on it. On a relay with a pubkey allowlist that is your group and nobody else. On a public relay it is everyone. Nothing leaves your machine until you add a relay, and nothing is sent to any server we operate — there isn't one. See [Social](Social).
 
 ## Does Media Centaur modify my files?
 

@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside **Recommendations** (what your friends recommend) and **Friends** (who you follow, and what they watch and track) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking).
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** (what your friends review and want to watch) and **Friends** (who you follow, and what they watch and list) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking).
 
 You put titles on the list and you take them off; nothing else does. Adding one costs nothing — no search, no download, no release calendar. Arming is a second, deliberate act.
 
@@ -32,7 +32,7 @@ Once a title is on your list, its view shows the tracking controls below the det
 
 | Setting | What happens |
 |---|---|
-| **Ignore** | Friends' recommendations of the title stay off the **Recommendations** tab. Not on your list; nothing is watched for |
+| **Ignore** | Friends' reviews and listings of the title stay off the **Feed**. Not on your list; nothing is watched for |
 | **Off** | Nothing. The title is not on your list at all |
 | **List** | On your list. No release calendar is kept and nothing is grabbed |
 | **Follow** | New releases appear under **Coming up**; nothing is downloaded |
@@ -66,7 +66,7 @@ A title that isn't out yet, or has no indexer to search, offers no primary actio
 
 For a series, **Download** means season 1. The chevron next to it offers **Download all** — every aired episode not already in your library. Neither says anything about episodes still to come: new episodes are the Tracking control's business, and a download never changes it.
 
-Adding and removing from your list are settings on the Tracking control now, not separate buttons — **List** puts a title on your list, **Off** takes it off and stops anything Media Centaur was doing about it. Recommending a title to your friends happens on its page in the Library — see [Social](Social#recommending-a-title).
+Adding and removing from your list are settings on the Tracking control now, not separate buttons — **List** puts a title on your list, **Off** takes it off and stops anything Media Centaur was doing about it. Reviewing a title for your friends happens on its page — see [Social](Social#reviewing-a-title).
 
 ## What happens after Download
 
@@ -75,5 +75,5 @@ The view closes and a search starts in the background. A clean result — every 
 ## Related
 
 - **[Release Tracking](Release-Tracking)** — the Coming up schedule and automatic grabs.
-- **[Social](Social)** — the Recommendations and Friends tabs of the same page.
+- **[Social](Social)** — the Feed and Friends tabs of the same page.
 - **[Searching & Downloading](Searching-and-Downloading)** — media search, download plans.

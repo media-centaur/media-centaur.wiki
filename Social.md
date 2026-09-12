@@ -1,6 +1,6 @@
 # Social
 
-Recommend a title to your friends, read what they recommend and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what your friends recommend and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your identity, relays and sharing choices are under **Settings → Social**.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your identity, relays and sharing choices are under **Settings → Social**.
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
@@ -12,7 +12,7 @@ Activity travels over [Nostr](https://nostr.com) relays that you choose.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries.
 - A **friend** is a public key you follow, under a name you choose. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
 - An **activity** is one signed message about one title. Three kinds:
-  - A **recommendation**: the title, how much you recommend it — **Like** or **Love** — and an optional note of up to 500 characters. Recommending the same title again replaces your earlier message rather than adding a second one.
+  - A **review**: the title, your verdict if you give one — **Dislike**, **Like** or **Love** — and your words if you write any, up to 500 characters. Neither is required. Reviewing the same title again replaces your earlier message rather than adding a second one.
   - **Watched**: you finished a movie, or an episode of a series. On a series the message names the episode, and finishing the next one replaces it — your friends see the latest episode you finished, not every one. Sent only while **Share what you watch** is on.
   - A **listing**: you put a title on your watchlist. Sent only while **Share your watchlist** is on, the first time a title reaches **List** or above on its tracking control. Dropping the title below List (to **Off** or **Ignore**) withdraws the listing, whether or not the toggle is still on.
 
@@ -27,17 +27,17 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 
 Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend.
 
-## Recommending a title
+## Reviewing a title
 
-Open the movie or series and press **Recommend**. A title your library has opens the library detail page, where Recommend is the paper-plane beside the bookmark; a title it doesn't — from search results, the Feed, or your watchlist — opens the title view, where **Recommend** sits beside Download. Either way the dialog shows the title, two pennants to say how much — **Like** (a thumbs up, preselected) or **Love** (a heart on rose) — exactly as your friends will see it, an optional note ("Why they should watch it"), and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press **Send** to publish, **Cancel** to back out. A recommendation with no relay connected is stored and published when one connects.
+Open the movie or series and press **Review** (the pencil). A title your library has opens the library detail page, where Review sits beside the bookmark; a title it doesn't — from search results, the Feed, or your watchlist — opens the title view, where **Review** sits beside Download. Either way the dialog shows the title, three pennants for your verdict — **Dislike** (a thumbs down), **Like** (a thumbs up), **Love** (a heart on rose) — exactly as your friends will see it, a box for your words, and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press a pennant to choose it; press it again to clear it. None is chosen to begin with, and nothing is required: **Send** works with a verdict, words, both, or neither. Press **Cancel** to back out. A review with no relay connected is stored and published when one connects.
 
-Recommending the same title again replaces your earlier recommendation, note included, for everyone.
+Reviewing the same title again replaces your earlier review, words included, for everyone.
 
-The Recommend control only appears while the **Discovery** preference is on.
+The Review control only appears while the **Discovery** preference is on.
 
 ## Sharing what you watch and list
 
-Recommending is always shared — it is the act of sharing. Two more kinds are off until you turn them on under **Settings → Social → Sharing**:
+Reviewing is always shared — it is the act of sharing. Two more kinds are off until you turn them on under **Settings → Social → Sharing**:
 
 | Toggle | Sends |
 |---|---|
@@ -48,23 +48,23 @@ Turning one on shares from then on, not what you watched or listed before. Turni
 
 ## Feed
 
-**Discovery → Feed** is what your friends did, newest first: every recommendation and every listing, one entry each. Two friends recommending one title are two entries; a friend recommending a title and then listing it is two entries. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of entries shown.
+**Discovery → Feed** is what your friends did, newest first: every review and every listing, one entry each. Two friends reviewing one title are two entries; a friend reviewing a title and then listing it is two entries. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of entries shown.
 
 An entry shows:
 
 | Line | Content |
 |---|---|
-| First | The friend's name, what they did — *recommended* (a heart after it for Love; nothing for Like) or *wants to watch* — and how long ago. |
+| First | The friend's name, what they did — *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* — and how long ago. |
 | Second | The title and its year, beside the poster. |
-| Third | The friend's note, on a recommendation that has one. Long notes are cut at four lines; the title view has the whole text. |
+| Third | The friend's words, on a review that has any. Long reviews are cut at four lines; the title view has the whole text. |
 
 Hover an entry for its toolbar:
 
 | Control | Does |
 |---|---|
-| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and the note travels with it. Reads **Listed** while it is there; click again to take it off. Reads **Following** (not a control) once the title is at **Follow** or above; the [tracking control](Watchlist#tracking) on the title's page moves it from there. |
+| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Following** (not a control) once the title is at **Follow** or above; the [tracking control](Watchlist#tracking) on the title's page moves it from there. |
 | **Download** | The one-click download — the same as **Download** in the title view, season 1 for a series. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
-| **Ignore** | Removes every entry for the title, from every friend, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever recommends or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its entries back. |
+| **Ignore** | Removes every entry for the title, from every friend, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its entries back. |
 
 Click anywhere else on the entry to open the title view, which carries every other action — **Download all** for a series, the tracking control, and the friend's pennants.
 
@@ -78,15 +78,15 @@ Not on the Feed: what your friends watch (their card on the Friends tab has it),
 
 | Part | Shows |
 |---|---|
-| Header | The name, and on the right the person's latest act — *watched S02E05 of Sample Show · 2h ago*, *recommended Movie B · 3d ago*, *wants to watch Show F · 1w ago*. |
+| Header | The name, and on the right the person's latest act — *watched S02E05 of Sample Show · 2h ago*, *reviewed Movie B · 3d ago*, *wants to watch Show F · 1w ago*. |
 | **Recently watched** | Up to five posters of what they finished, newest first; a series shows the latest episode on the poster. **all N** shows the rest in place. |
 | **Wants to watch** | Titles on their watchlist, by name; **N more** shows the rest. |
-| **Recommended** | Titles they recommended, by name, with a thumbs up (Like) or heart (Love). |
+| **Reviewed** | Titles they reviewed, by name, with a thumbs down (Dislike), a thumbs up (Like) or a heart (Love) when the review gives a verdict. |
 | Footer | The friend's key, when you added them, and **Remove friend**. |
 
 Every poster and name opens the title with that person's act at the top — *Sam watched S02E05 · 2h ago* — and the same actions as everywhere else. A friend who has shared nothing shows the header and footer only. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-**Your card** shows what your friends see about you: what you recommended, and — once sharing is on — what you watched and listed. Opening one of your own titles adds **Delete recommendation** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later and listings v0.5.0 or later the same way. See [Social Protocol](Social-Protocol).
+**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed. Opening one of your own titles adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your Feed and from their card too, even if you were offline at the time.
 
@@ -94,7 +94,7 @@ Below the cards: **Add friend** takes a friend's npub and the name you want to s
 
 ## Where a friend's activity shows
 
-Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a thumbs up for Like or a heart on rose for Love, an eye when they watched it, a bookmark when they want to watch it. **You** appears on your own recommendations only — your own watching and listing never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*). The pennant appears on watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A Feed entry flies none: each friend's action is its own entry there. Nothing else in the app says who did what — a friend's note is the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
+Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a heart on rose for Love, a thumbs up for Like, a thumbs down for Dislike, a speech bubble for a review without a verdict, an eye when they watched it, a bookmark when they want to watch it. **You** appears on your own reviews only — your own watching and listing never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Nick reviewed this*). The pennant appears on watchlist rows, search results on the Incoming page, the title view opened from Discovery, and the detail view of a title in your library. A Feed entry flies none: each friend's action is its own entry there. Nothing else in the app says who did what — a friend's words are the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
 
 ## Relay status
 
