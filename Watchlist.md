@@ -58,19 +58,19 @@ The primary action matches the title's state:
 
 | Action | When | What it does |
 |---|---|---|
-| **Download** | The title is out, and [Prowlarr and a download client](Prowlarr-Integration) pass their connection tests | Searches for a release and, when a good one is found, starts the download by itself — see below |
+| **Download** | The title is out, and [Prowlarr and a download client](Prowlarr-Integration) pass their connection tests | Performs your default planning mode — see below |
 | **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
 | **Needs review** | A download plan for the title is waiting on you | Takes you to [Downloads](Searching-and-Downloading#download-plans) to approve or discard it |
 
 A title that isn't out yet, or has no indexer to search, offers no primary action — set its tracking to **Follow** or higher instead and it arrives on its own.
 
-For a series, **Download** means season 1. The chevron next to it offers **Download all** — every aired episode not already in your library. Neither says anything about episodes still to come: new episodes are the Tracking control's business, and a download never changes it.
+For a series, **Download** covers **Season 1** unless the select beside it says **All seasons** — every aired episode not already in your library. Neither says anything about episodes still to come: new episodes are the Tracking control's business, and a download never changes it.
 
 Adding and removing from your list are settings on the Tracking control now, not separate buttons — **List** puts a title on your list, **Off** takes it off and stops anything Media Centaur was doing about it. Reviewing a title for your friends happens on its page — see [Social](Social#reviewing-a-title).
 
 ## What happens after Download
 
-The view closes and a search starts in the background. A clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking. Anything that needs a decision (a missing episode, only lower-quality releases, a title already being downloaded) parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the row reads **Needs review**, and the **Incoming** entry in the sidebar shows how many are waiting. Rows update on their own as the search runs and when the file lands.
+**Download** performs your default planning mode. With *Manually select release* (the default) the view closes and you land on the plan's board on Incoming, where you watch the search, swap releases, exclude episodes, and approve. With *Auto-select best release* the view closes, a search starts in the background, and a clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking; anything that needs a decision parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the row reads **Needs review**, and the **Incoming** entry in the sidebar shows how many are waiting. The chevron beside **Download** offers the other mode for this one download. On a series, the select beside the button chooses **Season 1** or **All seasons**. Rows update on their own as the search runs and when the file lands. Set the default under Settings → Acquisition → Download button.
 
 ## Related
 

@@ -117,6 +117,14 @@ Four subforms live under one section:
 
 One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
 
+**Download button** (shown once Prowlarr's test passes)
+
+What the **Download** button does on a title you don't own yet — on the Discovery page's title view and on Incoming. The button performs this mode; its menu carries the other one.
+
+- **Default planning mode**
+  - *Manually select release* (default) — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve.
+  - *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming.
+
 **Auto-acquisition defaults** (shown once Prowlarr's test passes)
 
 Defaults applied when a tracked release becomes available — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads) for how the flow behaves.

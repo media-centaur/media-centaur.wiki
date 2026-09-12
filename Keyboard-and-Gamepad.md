@@ -60,6 +60,10 @@ Zones are the major regions of a page (sidebar, toolbar, grid, detail). Use thes
 
 The focus context is aware of which page you're on — the input system's nav graph routes the key/button to the right behaviour for that screen.
 
+### Library toolbar
+
+**Enter** / A on **Sort** opens its menu; **Down** enters it, **Up** returns to the toolbar, `Esc` / B closes it and returns to Sort.
+
 ### In a title's detail view
 
 A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, extras for anything. The Cast button swaps the body for the cast grid. A movie collection adds a poster strip between the two: **Down** from the buttons lands on the poster of the film currently showing, **Left**/**Right** move along the strip, and **A**/**Enter** switches the page to that film.
@@ -95,7 +99,7 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### In the Discovery title view
 
-Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. On a series, **Enter** / A on the chevron beside **Download season 1** opens the menu; **Down** reaches **Download all**, **Up** returns to the row. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Left**/**Right** move along Ignore · Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
+Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. **Enter** / A on the chevron beside **Download** opens its menu (the other planning mode); on a series **Enter** / A on the scope select beside it (**Season 1**) opens the scope menu. **Down** enters an open menu, **Up** returns to the row, and `Esc` / B closes the menu and puts the cursor back on the row; a second `Esc` / B closes the view. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Left**/**Right** move along Ignore · Off · List · Follow · Ask · Grab · Default. `Esc` / B closes the view and puts the cursor back on the row you opened.
 
 ## In mpv (during playback)
 

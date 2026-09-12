@@ -55,7 +55,7 @@ A plan is a download and nothing more: it never changes a title's tracking. Epis
 
 Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 
-Drafts also arrive from one-click downloads on the [Watchlist](Watchlist#what-happens-after-download), [Feed](Social#feed) and [Friends](Social#friends) tabs: those commit themselves when the search finds everything at your quality preference, and park here as a draft when anything needs your decision. Whenever a draft is waiting, the **Incoming** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
+Drafts also arrive from **Download** on the [Watchlist](Watchlist#what-happens-after-download), [Feed](Social#feed) and [Friends](Social#friends) tabs. Under the default planning mode (*Manually select release*) the plan opens here as soon as the search has started, with the same board to steer it. Under *Auto-select best release* (Settings → Acquisition → Download button) a clean plan commits itself and parks here only when something needs your decision. Whenever a draft is waiting, the **Incoming** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
 
 ## Pursuits
 
