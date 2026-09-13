@@ -24,10 +24,10 @@ Version / build info, database stats, and — when running under systemd — a *
 The **Updates** card is the place to check for and install a new version by hand: press **Check for updates**, and if one is available press **Update now**. Updates are published on GitHub; Media Centaur downloads, verifies, and installs each release in place, then restarts to finish — usually under a minute, with your library and settings preserved. The same card carries the automation preferences:
 
 - **Automatically check for updates** (default on) — poll GitHub for new releases in the background. Turn it off to check only when you press **Check for updates**.
-- **Check every (minutes)** (default 360, minimum 15) — how often the background check runs. Media Centaur asks the GitHub Releases API whether a newer version exists. GitHub allows roughly 60 unauthenticated requests an hour from your network, so checking more often than every 15 minutes risks temporary rate-limiting with no benefit — releases are infrequent. The card shows when it last checked.
+- **Check every** (default 6 h) — a stepper over 15 min, 30 min, 1 h, 2 h, 4 h, 6 h, 12 h and 24 h; how often the background check runs. GitHub allows roughly 60 unauthenticated requests an hour from your network, so nothing below 15 minutes is offered — releases are infrequent. The row shows when it last checked.
 - **Install updates automatically** (default off) — when a new version is found, download and install it without asking; the app restarts to finish. If something is playing, the update waits until playback ends, so your session is never interrupted. Leave it off to review the release and press **Update now** yourself.
 
-The Health Check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
+Every card's controls save the moment you change them. The Health check card has a **Run setup tour** button that opens the [Setup Tour](First-Run#setup-tour) — useful when you've added a new dependency and want to walk through the path-detection / connection-test flow without hunting through individual sections.
 
 > **Note for dev builds:** Update checking is inactive in dev builds. Upgrade dev builds by rebuilding from source.
 
@@ -59,12 +59,15 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
-- **Media Directories** — directories Media Centaur monitors for video files. Add, edit, or remove entries via the dialog. Each entry can have an optional display name and a custom images directory (artwork cache location). Changes take effect live.
-- **Scan now** — force a full re-scan of every media directory. Useful after bulk file moves.
-- **Excluded Directories** — specific paths (and their subtrees) inside a media directory that are never scanned. To ignore folders by name wherever they appear, see **Media Import → Ignored folder names**. Add via the dialog; remove with the trash button on the row, which takes effect at once and asks nothing (re-add the path to undo it). Changes apply immediately — no restart.
-- **File absence TTL** — how many days to retain library records for files on disconnected or unmounted drives before cleaning them up (default 30). Explicitly deleted files are removed immediately regardless.
-- **Recent changes window (days)** — how many days back the "Recently added" view considers.
-- **Data directory** — where Media Centaur keeps app-managed files that are not part of your library: artwork for tracked-but-not-owned titles, cached TMDB and app art, and the width derivatives the pages serve. Defaults to the folder the database lives in. Changing it does not move existing files.
+Four cards; every control saves the moment you change it.
+
+| Card | Control | Notes |
+|---|---|---|
+| **Data directory** | **Location** (text, commits on Enter or when you leave the field) | Where Media Centaur keeps app-managed files that are not part of your library: artwork for tracked-but-not-owned titles, cached TMDB and app art, and the width derivatives the pages serve. Defaults to the folder the database lives in. Changing it does not move existing files. |
+| **Media directories** | **Add** / edit / remove rows; **Scan now** | Directories Media Centaur monitors for video files, each with an optional display name and images directory (artwork cache location), edited in a dialog. Scan now forces a full re-scan of every directory — useful after bulk file moves. |
+| **Excluded directories** | A list: type an absolute path and press **Add**; **Remove** on a row | Specific paths (and their subtrees) inside a media directory that are never scanned. The path is checked as you type (must be absolute, must exist, not already listed). To ignore folders by name wherever they appear, see **Media Import → Ignored folder names**. |
+| **Cleanup** | **Keep a missing file's entry for** (stepper, default 30 days) | How long library records for files on disconnected or unmounted drives are kept before cleanup. Explicitly deleted files are removed immediately regardless. Rungs: every day to 14, then 15, 20, 25, 30, 45, 60, 90. |
+| | **Recent changes window** (stepper, default 3 days) | How many days back the Status page's recent changes look. Same rungs. |
 
 ### TMDB
 
@@ -162,19 +165,28 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 
 ### Media Import
 
-- **Extras folder names** — folder names found within your media treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, etc.). Files inside link to the parent movie as extras.
-- **Ignored folder names** — folder names ignored wherever they appear within your media (e.g. `Sample`). To exclude a specific path, use **Library → Excluded Directories**.
-- **Auto-approve threshold** — confidence score (0.0–1.0, default 0.85) above which TMDB matches go to the library automatically; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive.
-- **Artwork resolution** — the resolution background artwork (backdrops) is downloaded at: **4K** (3840×2160) for the sharpest full-screen background art on high-resolution displays, or **1080p** (1920×1080) for smaller downloads on 1080p displays or systems with limited disk. Applies to newly downloaded artwork; existing artwork keeps its current size until it's refreshed. Posters and thumbnails are always stored at a size suited to how they're displayed, so this setting only affects full-screen background art.
+Three cards; every control saves the moment you change it.
+
+| Card | Control | Notes |
+|---|---|---|
+| **Extras folder names** | A list: type a name and press **Add**; **Remove** on a row | Folder names found within your media treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, …). Files inside link to the parent movie as extras. |
+| **Ignored folder names** | Same list idiom | Folder names ignored wherever they appear within your media (e.g. `Sample`). To exclude a specific path, use **Library → Excluded directories**. |
+| **Matching** | **Auto-approve threshold** (stepper, 0.50–1.00 by 0.05, default 0.85) | A TMDB match scoring at least this confidence goes to the library on its own; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive. |
+| | **Artwork resolution** (*4K* / *1080p*, default 4K) | The size background artwork (backdrops) is downloaded at: 4K (3840×2160) for the sharpest full-screen art on high-resolution displays, 1080p (1920×1080) for smaller downloads. Applies to newly downloaded artwork; existing artwork keeps its size until refreshed (Maintenance → Re-fetch backdrops). Posters and thumbnails always use a display-appropriate size. |
 
 The **Media import** toggle lives under **Services**, not here.
 
 ### Playback
 
-- **mpv path** — absolute path to your mpv binary (default `/usr/bin/mpv`).
-- **ffprobe path** — absolute path to your ffprobe binary (default `/usr/bin/ffprobe`). Used to detect embedded subtitle tracks in video containers. If ffprobe is missing or the path is wrong, embedded-subtitle detection is skipped silently and only sidecar subtitle files are surfaced.
-- **Socket directory** — where mpv IPC sockets live (default `/tmp`).
-- **Socket timeout** — how long to wait for mpv to open its IPC socket on launch (default 5000 ms).
+One card, **mpv**; every control saves the moment you change it. The path rows show a green tick when the path resolves and an amber triangle when it does not.
+
+| Control | Notes |
+|---|---|
+| **mpv binary** (text, commits on Enter or when you leave the field) | Absolute path to your mpv binary (default `/usr/bin/mpv`). |
+| **IPC socket directory** (text) | Where mpv's control socket is created for each playback session (default `/tmp`). |
+| **Socket timeout** (stepper, default 5000 ms) | How long to wait for mpv to answer on its socket before giving up on a command. Rungs: 100, 250, 500, 1000, 2000, 3000, 5000, 7500, 10000 ms. |
+
+The ffprobe path (default `/usr/bin/ffprobe`, used to detect embedded subtitle tracks) is set in the [Setup Tour](First-Run#setup-tour); if it is missing or wrong, embedded-subtitle detection is skipped silently and only sidecar subtitle files are surfaced.
 
 ### Language
 
@@ -187,7 +199,7 @@ The policy that picks audio and subtitle tracks automatically at playback. See *
 - **Subtitle style** — *standard*, or *prefer SDH* (deaf / hard-of-hearing tracks when present).
 - **Forced subtitles** — whether to also pull in "forced" subtitles for foreign-dialog scenes when the rest of the audio is understood: *fill gaps* (default), *always*, or *never*.
 
-The audio/subtitle preferences save with their **Save** button; the language list saves instantly. Everything is stored in the database and applies the moment you save — no restart. Individual shows and movies can override this policy; see Playback.
+Each audio/subtitle select saves the moment you change it, as does the language list; there is no Save button. Everything is stored in the database and applies at once — no restart. Individual shows and movies can override this policy; see Playback.
 
 ### Maintenance
 
