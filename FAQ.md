@@ -86,7 +86,7 @@ When the match gets one wrong, the gap banner's **Show them anyway** lists every
 
 ## Why does the board say a show is only available in lower quality?
 
-Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. It does not start tracking the show — the acceptance is kept against the title itself. Reverse it with **Undo** on the plan board, or **Reset** on the title's Tracking control.
+Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. It does not start tracking the show — the acceptance is kept against the title itself. Reverse it with **Undo** on the plan board. Once the board is gone, **Reset** clears it: for a title in your library it sits in the Manage sheet behind the gear, above the file list; for one you don't own yet it sits with the tracking controls on the title's page.
 
 ## Why didn't my season pack finish the show?
 
