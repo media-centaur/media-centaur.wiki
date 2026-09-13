@@ -62,7 +62,7 @@ What happens to that plan depends on the title's [tracking setting](Watchlist#tr
 
 A title set to **Follow**, **Ask** or **Grab** uses that instead, and is unaffected by later changes to the global setting.
 
-Quality is governed by the same settings: a **minimum** and **maximum** quality, plus **4K patience** — how long to hold out for a 4K release before settling for 1080p. A title can also carry its own acceptance below the global minimum: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from Coming up and press **Reset** on the acceptance row under *Automation*.
+Quality is governed by the Auto-acquisition settings: the **maximum quality** and the **release size preference**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from Coming up and press **Reset** on the acceptance row under *Automation*.
 
 ### The waiting state
 

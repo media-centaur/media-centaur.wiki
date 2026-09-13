@@ -133,9 +133,7 @@ Defaults applied when a tracked release becomes available — see [Release Track
   - *Auto-grab all releases* (default) — plan and grab automatically.
   - *Ask first (plans await approval)* — plans park as drafts on the Incoming page for you to approve.
   - *Off (notify only)* — tracking is informational; nothing is grabbed.
-- **4K patience (hours)** — wait this long for a 4K release before falling back to 1080p (default 48). Set to 0 to grab the best available immediately.
-- **Minimum quality (final fallback)** — the lowest quality accepted once patience expires: *1080p* or *4K only*.
-- **Maximum quality** — *4K* or *1080p (no 4K)*.
+- **Maximum quality** — *4K* or *1080p (no 4K)*. The best release available at the time is taken right away; nothing found at the maximum falls back to 1080p. Below 1080p a release is taken only when the title's own lower-quality acceptance is on (see [Release Tracking](Release-Tracking#automatic-downloads)).
 - **Release size preference** — decides between releases at the same resolution:
   - *Best fidelity (remuxes first)* (default) — untouched sources win: remux, then WEB-DL, then BluRay encode and DVD rip, then WEBRip/HDTV. Expect large files; a 1080p remux commonly runs 25–30 GB.
   - *Save space (compact encodes first)* — BluRay encodes and DVD rips win, then WEB-DL, then WEBRip/HDTV, with remux as the last resort. Nothing is ever excluded by this setting — if a remux is the only release, it's still grabbed.
