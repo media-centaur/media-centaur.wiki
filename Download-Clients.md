@@ -101,9 +101,9 @@ If you want Incoming's live queue and in-app cancel, give Media Centaur direct c
 - **URL:** e.g. `http://localhost:8085`
 - **API Key:** SABnzbd → **Config → General → API Key**
 
-Press **Detect from Prowlarr** to pre-fill both forms from Prowlarr's configured download clients — each detected client lands in its own slot. Review the URLs (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine) and enter the password / API key by hand; Prowlarr never returns credentials.
+Press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
 
-Click **Test connection** on each form when you're done. Each slot needs its own passing test — Incoming's download features appear once Prowlarr plus at least one client have passing tests.
+Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Incoming's download features appear once Prowlarr plus at least one client have passing tests.
 
 SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release — SABnzbd's exact message (e.g. "Repair failed, not enough repair blocks") is shown on the pursuit and kept on its timeline, and the pursuit detail offers an **Open SABnzbd** link to the client's own job log. See [Troubleshooting → SABnzbd says "Repair failed, not enough blocks"](Troubleshooting#sabnzbd-says-repair-failed-not-enough-blocks).
 

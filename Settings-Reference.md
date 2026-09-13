@@ -70,8 +70,13 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 [![TMDB settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-tmdb.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-tmdb.png)
 
-- **API Key** — paste your key here. Get one at [themoviedb.org](https://www.themoviedb.org/settings/api). See [TMDB API Key](TMDB-API-Key).
-- **Test connection** — verifies reachability and the key. A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
+One connection row (see [Connection rows](#connection-rows) under Acquisition for how every row works). Its form has one field:
+
+| Field | Notes |
+|---|---|
+| **API key** | Get one at [themoviedb.org](https://www.themoviedb.org/settings/api); see [TMDB API Key](TMDB-API-Key). Leave blank on a later save to keep the stored key. |
+
+A passing test is required before TMDB-dependent features appear (Rematch, Review → Search TMDB, Track New Releases).
 
 ### Social
 
@@ -87,62 +92,71 @@ Your identity, relays and sharing choices for the friends network — see [Socia
 
 ### Acquisition
 
-Four subforms live under one section:
+Five cards. The first two hold **connection rows**; the other three hold settings that save the moment you change them (there is no Save button outside a row's form).
 
-**Prowlarr**
+#### Connection rows
 
-[![Prowlarr settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-prowlarr.png)
+Prowlarr, the torrent client and the usenet client are each one row: a state dot, the name, the address (a link to that service's own web UI), what credential is stored ("API key set", "admin · password set"), the state, and the row's actions. The form only appears when you open it.
 
-- **URL** — e.g. `http://localhost:9696`.
-- **API Key** — Prowlarr → Settings → General → Security → API Key.
-- **Test connection** — verifies reachability and the key. The Incoming page's download features and Release Tracking's grab buttons stay hidden until this passes.
+| State | Meaning | Actions |
+|---|---|---|
+| **Not configured** | Nothing stored for this connection. | **Set up** opens the form. |
+| **Not tested** | Stored, but not tested since it was last saved. | **Test**, **Edit** |
+| **Testing…** | A test is running. | **Edit** |
+| **Connected · tested N ago** | The last test passed. | **Test**, **Edit** |
+| **Unreachable** (Prowlarr, TMDB) · **Unreachable or auth failed** (torrent) · **Unreachable or bad API key** (usenet) | The last test failed. | **Test**, **Edit** |
+| **Detected from Prowlarr, not saved** | **Detect from Prowlarr** found this client; nothing is stored yet. | **Review** opens the form pre-filled; **Dismiss** drops the detection. |
 
-**Torrent Client**
+**Test** re-runs the connection test on the stored values. A test started from the setup tour counts the same way.
+
+Inside the form: **Cancel** (or Escape) closes it unchanged; **Save** stores the fields and closes it, and the row reads *Not tested* until you test again; **Save and test** stores the fields first, then tests — if the test fails the form stays open with what you typed. A client slot's form also has **Remove client**, which empties the slot. Opening one row's form closes any other.
+
+**Search**
+
+| Row | Form fields |
+|---|---|
+| **Prowlarr** | **Address** (e.g. `http://localhost:9696`); **API key** (Prowlarr → Settings → General → Security → API Key). |
+
+The Incoming page's download features and Release Tracking's grab buttons stay hidden until Prowlarr's test passes.
+
+**Download clients**
 
 [![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
-- **Type** — qBittorrent today; more drivers can be added.
-- **URL, username, password** — credentials for the queue-view integration.
-- **Detect from Prowlarr** — pre-fills both client forms from Prowlarr's configured download clients, each landing in its own slot. Credentials are never returned by Prowlarr — enter the password / API key by hand, review the URLs, then Save each form.
-- **Test connection** — verifies the client is reachable and the credentials work. Each client slot needs its own passing test.
-- **Open qBittorrent** — opens the client's own web UI in a new tab (shown once a URL is entered).
+| Row | Form fields |
+|---|---|
+| **Torrent client** (qBittorrent) | **Client**; **Address** (e.g. `http://localhost:8080`); **Username**; **Password**. |
+| **Usenet client** (SABnzbd) | **Client**; **Address** (e.g. `http://localhost:8085`); **API key** (SABnzbd → Config → General → API Key). |
 
-**Usenet Client**
+- **Detect from Prowlarr** (on the card, available once Prowlarr is stored) reads Prowlarr's configured download clients and puts each on its slot's row as *Detected from Prowlarr, not saved*. Prowlarr never returns credentials: press **Review**, enter the password or API key, check the address (Prowlarr often reports a Docker-internal hostname such as `qbittorrent:8080` that only resolves inside the container network), then **Save and test**.
+- One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
+- The address on the row opens the client's own web UI, where per-job details Media Centaur doesn't mirror live (such as the full log of a failed SABnzbd repair).
 
-- **Type** — SABnzbd today; more drivers can be added.
-- **URL** — e.g. `http://localhost:8085`.
-- **API Key** — SABnzbd → Config → General → API Key.
-- **Test connection** — verifies reachability *and* the API key (a wrong key fails the test rather than failing silently later).
-- **Open SABnzbd** — opens the client's own web UI in a new tab (shown once a URL is entered). Useful for per-job details Media Centaur doesn't mirror, like the full log of a failed repair.
+**Download button** (its control appears once Prowlarr's test passes; until then the card says so)
 
-One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
+What the **Download** button does on a title you don't own yet — on the Discovery page's title view and on Incoming. The button performs the chosen mode; its menu carries the other one.
 
-**Download button** (shown once Prowlarr's test passes)
+| Setting | Options | Default |
+|---|---|---|
+| **Default action on a title you don't own yet** | *Manually select release* — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve. *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming. | Manually select release |
 
-What the **Download** button does on a title you don't own yet — on the Discovery page's title view and on Incoming. The button performs this mode; its menu carries the other one.
+**Auto-acquisition** (its rows appear once Prowlarr's test passes; until then the card says so)
 
-- **Default planning mode**
-  - *Manually select release* (default) — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve.
-  - *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming.
+Applied when a tracked title's release appears — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads). A title's own tracking controls take precedence.
 
-**Auto-acquisition defaults** (shown once Prowlarr's test passes)
-
-Defaults applied when a tracked release becomes available — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads) for how the flow behaves.
-
-- **Default mode** — what release tracking does with a newly available release:
-  - *Auto-grab all releases* (default) — plan and grab automatically.
-  - *Ask first (plans await approval)* — plans park as drafts on the Incoming page for you to approve.
-  - *Off (notify only)* — tracking is informational; nothing is grabbed.
-- **Maximum quality** — *4K* or *1080p (no 4K)*. The best release available at the time is taken right away; nothing found at the maximum falls back to 1080p. Below 1080p a release is taken only when the title's own lower-quality acceptance is on (see [Release Tracking](Release-Tracking#automatic-downloads)).
-- **Release size preference** — decides between releases at the same resolution:
-  - *Best fidelity (remuxes first)* (default) — untouched sources win: remux, then WEB-DL, then BluRay encode and DVD rip, then WEBRip/HDTV. Expect large files; a 1080p remux commonly runs 25–30 GB.
-  - *Save space (compact encodes first)* — BluRay encodes and DVD rips win, then WEB-DL, then WEBRip/HDTV, with remux as the last resort. Nothing is ever excluded by this setting — if a remux is the only release, it's still grabbed.
-- **Maximum search attempts** — how many failed search cycles before giving up on a release.
-- **Pack threshold (%)** — grab a season or series pack only when you want at least this share of the episodes it contains (default 75). Below it, picking a few episodes grabs them individually; if the only release covering an episode is an over-broad pack, it's offered as a one-click choice on the plan rather than grabbed for you. Stops one wanted episode from pulling a whole season or series.
+| Setting | Options | Default |
+|---|---|---|
+| **When a release appears** | *Grab it* — plan and grab automatically. *Ask first* — the plan parks on Incoming until you approve it. *Notify only* — tracking is informational; nothing is grabbed. | Grab it |
+| **Highest resolution** | *4K* or *1080p*. The best release available at the time is taken right away; nothing found at the highest resolution falls back to 1080p. Below 1080p a release is taken only when the title's own lower-quality acceptance is on. | 4K |
+| **Within a resolution** | *Best fidelity* — remux, then WEB-DL, then BluRay encode and DVD rip, then WEBRip/HDTV; expect large files (a 1080p remux commonly runs 25–30 GB). *Save space* — BluRay encodes and DVD rips, then WEB-DL, then WEBRip/HDTV, with remux as the last resort. Nothing is ever excluded by this setting. | Best fidelity |
+| **Season packs** | 5–100 % in steps of 5. A season or series pack is taken only when you want at least this share of the episodes it contains; below it, episodes are grabbed one by one and an over-broad pack is offered as a one-click choice on the plan rather than grabbed for you. | 75 % |
+| **Search attempts** | 1–50. Failed search cycles before a release is given up on. | 12 |
 
 **Release tracking**
 
-- **Refresh interval (hours)** — how often the release-tracker refreshes upcoming dates from TMDB (default 6).
+| Setting | Options | Default |
+|---|---|---|
+| **Check TMDB for new release dates** | 1, 2, 3, 4, 6, 8, 12 or 24 hours. A change applies after the current cycle finishes. | 6 h |
 
 See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 

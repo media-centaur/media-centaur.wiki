@@ -122,14 +122,14 @@ Open **Settings → Acquisition** in the UI and, in the **Prowlarr** subform, en
 - **URL** — e.g. `http://localhost:9696`
 - **API Key** — Prowlarr's **Settings → General → Security → API Key**
 
-Click **Test connection**. If it's green, save.
+Press **Save and test**. The row reads *Connected* when the test passes.
 
 ## Capability gating
 
 Acquisition features stay hidden until two conditions are met for each integration:
 
 1. The credentials are filled in.
-2. The most recent **Test connection** for that integration passed.
+2. The most recent test for that integration passed — from the row's **Test** or **Save and test** on Settings, or from the setup tour.
 
 Saving any field in a section clears the stored test result, so you have to re-test after any change. Incoming's download features — release search, plans, the queue panel, and the per-release Grab buttons — all follow this rule. If something doesn't appear after configuring it, run the test.
 
