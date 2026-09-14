@@ -32,8 +32,8 @@ Once a title is on your list, its view shows two switches below the details.
 
 | Switch | What it does |
 |---|---|
-| **Track release dates** | Keeps the title's release calendar. A movie's theatrical, digital and disc dates, or a series' upcoming episodes, show under **Coming up** on Incoming. Shown only while a release is still ahead — a movie that is already out has nothing to track |
-| **Auto-grab** | When a release drops, Media Centaur plans it. Whether the plan downloads without asking or waits for your approval on Incoming is your Download button default under **Settings → Acquisition** — the same choice a manual download uses. Turning Auto-grab on keeps Track release dates on |
+| **Notify you via Coming up** | Keeps the title's release calendar. A movie's theatrical, digital and disc dates, or a series' upcoming episodes, show under **Coming up** on Incoming. Shown only while a release is still ahead — a movie that is already out has nothing to track |
+| **Auto-grab** | When a release drops, Media Centaur plans it. Whether the plan downloads without asking or waits for your approval on Incoming is your Download button default under **Settings → Acquisition** — the same choice a manual download uses. Turning Auto-grab on keeps Notify you via Coming up on |
 
 - **Nothing sets this but you.** Adding a series to your library does not start tracking it, and neither does downloading one — not from this view, not from the episode picker, not from a plan's missing episodes. Only these switches do, and they appear once the title is on your list.
 - **A movie already in your library is complete** and shows no switches.
@@ -43,7 +43,7 @@ With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to ac
 
 ## Opening a title
 
-A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts: the two switches, and beneath them — once Track release dates is on — the next release, the release list, and recent activity. The switches stay where they are when you change them; what they produce appears below.
+A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too. Once the title is tracked, calendar changes TMDB posts show as recent activity beneath.
 
 Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same release timeline and switches there.
 
@@ -55,7 +55,7 @@ The primary action matches the title's state:
 | **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
 | **Needs review** | A download plan for the title is waiting on you | Takes you to [Downloads](Searching-and-Downloading#download-plans) to approve or discard it |
 
-A title that isn't out yet, or has no indexer to search, offers no primary action — turn on **Track release dates** or **Auto-grab** instead and it arrives on its own.
+A title that isn't out yet, or has no indexer to search, offers no primary action — turn on **Notify you via Coming up** or **Auto-grab** instead and it arrives on its own.
 
 For a series, **Download** covers **Season 1** unless the select beside it says **All seasons** — every aired episode not already in your library. Neither says anything about episodes still to come: new episodes are the switches' business, and a download never changes them.
 
@@ -65,7 +65,7 @@ Adding and removing from your list is the bookmark — it puts a title on your l
 
 **Download** performs your default planning mode. With *Manually select release* (the default) the view closes and you land on the plan's board on Incoming, where you watch the search, swap releases, exclude episodes, and approve. With *Auto-select best release* the view closes, a search starts in the background, and a clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking; anything that needs a decision parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the row reads **Needs review**, and the **Incoming** entry in the sidebar shows how many are waiting. The chevron beside **Download** offers the other mode for this one download. On a series, the select beside the button chooses **Season 1** or **All seasons**. Rows update on their own as the search runs and when the file lands. Set the default under Settings → Acquisition → Download button.
 
-If the plan finds nothing at all — most often a movie still in theaters, which the board's verdict says outright with the dates TMDB knows — the board's footer offers **Add to watchlist**, and **Track release dates** from there brings the release to Coming up when it lands.
+If the plan finds nothing at all — most often a movie still in theaters, which the board's verdict says outright with the dates TMDB knows — the board's footer offers **Add to watchlist**, and **Notify you via Coming up** from there brings the release to Coming up when it lands.
 
 ## Related
 

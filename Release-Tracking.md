@@ -4,12 +4,12 @@ Release Tracking is Media Centaur's "what's coming" feature. It periodically che
 
 ## What gets tracked, and why it stops
 
-A title is tracked because you turned on **Track release dates** or **Auto-grab** for it, and for no other reason. Adding a series to your library does not start tracking it; neither does downloading one. See [Tracking](Watchlist#tracking) for the two switches and what each does.
+A title is tracked because you turned on **Notify you via Coming up** or **Auto-grab** for it, and for no other reason. Adding a series to your library does not start tracking it; neither does downloading one. See [Tracking](Watchlist#tracking) for the two switches and what each does.
 
 That cuts both ways:
 
 - **Deleting a series from your library does not stop tracking it.** Your setting is yours, and losing the files says nothing about whether you still want new episodes.
-- **Removing a title from your list stops it, and deletes its calendar.** So does turning Track release dates off. There is no "off but remembered" state, because nothing can turn tracking back on except you.
+- **Removing a title from your list stops it, and deletes its calendar.** So does turning Notify you via Coming up off. There is no "off but remembered" state, because nothing can turn tracking back on except you.
 
 **Release dates** are as TMDB knows them — which sometimes shift; tracking updates automatically.
 
@@ -32,7 +32,7 @@ The status pills:
 | **Tracked** | Dated, but won't auto-grab (Auto-grab is off for it, your Download button default asks first, or Prowlarr isn't configured) |
 | **In theaters** | A movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one |
 
-Click any row to open the title — the next release up top, its full release timeline, the two switches, and recent activity. It has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it. Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same timeline and switches there.
+Click any row to open the title — its release dates beside the two switches, and recent activity. It has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it. Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same timeline and switches there.
 
 A movie with both a digital and a physical date grabs **once**. In the timeline the earliest date shows **Will grab**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
 
@@ -46,7 +46,7 @@ Tracking is enabled by default. Adjust how often Media Centaur refreshes from TM
 
 Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
-To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
+To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Notify you via Coming up** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
 
 To stop, turn the switch off, or remove the title from your list with the bookmark. Either deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
@@ -59,7 +59,7 @@ A plan is made only for a title with **Auto-grab** on. What happens to it is you
 - **Auto-select best release** — the plan is approved and grabbed automatically. Every grab shows up on the Incoming page with full provenance, so you can always see what was decided and why.
 - **Manually select release** (the default) — the plan parks as a ready draft on the Incoming page; you review and approve (or steer, or discard) it yourself. Parked drafts never expire.
 
-A title with **Track release dates** on and **Auto-grab** off is never planned; its releases only show on Coming up. Searching from the Incoming page still works.
+A title with **Notify you via Coming up** on and **Auto-grab** off is never planned; its releases only show on Coming up. Searching from the Incoming page still works.
 
 Quality is governed by the Auto-acquisition settings: the **maximum quality** and the **release size preference**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from Coming up and press **Reset** on the acceptance row under *Automation*.
 
@@ -78,7 +78,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 ## What it doesn't do
 
 - Release Tracking never notifies you by email, push, or SMS. Notifications are in-app only.
-- It doesn't add new titles to your library for you, and it doesn't pick titles to track. It follows up only on the titles you switched on yourself — including the announced sequel to a film series, once you have turned on Track release dates for that series.
+- It doesn't add new titles to your library for you, and it doesn't pick titles to track. It follows up only on the titles you switched on yourself — including the announced sequel to a film series, once you have turned on Notify you via Coming up for that series.
 - It doesn't grab anything without Prowlarr configured. With no Prowlarr, Release Tracking is informational only.
 
 ## Related
