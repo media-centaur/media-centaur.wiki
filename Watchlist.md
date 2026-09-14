@@ -72,6 +72,8 @@ Adding and removing from your list are settings on the Tracking control now, not
 
 **Download** performs your default planning mode. With *Manually select release* (the default) the view closes and you land on the plan's board on Incoming, where you watch the search, swap releases, exclude episodes, and approve. With *Auto-select best release* the view closes, a search starts in the background, and a clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking; anything that needs a decision parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the row reads **Needs review**, and the **Incoming** entry in the sidebar shows how many are waiting. The chevron beside **Download** offers the other mode for this one download. On a series, the select beside the button chooses **Season 1** or **All seasons**. Rows update on their own as the search runs and when the file lands. Set the default under Settings → Acquisition → Download button.
 
+If the plan finds nothing at all — most often a movie still in theaters, which the board's verdict says outright with the dates TMDB knows — the board's footer offers **Add to watchlist**, and Follow from here brings the release to Coming up when it lands.
+
 ## Related
 
 - **[Release Tracking](Release-Tracking)** — the Coming up schedule and automatic grabs.
