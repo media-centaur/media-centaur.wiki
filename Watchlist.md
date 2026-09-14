@@ -14,7 +14,7 @@ Open the title and press the bookmark next to **Download** — outline when the 
 - **From a title's page in the library** — the same bookmark sits in the row of controls next to Cast and Manage.
 - **From the Feed or a Friends card** — open a friend's title; the row keeps who it came from. The Feed entry's own **List** does the same in one click.
 
-The bookmark takes a title off your list at any point — one click. That also stops tracking and auto-grab for it; add it again and the calendar is fetched again.
+The bookmark takes a title off your list at any point — one click. That also stops tracking and auto-grab for it; the title's page stays open, so a second press puts it back and the calendar is fetched again.
 
 A saved title keeps its name, year, poster and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 

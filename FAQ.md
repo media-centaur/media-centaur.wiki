@@ -68,6 +68,10 @@ They merged. As of v0.103.0, everything arriving in your collection lives on one
 
 The page is always in the sidebar. Without Prowlarr it's a release forecast — search for a title and track it — and the download features appear once Prowlarr and a download client pass their connection tests. See [Release Tracking](Release-Tracking) and [Searching & Downloading](Searching-and-Downloading).
 
+## Can I link straight to a title?
+
+Yes. Discovery and Incoming carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
+
 ## Why does a plan's swap picker sometimes start empty?
 
 A TV plan's searches run broadest-first and stop as soon as everything is covered — if a season pack covers the whole season, the individual-episode searches never run, so the picker has nothing deeper to show yet. Click **Find more** in the picker to run that span's own searches on demand. And if you don't want the broad release at all, the **✕** on its row removes it and the planner re-solves with the deeper searches. A movie plan doesn't stop early — all of its searches always run (the title with its year and without, plus the original-language title when the film is listed under a different one) — so its picker is full as soon as the plan is ready. See [Searching and Downloading → Download plans](Searching-and-Downloading#download-plans).
