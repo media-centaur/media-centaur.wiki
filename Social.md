@@ -62,11 +62,11 @@ Hover an entry for its toolbar:
 
 | Control | Does |
 |---|---|
-| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Following** (not a control) once the title is at **Follow** or above; the [tracking control](Watchlist#tracking) on the title's page moves it from there. |
+| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
 | **Ignore** | Removes every entry for the title, from every friend, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its entries back. |
 
-Click anywhere else on the entry to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking control, and the friend's pennants.
+Click anywhere else on the entry to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and the friend's pennants.
 
 Past the newest fifty entries, **Show older** shows the next fifty.
 

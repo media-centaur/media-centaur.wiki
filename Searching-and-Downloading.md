@@ -55,7 +55,7 @@ When you pick a title in media mode, the plan opens in a modal:
 
 A plan is a download and nothing more: it never changes a title's tracking. Episodes it can't find stay missing until you **Search again** — unless the show is set to **Ask** or higher on your [Watchlist](Watchlist), in which case [release tracking](Release-Tracking) already wants every episode you're missing and keeps looking on its own.
 
-Plans created by release tracking itself (in **Ask first** mode — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
+Plans created by release tracking itself (when your Download button default is *Manually select release* — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 
 Drafts also arrive from **Download** on the [Watchlist](Watchlist#what-happens-after-download), [Feed](Social#feed) and [Friends](Social#friends) tabs. Under the default planning mode (*Manually select release*) the plan opens here as soon as the search has started, with the same board to steer it. Under *Auto-select best release* (Settings → Acquisition → Download button) a clean plan commits itself and parks here only when something needs your decision. Whenever a draft is waiting, the **Incoming** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
 

@@ -141,15 +141,14 @@ What the **Download** button does on a title you don't own yet — on the Discov
 
 | Setting | Options | Default |
 |---|---|---|
-| **Default action on a title you don't own yet** | *Manually select release* — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve. *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming. | Manually select release |
+| **Default action on a title you don't own yet** | *Manually select release* — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve. *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming. Also decides whether **Auto-grab** on a watchlist title asks first — see [Watchlist → Tracking](Watchlist#tracking). | Manually select release |
 
 **Auto-acquisition** (its rows appear once Prowlarr's test passes; until then the card says so)
 
-Applied when a tracked title's release appears — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads). A title's own tracking controls take precedence.
+Applied to every release Auto-grab takes — see [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads).
 
 | Setting | Options | Default |
 |---|---|---|
-| **When a release appears** | *Grab it* — plan and grab automatically. *Ask first* — the plan parks on Incoming until you approve it. *Notify only* — tracking is informational; nothing is grabbed. | Grab it |
 | **Highest resolution** | *4K* or *1080p*. The best release available at the time is taken right away; nothing found at the highest resolution falls back to 1080p. Below 1080p a release is taken only when the title's own lower-quality acceptance is on. | 4K |
 | **Within a resolution** | *Best fidelity* — remux, then WEB-DL, then BluRay encode and DVD rip, then WEBRip/HDTV; expect large files (a 1080p remux commonly runs 25–30 GB). *Save space* — BluRay encodes and DVD rips, then WEB-DL, then WEBRip/HDTV, with remux as the last resort. Nothing is ever excluded by this setting. | Best fidelity |
 | **Season packs** | 5–100 % in steps of 5. A season or series pack is taken only when you want at least this share of the episodes it contains; below it, episodes are grabbed one by one and an over-broad pack is offered as a one-click choice on the plan rather than grabbed for you. | 75 % |
