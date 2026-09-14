@@ -43,7 +43,7 @@ With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to ac
 
 ## Opening a title
 
-A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too.
+A row opens the title's view — the same one the [Library](Browsing-Your-Library) opens — with its backdrop and logo, its type, year, runtime or season count, and the synopsis. A title your library has shows **Play** and its seasons or Cast there; one it doesn't shows **Download** in Play's place. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too.
 
 Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same release timeline and switches there.
 
@@ -52,7 +52,7 @@ The primary action matches the title's state:
 | Action | When | What it does |
 |---|---|---|
 | **Download** | The title is out, and [Prowlarr and a download client](Prowlarr-Integration) pass their connection tests | Performs your default planning mode — see below |
-| **In library** | Your library already has the title with playable files | Opens it in the [Library](Browsing-Your-Library) |
+| **In library** | Your library already has the title with playable files | The title's view shows **Play**, its seasons, Cast and Manage — the same view as in the [Library](Browsing-Your-Library) |
 | **Needs review** | A download plan for the title is waiting on you | Takes you to [Downloads](Searching-and-Downloading#download-plans) to approve or discard it |
 
 A title that isn't out yet, or has no indexer to search, offers no primary action — turn on **Notify you via Coming up** or **Auto-grab** instead and it arrives on its own.
