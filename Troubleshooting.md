@@ -189,7 +189,7 @@ The built-in policies:
 
 - **Background jobs** — finished jobs (completed, cancelled, or discarded) are deleted after 7 days, continuously.
 - **Diagnostic events** — the log events behind incidents are deleted after 30 days. **Resolved incidents** are deleted 90 days after resolution; open and acknowledged incidents are kept until you deal with them.
-- **Pursuit and tracking activity logs** — the per-step activity events behind downloads and release tracking are deleted after 90 days. The download records themselves are kept.
+- **Pursuit activity logs** — the per-step activity events behind downloads are deleted after 90 days. The download records themselves are kept.
 - **Search corpus** — cached indexer search results are deleted after 30 days, continuously.
 - **Image download queue** — bookkeeping for finished artwork downloads clears after 7 days; entries nothing has touched for 30 days are dropped. The artwork files themselves are never deleted by this — only removing the title removes its images.
 - **Update staging files** — leftovers from interrupted update attempts are removed after 2 days.
