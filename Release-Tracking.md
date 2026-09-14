@@ -32,7 +32,7 @@ The status pills:
 | **Tracked** | Dated, but won't auto-grab (Auto-grab is off for it, your Download button default asks first, or Prowlarr isn't configured) |
 | **In theaters** | A movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one |
 
-Click any row to open the title — its release dates beside the two switches, and recent activity. It has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it. Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same timeline and switches there.
+Click any row to open the title — its release dates beside the two switches. It has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it. Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same timeline and switches there.
 
 A movie with both a digital and a physical date grabs **once**. In the timeline the earliest date shows **Will grab**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
 

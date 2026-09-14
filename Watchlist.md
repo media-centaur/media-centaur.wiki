@@ -43,7 +43,7 @@ With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to ac
 
 ## Opening a title
 
-A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too. Once the title is tracked, calendar changes TMDB posts show as recent activity beneath.
+A row opens a detail view with the title's backdrop and logo, its type, year, runtime or season count, then the synopsis, director, rating and genres — the same facts a title in your library shows. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too.
 
 Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same release timeline and switches there.
 
