@@ -44,6 +44,21 @@ The installed systemd unit sources this file automatically. Restart the service 
 
 TMDB's rate limit is 50 requests per second per key — well above anything Media Centaur generates. No action needed on your side.
 
+## Caching
+
+Media Centaur caches TMDB responses and honours TMDB's own freshness headers, so repeated lookups of the same title are answered locally. A cached answer costs no request and is not rate-limited.
+
+To see which lookups actually reach TMDB, open the Console (press `` ` `` on any page, or go to `/console`) and filter to the **tmdb** component. Each line ends with where the answer came from:
+
+| Line ends with | What happened |
+|---|---|
+| `— from cache` | Answered locally. No request to TMDB. |
+| `— from TMDB` | Fetched. One request. |
+| `— revalidated with TMDB` | The cached copy had gone stale, so Media Centaur asked TMDB whether it had changed. One request, usually a small one. |
+| `— refetched from TMDB` | Fetched past a still-fresh cached copy, on purpose. One request. |
+
+The Status page's **Connections** tile shows the same split as counts over the last fifteen minutes.
+
 ## Attribution
 
 This product uses the TMDB API but is not endorsed or certified by TMDB. Artwork is downloaded from TMDB's CDN for local cache; remember their terms of use if you redistribute.
