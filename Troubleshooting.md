@@ -48,6 +48,7 @@ Common causes:
 - Confirm the directory is listed in **Settings → Library → Media Directories**.
 - Confirm the **File watching** toggle is on in **Settings → Services**.
 - Confirm the file is actually *inside* a media directory (not a symlink into one — inotify doesn't follow symlinks reliably).
+- Check that no **Ignore rule** covers it: **Settings → Library → Ignore rules**, either a path it sits under or a folder name anywhere above it.
 - Check the **Status** page (`/status`) and click the **File watching** tile. For each folder it shows what the watcher is actually doing (**v0.86.0 and later**):
   - **Last scan** — when it last looked and what it found, e.g. *"Last scan 2m ago · 1,432 files · 3 new"*. If this timestamp never advances, the watcher is stuck, not idle.
   - **Files settling** — a freshly added file is held briefly while it finishes copying before it's imported, shown as e.g. *"2 files settling"*. If you just dropped a file, this is the expected, healthy in-between state — give it a few seconds.
@@ -68,6 +69,14 @@ Persist it by adding `fs.inotify.max_user_watches = 524288` to `/etc/sysctl.conf
 If a file was added while the TMDB metadata service was briefly unreachable, older versions could detect the file but then quietly drop it — so it landed in neither your library nor the Review Queue. A related bug could record a single TV season twice, which blocked every episode of that show from importing.
 
 Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Library** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
+
+### Files I don't want keep showing up in the Review Queue
+
+Screen recordings, game captures and downloaded clips sitting in a media directory are video files, so Media Centaur tries to identify them and files what it can't match into the [Review Queue](Review-Queue). Add an **Ignore rule** for them in **Settings → Library → Ignore rules** — by path if they live in one folder, by folder name if that folder appears in several places.
+
+Adding the rule also clears what was already recorded for those files, including their Review Queue entries. Your files on disk are untouched.
+
+In **v1.30.0 and earlier** the rule only stopped *future* scans: anything already recorded under the ignored folder stayed in the Review Queue and was re-checked against TMDB on every restart. If you added a rule on an older version, the leftovers clear themselves the first time you start an updated build.
 
 ### I moved my media to a new drive and the library looks empty
 

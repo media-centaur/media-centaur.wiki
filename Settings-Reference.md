@@ -61,11 +61,14 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 Four cards; every control saves the moment you change it.
 
+Neither kind of ignore rule will accept a folder you have already imported titles from — it names how many files are involved and asks you to remove those titles from your library first. Adding a rule also clears anything Media Centaur had recorded under it, including files waiting in the [Review Queue](Review-Queue); your files on disk are untouched.
+
 | Card | Control | Notes |
 |---|---|---|
 | **Data directory** | **Location** (text, commits on Enter or when you leave the field) | Where Media Centaur keeps app-managed files that are not part of your library: artwork for tracked-but-not-owned titles, cached TMDB and app art, and the width derivatives the pages serve. Defaults to the folder the database lives in. Changing it does not move existing files. |
 | **Media directories** | **Add** / edit / remove rows; **Scan now** | Directories Media Centaur monitors for video files, each with an optional display name and images directory (artwork cache location), edited in a dialog. Scan now forces a full re-scan of every directory — useful after bulk file moves. |
-| **Excluded directories** | A list: type an absolute path and press **Add**; **Remove** on a row | Specific paths (and their subtrees) inside a media directory that are never scanned. The path is checked as you type (must be absolute, must exist, not already listed). To ignore folders by name wherever they appear, see **Media Import → Ignored folder names**. |
+| **Ignore rules** | **By path** — a list: type an absolute path and press **Add**; **Remove** on a row | A path and everything under it, never scanned. Checked as you type: must be absolute, must exist, must sit inside one of your media directories, not already listed. |
+| | **By folder name** — same list idiom | A folder name ignored wherever it appears in your media (e.g. `Sample`). Matched without regard to case. |
 | **Cleanup** | **Keep a missing file's entry for** (stepper, default 30 days) | How long library records for files on disconnected or unmounted drives are kept before cleanup. Explicitly deleted files are removed immediately regardless. Rungs: every day to 14, then 15, 20, 25, 30, 45, 60, 90. |
 | | **Recent changes window** (stepper, default 3 days) | How many days back the Status page's recent changes look. Same rungs. |
 
@@ -164,12 +167,11 @@ See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download
 
 ### Media Import
 
-Three cards; every control saves the moment you change it.
+Three cards; every control saves the moment you change it. Ignored folder names moved to **Library → Ignore rules**, alongside the path-based half.
 
 | Card | Control | Notes |
 |---|---|---|
 | **Extras folder names** | A list: type a name and press **Add**; **Remove** on a row | Folder names found within your media treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, …). Files inside link to the parent movie as extras. |
-| **Ignored folder names** | Same list idiom | Folder names ignored wherever they appear within your media (e.g. `Sample`). To exclude a specific path, use **Library → Excluded directories**. |
 | **Matching** | **Auto-approve threshold** (stepper, 0.50–1.00 by 0.05, default 0.85) | A TMDB match scoring at least this confidence goes to the library on its own; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive. |
 | | **Artwork resolution** (*4K* / *1080p*, default 4K) | The size background artwork (backdrops) is downloaded at: 4K (3840×2160) for the sharpest full-screen art on high-resolution displays, 1080p (1920×1080) for smaller downloads. Applies to newly downloaded artwork; existing artwork keeps its size until refreshed (Maintenance → Re-fetch backdrops). Posters and thumbnails always use a display-appropriate size. |
 
