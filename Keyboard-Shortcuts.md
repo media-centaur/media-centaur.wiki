@@ -32,7 +32,6 @@ Quick reference. For the full walk-through (gamepad bindings, mpv controls, univ
 ### System
 | Action | Key | Gamepad |
 |---|---|---|
-| Toggle console | `` ` `` | (unset) |
 
 ## In mpv (during playback)
 

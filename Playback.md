@@ -57,7 +57,7 @@ This avoids the older silent-failure mode where pressing Play on an unmounted fi
 
 If mpv refuses to open a file (bad codec, stale mount, unreadable file), Media Centaur surfaces the actual error in a flash message — for example *"Failed to recognize file format."* or *"Error opening input file"* — instead of silently doing nothing. When the error looks like a missing file, the message includes a hint to check that the underlying drive is mounted.
 
-mpv's full diagnostic output is also captured to the **Console** drawer (filter to `:playback`) and the systemd journal, so you can investigate after the fact without re-running.
+mpv's full diagnostic output is also captured to **Status → Playback** (and to `/console` under the `playback` component) and to the systemd journal, so you can investigate after the fact without re-running.
 
 ## Multiple concurrent playback
 

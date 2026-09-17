@@ -1,6 +1,8 @@
 # Troubleshooting
 
-The Console drawer (press `` ` `` backtick from any page) is your first stop — every subsystem's logs flow into it, tagged by component, filterable live.
+**Status** is your first stop. Open a subsystem there — file watching, media import, downloads, metadata — and its **Technical logs** section shows what that part of the app has recently been doing. **Status → System** also carries the service's systemd journal, which survives restarts and is where to look after a crash.
+
+For everything at once, `/console` holds the full log stream with filtering by component, level and text. Type the address; nothing links to it.
 
 ## Reset by re-running the installer
 
@@ -54,7 +56,7 @@ Common causes:
   - **Files settling** — a freshly added file is held briefly while it finishes copying before it's imported, shown as e.g. *"2 files settling"*. If you just dropped a file, this is the expected, healthy in-between state — give it a few seconds.
   - **A reason when a folder is unavailable** — instead of a bare *"unavailable"*, you'll see why: *"drive not mounted — waiting for it to come back"* (re-attach the drive) or *"inotify-tools not installed — live detection off"* (install it, below).
 - Press **Scan now** in **Settings → Library** to force a full re-scan of every media directory.
-- Open the Console (`` ` ``), filter to `:watcher`, and watch for events as you drop a file in.
+- Open **Status → File watching**, expand **Technical logs**, and watch for events as you drop a file in.
 
 Linux kernel limits can bite large libraries. If inotify reports "watch limit reached", raise it:
 
@@ -163,7 +165,7 @@ Activity only moves when a relay is connected and both people have added each ot
 ## The UI feels stale
 
 - A LiveView reconnect usually fixes it — reload the page.
-- If reloads don't help, open the Console (`` ` ``) and flip on the `:phoenix` and `:live_view` filter chips (hidden by default) — any realtime connection errors will show up there.
+- If reloads don't help, open `/console` and flip on the `phoenix` and `live_view` filter chips (hidden by default) — any realtime connection errors will show up there. These are framework logs, so they appear only on `/console`, not on Status.
 
 ## The Updates tile on the Status page is amber or red
 
@@ -214,7 +216,7 @@ The sweep runs once a day in the early morning (UTC). You don't need to do anyth
 
 - What you expected.
 - What actually happened.
-- The last ~50 Console entries (Console drawer → menu → export).
+- The recent log lines from the affected subsystem on **Status**, or a download from `/console`.
 - `journalctl --user -u media-centaur.service -n 200 --no-pager` output (scrub for anything sensitive before sharing).
 
 Reports help the project.

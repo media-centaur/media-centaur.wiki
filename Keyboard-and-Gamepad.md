@@ -39,7 +39,6 @@ All bindings shown here are **defaults**. Every one of them can be remapped at *
 | `Esc` | B (button 1) | Back — close the open dialog, or jump to the main menu; press it in the menu to return to where you were |
 | `Backspace` | Y (button 3) | Clear — clear the current search or filter |
 | `Tab` / `Shift+Tab` | — | Walk focus through the page (web default) |
-| `` ` `` | — | Toggle the Console drawer |
 
 ### Zones
 

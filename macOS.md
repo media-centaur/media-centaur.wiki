@@ -94,7 +94,7 @@ When something breaks, an issue with this is gold:
 
 - Your macOS version and chip (e.g. *macOS 15.3, M2*).
 - What you ran and what happened (copy the terminal output, or the in-app
-  Console — press `` ` `` or open `/console`).
+  logs — open a subsystem on **Status**, or go to `/console`).
 - Whether it's install, first run, playback (mpv), or update.
 
 👉 [Open a `[macOS]` issue](https://github.com/media-centaur/media-centaur/issues/new?labels=macos)

@@ -30,4 +30,4 @@ In **Manage** mode, clicking a card opens it for editing (name and command), and
 
 The command is started detached, in its own session — it keeps running if Media Centaur restarts, and closing Media Centaur never closes the app. There is no "running" indicator and no close button: for Steam games the Steam client owns the process, so Media Centaur genuinely can't know whether the game is still open, and it doesn't pretend otherwise for other apps either.
 
-If a launch appears to do nothing, run the app's command in a terminal — whatever error it prints there is the actual problem. Launch attempts are also logged in the [Console](Troubleshooting) under the `apps` component.
+If a launch appears to do nothing, run the app's command in a terminal — whatever error it prints there is the actual problem. Launch attempts are also logged — see **Status → System**, or `/console` filtered to the `apps` component ([Troubleshooting](Troubleshooting)).

@@ -48,7 +48,7 @@ TMDB's rate limit is 50 requests per second per key — well above anything Medi
 
 Media Centaur caches TMDB responses and honours TMDB's own freshness headers, so repeated lookups of the same title are answered locally. A cached answer costs no request and is not rate-limited.
 
-To see which lookups actually reach TMDB, open the Console (press `` ` `` on any page, or go to `/console`) and filter to the **tmdb** component. Each line ends with where the answer came from:
+To see which lookups actually reach TMDB, open **Status → Metadata** and expand **Technical logs**, or go to `/console` and filter to the **tmdb** component. Each line ends with where the answer came from:
 
 | Line ends with | What happened |
 |---|---|
