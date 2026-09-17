@@ -40,7 +40,15 @@ When something can't be found at all, the gap banner states what the search actu
 
 TV plans show the same diagnosis summed across the missing episodes (with the episode list in the evidence line); the rejected-release list is currently movie-only.
 
-The search itself runs **broadest-first**: one search for an all-in-one release, then season packs, then individual episodes — and each deeper step only runs for episodes the broader steps left uncovered (or left as a too-small slice of a pack). A ten-season show whose season packs are all available costs a couple of dozen indexer searches, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered. Once the plan is ready that narration folds into a collapsed **How we searched** line at the bottom of the board — the verdict and the grid carry the story; the step-by-step is there when you want the receipts. A search in progress can be stopped with one press of **Stop searching** (nothing has been grabbed, so there is nothing to confirm); it takes effect within one search, not at the end of the ladder.
+The search itself starts at the **scope that fits what you asked for** — measured against the **Season packs** slider under Settings → Acquisition, which says how much of a pack you must want before it is taken automatically:
+
+| You want | First search | Then, only for what is still missing |
+|---|---|---|
+| One episode, or a few scattered ones | each episode on its own | its season pack, then a complete-series pack — as offers to grab, never automatically |
+| Most or all of a season | the season pack | the remaining episodes one by one; a complete-series pack as an offer |
+| Several seasons or the whole show | one all-in-one release | season packs, then episodes, for whatever it left uncovered |
+
+Each step only runs for episodes the steps before it left uncovered, and the search stops as soon as nothing is missing: one wanted episode whose single exists costs one indexer search. A ten-season show whose season packs are all available costs a couple of dozen, not hundreds. While the plan is being worked out, an expectation panel on the board narrates exactly this: what will happen, which step is running, what each finished step changed, and which steps were skipped because everything was already covered. Once the plan is ready that narration folds into a collapsed **How we searched** line at the bottom of the board — the verdict and the grid carry the story; the step-by-step is there when you want the receipts. A search in progress can be stopped with one press of **Stop searching** (nothing has been grabbed, so there is nothing to confirm); it takes effect within one search, not at the end of the run.
 
 When you pick a title in media mode, the plan opens in a modal:
 
