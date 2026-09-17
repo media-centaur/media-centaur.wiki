@@ -52,7 +52,7 @@ To stop, turn the switch off, or remove the title from your list with the bookma
 
 ## Automatic downloads
 
-When Prowlarr + a download client are configured and tested green, release tracking can download new episodes and movies for you. As tracked releases air, Media Centaur batches what's newly available into a **download plan** — the same plan you'd get from a manual search (see [Searching & Downloading](Searching-and-Downloading)) — so a whole season dropping at once is consolidated into a season pack instead of ten separate downloads.
+When Prowlarr + a download client are configured and tested green, release tracking can download new episodes and movies for you. As tracked releases air, Media Centaur batches what's newly available into a **download plan** — the same plan you'd get from a manual search (see [Searching & Downloading](Searching-and-Downloading)) — so a whole season dropping at once is consolidated into a season pack instead of ten separate downloads. A single new episode is never taken as a season pack: the plan searches for that episode on its own, and when only a pack has it, the pack is offered on the plan board for you to accept.
 
 A plan is made only for a title with **Auto-grab** on. What happens to it is your Download button default under **Settings → Acquisition** — the same choice a manual download uses:
 
