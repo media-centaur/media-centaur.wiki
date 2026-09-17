@@ -76,6 +76,8 @@ Each live download on the Activity tab carries its own ✕, and so does every ro
 
 A multi-episode plan is **one** pursuit with a board showing each episode's progress — a season pack downloads as a single unit covering all of them. As files arrive, each one checks off exactly its own episode; the pursuit completes only when everything you asked for has landed.
 
+When a pursuit needs you to pick a release — you asked for alternatives, or it ran out of attempts — the list on its card holds only releases that contain the episode it is chasing, found with the same searches the plan runs: the episode's own term first, then its season and the whole show. A season pack or a complete-series release is labelled as one, because picking it downloads the whole pack; for a multi-episode pursuit, a pack also covers every other episode of the pursuit it contains, and their own searches stop. A pursuit that has searched for a week without finding the episode on its own looks for a pack once before giving up, and if one has it the card says so: **Only a pack has this episode. Picking it downloads the whole pack.**
+
 ## Related
 
 - **[Prowlarr Integration](Prowlarr-Integration)** — required setup, grab lifecycle.
