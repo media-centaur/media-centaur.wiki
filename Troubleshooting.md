@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Status** is your first stop. Open a subsystem there — file watching, media import, downloads, metadata — and its **Technical logs** section shows what that part of the app has recently been doing. **Status → System** also carries the service's systemd journal, which survives restarts and is where to look after a crash.
+**Status** is your first stop. Open a subsystem there — file watching, media import, downloads, metadata — and its **Technical logs** section shows what that part of the app has recently been doing. **Status → System** also carries the service's systemd journal, which survives restarts and is where to look after a crash. It reads only while you have the section open. If the lines stop arriving — the service restarting under an open panel will do that — **Reconnect** starts the reader again without closing the page.
 
 For everything at once, `/console` holds the full log stream with filtering by component, level and text. Type the address; nothing links to it.
 
