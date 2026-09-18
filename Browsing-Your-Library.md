@@ -68,7 +68,7 @@ Episodes you don't have a file for appear as dim rows in their place, so a hole 
 
 Once something is fetching an episode — whether you clicked it or release tracking went after it — the row says **Downloading** and stops being clickable, so you can't queue the same episode twice. Stop that download and the row goes back to being a gap you can click; let it finish and the episode becomes an ordinary row you can play.
 
-At the end of the season list, **Download more of this show** opens the search picker for the whole series, with the seasons you already own greyed out. That's the way to pick up a season you don't have at all — those never appear in the episode list, which only shows what's on disk.
+At the end of the season list, **Download more of this show** opens the search picker for the whole series, with the seasons you already own greyed out. That's the way to pick up a season you don't have at all — those never appear in the episode list, which only shows what's on disk. It's there while something is still missing: a gap in a season you own, or a season the library holds none of. Once you have every episode of every season the show has, the link is gone. An episode that hasn't aired yet doesn't count as missing, and a series with no TMDB match shows the link either way, because there's no season count to check against.
 
 Both need an indexer and a download client configured ([Prowlarr Integration](Prowlarr-Integration), [Download Clients](Download-Clients)); without them the dim rows are just markers. Seasons imported before this shipped carry no episode list, so their gaps stay hidden until you run **Refresh episode lists** under [Settings → Maintenance](Settings-Reference#maintenance).
 
