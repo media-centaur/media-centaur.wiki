@@ -40,6 +40,19 @@ The installed systemd unit sources this file automatically. Restart the service 
 - Downloads artwork (poster, backdrop, logo, thumb) directly from TMDB's image CDN.
 - Checks for upcoming releases and new seasons once a day for Release Tracking.
 
+## When TMDB can't answer
+
+If TMDB stops answering, rejects your key, or rate-limits us, Media Centaur
+stops asking rather than retrying into the dark: the periodic refresh of
+tracked titles is skipped and artwork is served from what has already been
+downloaded. It re-checks every five minutes and picks up where it left off as
+soon as TMDB answers again — the refresh it skipped runs immediately.
+
+While it lasts, **Status → Connections** carries the reason (*TMDB is
+unreachable*, *TMDB rejected the API key*, *TMDB is rate-limiting requests*)
+and the TMDB row's last column reads *Down since HH:MM*. Your library and its
+existing artwork are unaffected; only new metadata waits.
+
 ## Rate limits
 
 TMDB's rate limit is 50 requests per second per key — well above anything Media Centaur generates. No action needed on your side.
