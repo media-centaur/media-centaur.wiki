@@ -70,7 +70,7 @@ To see which lookups actually reach TMDB, open **Status → Metadata** and expan
 | `— revalidated with TMDB` | The cached copy had gone stale, so Media Centaur asked TMDB whether it had changed. One request, usually a small one. |
 | `— refetched from TMDB` | Fetched past a still-fresh cached copy, on purpose. One request. |
 
-The Status page's **Connections** tile shows the same split as counts over the last fifteen minutes.
+The Status page's **Connections** tile shows the same split over time: on the TMDB chart, what went out is the grey part of each bar and what the cache answered is the faint segment above it, with the totals beside the chart for whichever window you pick.
 
 ## Attribution
 
