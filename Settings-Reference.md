@@ -157,12 +157,6 @@ Applied to every release Auto-grab takes — see [Release Tracking → Automatic
 | **Season packs** | 5–100 % in steps of 5. A season or series pack is taken only when you want at least this share of the episodes it contains; below it, episodes are grabbed one by one and an over-broad pack is offered as a one-click choice on the plan rather than grabbed for you. | 75 % |
 | **Search attempts** | 1–50. Failed search cycles before a release is given up on. | 12 |
 
-**Release tracking**
-
-| Setting | Options | Default |
-|---|---|---|
-| **Check TMDB for new release dates** | 1, 2, 3, 4, 6, 8, 12 or 24 hours. A change applies after the current cycle finishes. | 6 h |
-
 See [Prowlarr Integration](Prowlarr-Integration) and [Download Clients](Download-Clients).
 
 ### Media Import
@@ -213,7 +207,7 @@ Recoverable repair actions for the library's metadata and cached artwork — eve
 - **Refresh episode lists** — asks TMDB which episodes each season contains and stores the list, including episodes you have no file for. A season's episode list is what lets a series' *Episodes* view tell an episode you're missing from one that hasn't aired yet — a missing one is a dim row you can click to download, an unaired one shows its air date instead. Only seasons you don't already have in full are checked, so re-running is cheap. Seasons imported before this shipped carry no list until you run it; until then their gaps aren't shown.
 - **Re-derive bonus-feature names** — re-reads each bonus feature's name from its file path, healing names left blank or wrong by an earlier naming bug. A badge shows how many names are currently blank. It re-reads from disk only — no internet access — and is safe to run anytime; it also picks up naming improvements shipped in an update. This same repair runs automatically in the background each time the app starts, so in most cases you never need the button.
 
-- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The button arms on the first press and runs on **Confirm**. To refresh just one title instead, use **Refresh artwork** in that title's Manage view (see [Browsing Your Library](Browsing-Your-Library)).
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The button arms on the first press and runs on **Confirm**. To refresh just one title instead, use **Refresh artwork** in that title's Manage view; **Refresh from TMDB** beside it asks TMDB about the title's dates and details again (see [Browsing Your Library](Browsing-Your-Library)).
 
 ### Danger Zone
 

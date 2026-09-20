@@ -38,9 +38,11 @@ A movie with both a digital and a physical date grabs **once**. In the timeline 
 
 Older bookmarks pointing at `/?zone=upcoming` redirect to `/incoming`. A bookmark to `/upcoming` no longer does as of v1.8.0 — point it at `/incoming`.
 
-## Tuning the schedule
+## When Media Centaur asks TMDB
 
-Tracking is enabled by default. Adjust how often Media Centaur refreshes from TMDB at **Settings → Acquisition → Release tracking → Refresh interval (hours)** (default 6). Smaller numbers mean fresher data and more TMDB calls; larger numbers mean less network traffic.
+Tracking is enabled by default, and there is nothing to tune. Media Centaur keeps one record of what TMDB last said about each tracked title and asks TMDB again only when something can have changed: the day after the title's next known date (an episode's air date, a film's release), or once a week when no date is known yet. A title whose releases are over — a film past its home release, a series that has ended — is not asked about again. Each check is a single small request that usually comes back "unchanged".
+
+To ask sooner, open the title and press **Refresh from TMDB** — on the **Manage** view for a title in your library, or under the tracking switches for a title you follow but don't own. The page tells you whether anything changed.
 
 ## Starting and stopping
 
@@ -86,4 +88,4 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 - **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking.
 - **[Searching & Downloading](Searching-and-Downloading)** — plans, pursuits, and the rest of the Incoming page.
 - **[Prowlarr Integration](Prowlarr-Integration)** — required for automatic downloads.
-- **[Settings Reference](Settings-Reference)** — refresh interval, auto-acquisition quality settings.
+- **[Settings Reference](Settings-Reference)** — auto-acquisition quality settings.

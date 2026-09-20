@@ -94,8 +94,8 @@ Caveats: a file you *renamed* or re-encoded no longer matches and is imported as
 - Filter the Console to `:tmdb` and look for rate-limit or auth errors.
 - Files with generic names (`video.mkv`) won't match — rename them to something like `Sample Movie (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
 - Low-confidence matches wait in the [Review Queue](Review-Queue) — they don't go to the library until you confirm.
-- **Metadata and artwork stop updating** — when TMDB stops answering, rejects your API key, or rate-limits us, the app stops asking: the periodic refresh of tracked titles is skipped and artwork is served from what has already been downloaded. It re-checks every five minutes, and the refresh it skipped runs as soon as TMDB answers again. Your library and its existing artwork are unaffected; only new metadata waits.
-- Search results and title details are cached for as long as TMDB marks them fresh: about an hour for a search, about eight hours for details. A title added to TMDB in the last hour can be missing from a repeated search until that hour passes. The **Connections** tile on the Status page shows how many TMDB answers came from the cache.
+- **Metadata and artwork stop updating** — when TMDB stops answering, rejects your API key, or rate-limits us, the app stops asking: the scheduled checks of tracked titles are held and artwork is served from what has already been downloaded. It re-checks every five minutes, and the held checks run within a quarter of an hour of TMDB answering again. Your library and its existing artwork are unaffected; only new metadata waits.
+- Search results are cached for as long as TMDB marks them fresh, about an hour, so a title added to TMDB in the last hour can be missing from a repeated search until that hour passes. Title details are kept for good and asked about again only when a check is due, or when you press **Refresh from TMDB** on the title (see [Release Tracking](Release-Tracking)). The **Connections** tile on the Status page shows how many TMDB answers came from the cache.
 
 ## A title is missing its poster or has the wrong artwork
 
@@ -153,7 +153,7 @@ See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Do
 ## Release Tracking isn't showing anything
 
 - Release Tracking only tracks *follow-ups* to titles already in your library. If you haven't added anything yet, it's empty by design.
-- Filter the Console to `:release_tracking` and wait for the next refresh (default 24h) — or restart the service to trigger a fresh refresh on boot.
+- Open the title and press **Refresh from TMDB** to ask right now, or filter the Console to `:tmdb` and wait for the next check — the day after the title's next known date, or weekly when none is known. A restart runs a check pass at boot.
 
 ## Social and relays
 

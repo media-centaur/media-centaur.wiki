@@ -59,7 +59,7 @@ TMDB's rate limit is 50 requests per second per key — well above anything Medi
 
 ## Caching
 
-Media Centaur caches TMDB responses and honours TMDB's own freshness headers, so repeated lookups of the same title are answered locally. A cached answer costs no request and is not rate-limited.
+Media Centaur keeps one record of what TMDB last said about every title it knows — each title it tracks, lists or owns — and asks TMDB about a title again only when something can have changed: the day after the title's next known date, or once a week when none is known. A title whose releases are over is not asked about again. Each check sends the record's own validator, so TMDB answers "unchanged" in one small request unless something really changed. Searches are cached for as long as TMDB marks them fresh. A cached or stored answer costs no request and is not rate-limited.
 
 To see which lookups actually reach TMDB, open **Status → Metadata** and expand **Technical logs**, or go to `/console` and filter to the **tmdb** component. Each line ends with where the answer came from:
 
@@ -69,6 +69,8 @@ To see which lookups actually reach TMDB, open **Status → Metadata** and expan
 | `— from TMDB` | Fetched. One request. |
 | `— revalidated with TMDB` | The cached copy had gone stale, so Media Centaur asked TMDB whether it had changed. One request, usually a small one. |
 | `— refetched from TMDB` | Fetched past a still-fresh cached copy, on purpose. One request. |
+| `stored … — first contact` | The title's record was created from its first fetch. |
+| `checked … — unchanged` / `— changed` | A scheduled check, or **Refresh from TMDB**: one small request, and whether anything changed. The line ends with the next check's date, or *settled* when there will be none. |
 
 The Status page's **Connections** tile shows the same split over time: on the TMDB chart, what went out is the grey part of each bar and what the cache answered is the faint segment above it, with the totals beside the chart for whichever window you pick.
 
