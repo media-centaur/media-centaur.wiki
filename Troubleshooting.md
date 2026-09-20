@@ -211,6 +211,7 @@ The built-in policies:
 - **Search corpus** — cached indexer search results are deleted after 30 days, continuously.
 - **Image download queue** — bookkeeping for finished artwork downloads clears after 7 days; entries nothing has touched for 30 days are dropped. The artwork files themselves are never deleted by this — only removing the title removes its images.
 - **Update staging files** — leftovers from interrupted update attempts are removed after 2 days.
+- **TMDB titles and artwork** — the app's stored copy of a title's TMDB details, and its cached artwork, are removed 7 days after they were last fetched or used, once nothing refers to the title: not in your library, not on your list, not tracked, not being downloaded, not in a friend's activity.
 - **Library change log** — only the 100 most recent changes are kept.
 - **Absent files** — files missing for 30 days (with their drive confirmed present) are unlinked from the library; see [Adding Your Library](Adding-Your-Library).
 - **Watch history** — kept **forever** by design; remove individual entries from the History page if you want them gone.
