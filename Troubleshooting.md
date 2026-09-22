@@ -102,6 +102,7 @@ Caveats: a file you *renamed* or re-encoded no longer matches and is imported as
 - Open the title, switch to its **Manage** view, and click **Refresh artwork** to re-fetch its poster, backdrop, and logo from TMDB. New artwork appears in place as the download finishes — no page reload needed.
 - If the button does nothing useful, the title may not be matched to TMDB yet: use **Rematch** first (it needs a working TMDB connection — check **Settings → TMDB**).
 - To rebuild artwork across the whole library at once, use **Settings → Maintenance → Refresh image cache**.
+- A neutral block with the title's name in place of every poster and backdrop from one media directory, and no Play button on them, means the drive holding that directory is offline — a USB or network drive that is unplugged, or one that had not finished mounting when the app started. The Library page says which directory, and the **Storage** tile on the Status page shows it too. Nothing to do: within a couple of seconds of the drive mounting the artwork and the Play button return on their own, on every open page, without a reload.
 
 ## Playback: mpv won't open
 
