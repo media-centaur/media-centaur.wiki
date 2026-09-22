@@ -162,8 +162,8 @@ started, which is why **Grabbed** and **Downloading** are separate stages. A pur
 stays **Grabbed** for half an hour becomes **Not at your client**: the hand-off was accepted
 and the download never appeared, so a different release is the recovery.
 
-If a pursuit downloaded but never reached your library, it shows
-**"Downloaded — not landed"** instead of completing. The usual cause is a
+If a pursuit downloaded but never reached your library, it sits on
+**Downloaded — Finished at your download client. Importing, or already in your library.** instead of completing. The usual cause is a
 duplicate: you grabbed a different release of something already in your
 library, so the import had nothing new to add. Use **Change target** to try
 a different release, or **Cancel** to drop the pursuit.
