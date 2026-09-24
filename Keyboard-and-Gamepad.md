@@ -160,7 +160,18 @@ During a credits chapter (titled `Credits`, `End Credits`, `Outro`, etc.), a *Ne
 
 The UI accepts any XInput-compatible gamepad that the browser exposes via the Gamepad API. First button press activates gamepad mode; the on-screen focus indicator adjusts its styling accordingly.
 
-Gamepad button mapping follows the web standard layout (Xbox-style). "A" is the bottom face button, "B" is the right face button, etc.
+Button mapping follows the web standard layout (Xbox-style): "A" is the bottom face button, "B" is the right face button, and so on.
+
+Browsers do not all report a controller the same way. Chromium remaps known pads to the standard layout itself; Firefox on Linux often passes the raw device through instead, with the D-pad on an analog axis pair and Start several positions off. Media Centaur translates both, so the buttons do the same things either way — and a binding you set in one browser still works in the other.
+
+**Controller not detected in Firefox at all?** A Firefox installed as a snap or flatpak has no access to input devices until you grant it:
+
+```sh
+sudo snap connect firefox:joystick                                   # snap
+flatpak override --user --device=input org.mozilla.firefox           # flatpak
+```
+
+Restart Firefox afterwards. Press a button on the controller once the page is open — no browser reports a gamepad until it sees input from one.
 
 **Gamepad input only reaches Media Centaur while its window has focus.** If you leave Media Centaur open on one workspace and switch to a game (or any other window) on another, your controller drives the game, not Media Centaur — even when the Media Centaur window is still visible on a second monitor. Click back into the Media Centaur window to hand the controller back to it.
 
