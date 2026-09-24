@@ -58,11 +58,11 @@ The pill at the right of the tabs picks whose rows you see:
 | **Friends** | Your friends' only. |
 | **You** | Your own only — what you have broadcast. A review is always shared; a listing only while [Share your watchlist](#sharing-what-you-watch-and-list) is on. |
 
-The choice stays in the address, so coming back to Discovery returns to it.
+The choice stays in the address: a refresh, or coming back to Discovery from the sidebar, returns to it; switching to Watchlist or Friends and back through the tabs starts again at Everyone.
 
 A row shows:
 
-| Line | Content |
+| Part | Content |
 |---|---|
 | First | Who — the friend's name, or **You** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* (*want to watch* on your own row). |
 | Second | The title and its year, beside the poster. |
@@ -73,7 +73,7 @@ Hover a row for its toolbar:
 
 | Control | Does |
 |---|---|
-| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
+| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Notify you via Coming up or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
 | **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its rows back. |
 
@@ -83,7 +83,7 @@ Click anywhere else on the row to open the title view, which carries every other
 
 Past the newest fifty rows, **Show older** shows the next fifty.
 
-Not on the Feed: what anyone watches (the Friends tab has it), and activity from someone you removed. Under **Everyone** and **Friends**, until you have a relay and a friend, the tab explains what is missing and offers both steps; under **You** it says what will land there once you review or list a title.
+Not on the Feed: what anyone watches (the Friends tab has it), and activity from someone you removed. Under **Everyone** and **Friends**, until you have a relay and a friend, the tab explains what is missing and offers both steps; under **You** it says what will land there once you review or list a title, with a **Settings → Social** button for the sharing toggles.
 
 ## Friends
 
@@ -99,7 +99,7 @@ Not on the Feed: what anyone watches (the Friends tab has it), and activity from
 
 Every poster and name opens the title with that person's act at the top — *Sam watched S02E05 · 2h ago* — and the same actions as everywhere else. A friend who has shared nothing shows the header and footer only. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed. Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
+**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed; its header line is in the second person (*want to watch Show F*, *reviewed Movie B*). Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your Feed and from their card too, even if you were offline at the time.
 

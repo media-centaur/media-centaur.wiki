@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** (what your friends review and want to watch) and **Friends** (who you follow, and what they watch and list) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking).
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what they watch and list) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking).
 
 You put titles on the list and you take them off; nothing else does. Adding one costs nothing — no search, no download, no release calendar. Arming is a second, deliberate act.
 
@@ -12,7 +12,7 @@ Open the title and press the bookmark next to **Download** — outline when the 
 
 - **From a search** — click a result row in [media search](Searching-and-Downloading#the-search-box) to open the title. A row already on your list says **On your list**; one your library has says **In library**.
 - **From a title's page in the library** — the same bookmark sits in the row of controls next to Cast and Manage.
-- **From the Feed or a Friends card** — open a friend's title; the row keeps who it came from. The Feed entry's own **List** does the same in one click.
+- **From the Feed or a Friends card** — open a friend's title; the row keeps who it came from. The Feed row's own **List** does the same in one click.
 
 The bookmark takes a title off your list at any point — one click. That also stops tracking and auto-grab for it; the title's page stays open, so a second press puts it back and the calendar is fetched again.
 

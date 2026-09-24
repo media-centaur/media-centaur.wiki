@@ -94,7 +94,7 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### On the Discovery rows
 
-**Up**/**Down** walk the rows on the Watchlist tab; **Enter** / A opens the title. The Feed's entries are mouse-only for now.
+**Up**/**Down** walk the rows on the Watchlist tab; **Enter** / A opens the title. The Feed's rows and its scope pill are mouse-only for now.
 
 ### In the Discovery title view
 
