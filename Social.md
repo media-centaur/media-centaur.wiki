@@ -1,6 +1,6 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your identity, relays and sharing choices are under **Settings → Social**.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your identity, relays and sharing choices are under **Settings → Social**.
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
@@ -48,29 +48,42 @@ Turning one on shares from then on, not what you watched or listed before. Turni
 
 ## Feed
 
-**Discovery → Feed** is what your friends did, newest first: every review and every listing, one entry each. Two friends reviewing one title are two entries; a friend reviewing a title and then listing it is two entries. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of entries shown.
+**Discovery → Feed** is what you and your friends did, newest first: every review and every listing, one row each. Two friends reviewing one title are two rows; a friend reviewing a title and then listing it is two rows; your own review sits among them. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of rows shown.
 
-An entry shows:
+The pill at the right of the tabs picks whose rows you see:
+
+| Scope | Shows |
+|---|---|
+| **Everyone** | Every review and listing, yours and your friends', in one timeline. The default. |
+| **Friends** | Your friends' only. |
+| **You** | Your own only — what you have broadcast. A review is always shared; a listing only while [Share your watchlist](#sharing-what-you-watch-and-list) is on. |
+
+The choice stays in the address, so coming back to Discovery returns to it.
+
+A row shows:
 
 | Line | Content |
 |---|---|
-| First | The friend's name, what they did — *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* — and how long ago. |
+| First | Who — the friend's name, or **You** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* (*want to watch* on your own row). |
 | Second | The title and its year, beside the poster. |
-| Third | The friend's words, on a review that has any. Long reviews are cut at four lines; the title view has the whole text. |
+| Third | The words, on a review that has any. Long reviews are cut at four lines; the title view has the whole text. |
+| Right edge | How long ago. |
 
-Hover an entry for its toolbar:
+Hover a row for its toolbar:
 
 | Control | Does |
 |---|---|
 | **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
-| **Ignore** | Removes every entry for the title, from every friend, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its entries back. |
+| **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its rows back. |
 
-Click anywhere else on the entry to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and the friend's pennants.
+Your own rows carry **List** and **Download** only. To withdraw one of your own reviews or listings, open the row and use **Delete review** / **Delete listing** in the title view (see [Friends](#friends)); turning **Listed** off on your own listing withdraws it too.
 
-Past the newest fifty entries, **Show older** shows the next fifty.
+Click anywhere else on the row to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and the friend's pennants.
 
-Not on the Feed: what your friends watch (their card on the Friends tab has it), your own activity (your card), and activity from someone you removed. Until you have a relay and a friend, the tab explains what is missing and offers both steps.
+Past the newest fifty rows, **Show older** shows the next fifty.
+
+Not on the Feed: what anyone watches (the Friends tab has it), and activity from someone you removed. Under **Everyone** and **Friends**, until you have a relay and a friend, the tab explains what is missing and offers both steps; under **You** it says what will land there once you review or list a title.
 
 ## Friends
 
@@ -86,7 +99,7 @@ Not on the Feed: what your friends watch (their card on the Friends tab has it),
 
 Every poster and name opens the title with that person's act at the top — *Sam watched S02E05 · 2h ago* — and the same actions as everywhere else. A friend who has shared nothing shows the header and footer only. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed. Opening one of your own titles adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
+**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed. Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your Feed and from their card too, even if you were offline at the time.
 
@@ -94,7 +107,7 @@ Below the cards: **Add friend** takes a friend's npub and the name you want to s
 
 ## Where a friend's activity shows
 
-Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a heart on rose for Love, a thumbs up for Like, a thumbs down for Dislike, a speech bubble for a review without a verdict, an eye when they watched it, a bookmark when they want to watch it. **You** appears on your own reviews only — your own watching and listing never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Nick reviewed this*). The pennant appears on watchlist rows, search results on the Incoming page, and the title's view wherever it opens. A Feed entry flies none: each friend's action is its own entry there. Nothing else in the app says who did what — a friend's words are the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
+Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a heart on rose for Love, a thumbs up for Like, a thumbs down for Dislike, a speech bubble for a review without a verdict, an eye when they watched it, a bookmark when they want to watch it. **You** appears on your own reviews only — your own watching and listing never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Nick reviewed this*). The pennant appears on watchlist rows, search results on the Incoming page, and the title's view wherever it opens. A Feed row flies none: each action is its own row there. Nothing else in the app says who did what — a friend's words are the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
 
 ## Relay status
 
