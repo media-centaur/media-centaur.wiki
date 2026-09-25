@@ -102,7 +102,7 @@ Opening a row on the Watchlist tab, or a title on a Friends card, lands on its f
 
 ## In mpv (during playback)
 
-These come from the stock mpv configuration plus a small couch-mode layer shipped by Media Centaur.
+These come from mpv's stock bindings plus the features Media Centaur builds into the player: the track menu, night mode, Skip Intro and Next Episode. The built-in features load on every play from the app and need no installing; your own `~/.config/mpv/input.conf` overrides their keys. Turn one off with `~/.config/mpv/script-opts/media_centaur.conf` (`skip_intro=no`, `next_episode=no`, `track_menu=no`). If you copied the older `skip-intro.lua`, `next-episode.lua` or `track-menu.lua` into `~/.config/mpv/scripts/`, delete them or each button appears twice.
 
 ### Playback
 
@@ -131,14 +131,15 @@ These come from the stock mpv configuration plus a small couch-mode layer shippe
 
 | Key | Action |
 |---|---|
-| `TAB` | Toggle audio/subtitle track menu |
+| `TAB` | Toggle the track menu (Audio, Subtitles, Sound) |
+| `n` | Night mode on/off (the Sound column's first toggle) |
 | `a` | Cycle audio track |
 | `j` / `J` | Cycle subtitle track (forward / backward) |
 | `v` | Toggle subtitle visibility |
 | `z` / `Z` | Subtitle delay −0.1s / +0.1s |
 | `Ctrl+Z` | Audio delay ±0.1s |
 
-When the track menu is open: **Up/Down** to move within a column, **Left/Right** to switch columns (Audio ↔ Subtitles), **Enter** to apply, **Esc** or **Tab** to close.
+When the track menu is open: **Up/Down** to move within a column, **Left/Right** to switch columns (Audio, Subtitles, Sound), **Enter** to apply a track or flip a sound toggle, **Esc** or **Tab** to close. Sound choices are remembered per folder.
 
 ### Chapters & skip-intro
 
@@ -151,8 +152,7 @@ During a credits chapter (titled `Credits`, `End Credits`, `Outro`, etc.), a *Ne
 | Key | Action |
 |---|---|
 | `f` / `Enter` | Toggle fullscreen |
-| `Esc` / `Q` | Quit **and save position** |
-| `q` | Quit **without saving** position |
+| `Esc` / `q` / `Q` | Quit. Media Centaur saves your position as you watch, whichever key you use |
 | `<` / `>` | Previous / next playlist item |
 | `s` / `S` | Screenshot (with subs) / (video only) |
 

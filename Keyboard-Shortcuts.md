@@ -40,15 +40,15 @@ Quick reference. For the full walk-through (gamepad bindings, mpv controls, univ
 | `SPACE` | Play / pause |
 | `LEFT` / `RIGHT` | Seek −5s / +5s |
 | `DOWN` / `UP` | Seek −30s / +30s |
-| `TAB` | Audio / subtitle track menu |
+| `TAB` | Track menu (Audio, Subtitles, Sound) |
+| `n` | Night mode toggle |
 | `a` | Cycle audio track |
 | `j` | Cycle subtitle track |
 | `v` | Toggle subtitle visibility |
 | `f` / `Enter` | Fullscreen toggle |
 | `m` | Mute toggle |
-| `Esc` / `Q` | Quit and save position |
-| `q` | Quit without saving |
-| `Enter` (on intro) | Skip intro (when the pill is showing) |
+| `Esc` / `q` / `Q` | Quit (position is saved either way) |
+| `Enter` (on a button) | Skip Intro, or play the next episode, while the button shows |
 
 ## Universal remotes
 

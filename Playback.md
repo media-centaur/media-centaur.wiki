@@ -63,6 +63,26 @@ mpv's full diagnostic output is also captured to **Status → Playback** (and to
 
 Media Centaur can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.
 
+## Built into the player
+
+Media Centaur adds these to mpv on every play. Nothing to install.
+
+| Feature | What you get |
+|---|---|
+| Track menu | `TAB` opens Audio, Subtitles and a **Sound** column (night mode, dialogue boost). Sound choices are remembered per folder. `n` toggles night mode without opening the menu. |
+| Skip Intro | A button on intro chapters. **Enter** or a click jumps to the next chapter. |
+| Next Episode | A button while the credits roll when the next episode is queued, and a countdown in the last 20 seconds. See [Next episode](#next-episode). |
+
+They run only when Media Centaur starts mpv. Your own `~/.config/mpv/` (settings, key bindings, scripts) applies as usual; Media Centaur never writes there. To turn a feature off, create `~/.config/mpv/script-opts/media_centaur.conf`:
+
+```ini
+skip_intro=no
+next_episode=no
+track_menu=no
+```
+
+If you copied `skip-intro.lua`, `next-episode.lua` or `track-menu.lua` into `~/.config/mpv/scripts/` from an earlier version, delete them, or each button appears twice. **Status → Playback** names them while they are present.
+
 ## Controls
 
 While mpv is running, you drive playback from the keyboard / remote / gamepad directly. See **[Keyboard & Gamepad](Keyboard-and-Gamepad)** for the full list.
@@ -74,10 +94,10 @@ The highlights:
 | `SPACE` | Play / pause |
 | `LEFT` / `RIGHT` | Seek −5s / +5s |
 | `DOWN` / `UP` | Seek −30s / +30s |
-| `TAB` | Audio / subtitle track selector |
+| `TAB` | Audio / subtitle track menu |
+| `n` | Night mode |
 | `f` | Toggle fullscreen |
-| `ESC` / `Q` | Quit and save position |
-| `q` | Quit without saving |
+| `ESC` / `q` / `Q` | Quit. Position is saved either way. |
 
 ## After mpv closes
 
