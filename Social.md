@@ -48,7 +48,7 @@ Turning one on shares from then on, not what you watched or listed before. Turni
 
 ## Feed
 
-**Discovery → Feed** is what you and your friends did, newest first: every review and every listing, one row each. Two friends reviewing one title are two rows; a friend reviewing a title and then listing it is two rows; your own review sits among them. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of rows shown.
+**Discovery → Feed** is what you and your friends did, newest first: every review and every listing, one row each. A row is the person's initial in a circle (yours is filled blue), the title's poster, who did what with the title's name and year, the review's words when there are any, and how long ago at the row's right edge. Two friends reviewing one title are two rows; a friend reviewing a title and then listing it is two rows; your own review sits among them. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of rows shown. Beside the Feed, a rail shows the same person cards the Friends tab has, three titles each, newest activity first; press one to open that person on the Friends tab.
 
 The pill at the right of the tabs picks whose rows you see:
 
@@ -87,19 +87,11 @@ Not on the Feed: what anyone watches (the Friends tab has it), and activity from
 
 ## Friends
 
-**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. Each card:
+**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's initial in a circle and their name, and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph turns gold when two or more friends did that same thing with that title. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
 
-| Part | Shows |
-|---|---|
-| Header | The name, and on the right the person's latest act — *watched S02E05 of Sample Show · 2h ago*, *reviewed Movie B · 3d ago*, *wants to watch Show F · 1w ago*. |
-| **Recently watched** | Up to five posters of what they finished, newest first; a series shows the latest episode on the poster. **all N** shows the rest in place. |
-| **Wants to watch** | Titles on their watchlist, by name; **N more** shows the rest. |
-| **Reviewed** | Titles they reviewed, by name, with a thumbs down (Dislike), a thumbs up (Like) or a heart (Love) when the review gives a verdict. |
-| Footer | The friend's key, when you added them, and **Remove friend**. |
+Press a card to open it in place: every title as a row — *watched S02E05 of Sample Show*, *reviewed Movie B*, *wants to watch Show F* — with its glyphs and how long ago, then the friend's key, when you added them, and **Remove friend**. Press a poster or a row to open the title with that person's latest act at the top and the same actions as everywhere else. A friend who has shared nothing shows the name alone; nothing says what a person chooses not to share. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-Every poster and name opens the title with that person's act at the top — *Sam watched S02E05 · 2h ago* — and the same actions as everywhere else. A friend who has shared nothing shows the header and footer only. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
-
-**Your card** shows what your friends see about you: what you reviewed, and — once sharing is on — what you watched and listed; its header line is in the second person (*want to watch Show F*, *reviewed Movie B*). Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
+**Your card** is your acts like anyone's — what you reviewed, and, once sharing is on, what you watched and listed — behind the filled blue circle; opened, its rows are in the second person (*want to watch Show F*, *reviewed Movie B*). Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your Feed and from their card too, even if you were offline at the time.
 
