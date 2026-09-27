@@ -1,6 +1,6 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your identity, relays and sharing choices are under **Settings → Social**.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**.
 
 Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
 
@@ -10,7 +10,8 @@ Activity travels over [Nostr](https://nostr.com) relays that you choose.
 
 - Your install has one **identity**: a key pair. The public half is your **npub** — the thing friends add. The private half is your **secret key** (`nsec1…`); anyone who has it can publish as you.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries.
-- A **friend** is a public key you follow, under a name you choose. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
+- Your **profile** is the name your friends see you under. You set it under **Settings → Social → Your profile**; it is sent to your relays like any other message, and a newer one replaces the old one for everyone.
+- A **friend** is a public key you follow. You see them under the name they publish in their profile, or under a name you give them yourself, which only you see and which takes its place. A friend with neither shows as **Unnamed**. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
 - An **activity** is one signed message about one title. Three kinds:
   - A **review**: the title, your verdict if you give one — **Dislike**, **Like** or **Love** — and your words if you write any, up to 500 characters. Neither is required. Reviewing the same title again replaces your earlier message rather than adding a second one.
   - **Watched**: you finished a movie, or an episode of a series. On a series the message names the episode, and finishing the next one replaces it — your friends see the latest episode you finished, not every one. Sent only while **Share what you watch** is on.
@@ -21,11 +22,11 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 ## Setup
 
 1. Turn on **Discovery** under **Settings → Preferences**.
-2. Open **Settings → Social**. Your identity is created the first time you open the section. Press **Copy** beside your npub under **Your identity** and give it to your friends.
+2. Open **Settings → Social**, type your name under **Your profile** and press **Create profile**. This creates your identity; **Your identity**, **Relays** and **Sharing** appear below. Press **Copy** beside your npub under **Your identity** and give it to your friends.
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
-4. Open **Discovery → Friends** and paste a friend's npub, give them a name, and press **Add friend**. The name is local — only you see it.
+4. Open **Discovery → Friends**, paste a friend's npub and press **Add friend**. The name field is optional: leave it empty to see the name they publish, or fill it to see them under your own name for them. Only you see that name.
 
-Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend.
+Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Your profile** and press **Save**.
 
 ## Reviewing a title
 
@@ -64,7 +65,7 @@ A row shows:
 
 | Part | Content |
 |---|---|
-| First | Who — the friend's name, or **You** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* (*want to watch* on your own row). |
+| First | Who — **You**, the friend's name (yours for them, else the one they publish), or **Unnamed** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* (*want to watch* on your own row). |
 | Second | The title and its year, beside the poster. |
 | Third | The words, on a review that has any. Long reviews are cut at four lines; the title view has the whole text. |
 | Right edge | How long ago. |
@@ -87,15 +88,15 @@ Not on the Feed: what anyone watches (the Friends tab has it), and activity from
 
 ## Friends
 
-**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's initial in a circle and their name, and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph turns gold when two or more friends did that same thing with that title. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
+**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's initial in a circle and their name (a person glyph in place of the initial for someone **Unnamed**), and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph turns gold when two or more friends did that same thing with that title. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
 
-Press a card to open it in place: every title as a row — *watched S02E05 of Sample Show*, *reviewed Movie B*, *wants to watch Show F* — with its glyphs and how long ago, then your name for the friend, which you can change (**Rename** saves it), the friend's key, when you added them, and **Remove friend**. Press a poster or a row to open the title with that person's latest act at the top and the same actions as everywhere else. A friend who has shared nothing shows the name alone; nothing says what a person chooses not to share. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
+Press a card to open it in place: every title as a row — *watched S02E05 of Sample Show*, *reviewed Movie B*, *wants to watch Show F* — with its glyphs and how long ago, then your name for the friend, which you can change (**Rename** saves it; the empty field shows the name it replaces, and saving it empty goes back to the name they publish), the friend's key, when you added them, and **Remove friend**. Press a poster or a row to open the title with that person's latest act at the top and the same actions as everywhere else. A friend who has shared nothing shows the name alone; nothing says what a person chooses not to share. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
-**Your card** is your acts like anyone's — what you reviewed, and, once sharing is on, what you watched and listed — behind the filled blue circle; opened, its rows are in the second person (*want to watch Show F*, *reviewed Movie B*). Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, and reviews v0.6.0 or later the same way. See [Social Protocol](Social-Protocol).
+**Your card** is your acts like anyone's — what you reviewed, and, once sharing is on, what you watched and listed — behind the filled blue circle; opened, its rows are in the second person (*want to watch Show F*, *reviewed Movie B*). Opening one of your own titles here, or one of your own rows on the Feed, adds **Delete review** / **Delete watched activity** / **Delete listing**, which withdraws it: it leaves every relay, your friends' Feed and Friends tab, and your card. Do the act again to bring it back. Deletion needs a relay that carries deletions — [social-relay](Hosting-a-Private-Relay) v0.3.0 or later; an older one answers *blocked: kind 5 is not stored by this relay* on the relay row and keeps the copy until it is upgraded, at which point Media Centaur sends the deletion again on its own. Watched messages need v0.4.0 or later, listings v0.5.0 or later, reviews v0.6.0 or later, and your profile v0.7.0 or later the same way. See [Social Protocol](Social-Protocol).
 
 A friend deleting their activity removes it from your Feed and from their card too, even if you were offline at the time.
 
-Below the cards: **Add friend** takes a friend's npub and the name you want to see them under. The name is local — only you see it. Adding a friend you already have changes nothing; rename them from their card.
+Below the cards: **Add friend** takes a friend's npub and, optionally, a name you want to see them under instead of the one they publish. Only you see that name. Adding a friend you already have changes nothing; rename them from their card.
 
 ## Where a friend's activity shows
 
@@ -130,7 +131,7 @@ To move the identity to another machine:
 2. Paste the `nsec1…` value into **Replace with another secret key**.
 3. Press **Replace identity**. The button becomes **Click again to replace** — press it again to confirm.
 
-Your npub updates immediately and relay connections re-sign with the new key. Friends do not need to re-add you. The old key is gone from this install once replaced, so keep the backup until you are sure.
+Your npub updates immediately and relay connections re-sign with the new key. Friends do not need to re-add you. The profile you saved under the key comes back from your relays once they connect; if it never reached a relay, save your name again under **Your profile**. The old key is gone from this install once replaced, so keep the backup until you are sure.
 
 ## The wire protocol
 
@@ -144,7 +145,7 @@ Any other relay that supports NIP-42 authentication with a pubkey allowlist work
 
 ## Troubleshooting
 
-Common failures — a relay stuck on **Rejected** or **Not connected**, or a friend's activity never arriving — are covered under [Troubleshooting → Friends and relays](Troubleshooting#friends-and-relays).
+Common failures — a relay stuck on **Rejected** or **Not connected**, a friend's activity never arriving, or a friend shown as **Unnamed** — are covered under [Troubleshooting → Friends and relays](Troubleshooting#social-and-relays).
 
 ## Related
 

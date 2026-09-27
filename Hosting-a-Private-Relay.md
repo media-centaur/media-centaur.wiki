@@ -1,6 +1,6 @@
 # Hosting a Private Relay
 
-A private relay keeps your group's activity between you. One person runs it and adds the members; everyone pastes its address under **Settings → Social → Relays**. Only members can read or write, and it stores nothing but Media Centaur's activity messages — reviews, watched titles, listings — and their deletions.
+A private relay keeps your group's activity between you. One person runs it and adds the members; everyone pastes its address under **Settings → Social → Relays**. Only members can read or write, and it stores nothing but Media Centaur's activity messages — reviews, watched titles, listings — their deletions, and each member's profile (the name they publish).
 
 The relay is [`social-relay`](https://github.com/media-centaur/social-relay): one small container or binary, one config file. This page covers the container setup. The [operating guide](https://github.com/media-centaur/social-relay/blob/main/docs/operating.md) in that repository covers the bare binary, systemd, nginx and the full configuration reference.
 
@@ -65,7 +65,7 @@ A removed member's earlier activity stays on the relay until they make the same 
 
 **Backup:** stop the relay, copy the database file off the volume, start it again. Losing the database is recoverable without a backup: every member's Media Centaur republishes its own activity to a relay that lacks it the next time it connects.
 
-**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing an activity needs **v0.3.0 or later**; watched messages need **v0.4.0 or later**, listings **v0.5.0 or later**, and reviews **v0.6.0 or later**. Until a relay is upgraded, those are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*, or *kind 32161* / *32163* / *32164*; an older relay answers the deletion of a kind it does not know with *blocked: only the author may delete an event*) and are sent again automatically once it is.
+**Upgrade:** `docker compose pull && docker compose up -d`. Members' installs reconnect on their own. Withdrawing an activity needs **v0.3.0 or later**; watched messages need **v0.4.0 or later**, listings **v0.5.0 or later**, reviews **v0.6.0 or later**, and profiles **v0.7.0 or later**. Until a relay is upgraded, those are refused there (the relay row shows *blocked: kind 5 is not stored by this relay*, or *kind 32161* / *32163* / *32164* / *12160*; an older relay answers the deletion of a kind it does not know with *blocked: only the author may delete an event*) and are sent again automatically once it is.
 
 ## When a member's row is not Connected
 

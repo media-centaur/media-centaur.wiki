@@ -86,15 +86,16 @@ A passing test is required before TMDB-dependent features appear (Rematch, Revie
 
 ### Social
 
-Your identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Discovery → Friends**. This section is always shown; the **Discovery** preference only gates the sidebar entry and the Review control.
+Your profile, identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Discovery → Friends**. This section is always shown; the **Discovery** preference only gates the sidebar entry and the Review control.
 
-- **Your identity** — the `npub1…` key friends add you by, with **Copy**. It is created the first time you open this section (or the first time you review a title). Expand **Secret key** to **Show secret key** and copy the `nsec1…` backup, or paste another one into **Replace with another secret key** and press **Replace identity** twice to move an identity here.
+- **Your profile** — the name your friends see you under, up to 50 characters. Before you have an identity the button reads **Create profile**, and pressing it creates your identity too; until then this is the only card in the section. Afterwards the button reads **Save**, and a saved name replaces the old one on your relays. A name is required here; a friend who never saves one shows as **Unnamed** to you.
+- **Your identity** — the `npub1…` key friends add you by, with **Copy**. It is created when you first press **Create profile** (or the first time you review a title); opening this section creates nothing. Expand **Secret key** to **Show secret key** and copy the `nsec1…` backup, or paste another one into **Replace with another secret key** and press **Replace identity** twice to move an identity here.
 - **Relays** — the servers your activity is published to and read from, each with its live state (**Connecting**, **Connected**, **Synced**, **Not connected**, **Rejected**) and the last error. **Synced** means the relay has answered your feed request, so it serves your key; **Connected** without it means the socket is up but the relay has not yet answered (or closed the feed — the reason is beside the row). The same rows, with how long each relay has been in its state, when it retries, and when it was last heard from, are under **Status → Social**. **Add relay** takes a `wss://` or `ws://` address; **Remove** drops it. Each relay is a connection row: its dot is green while connected or synced, grey while connecting, red when not connected or rejected.
 - **Sharing** — which of your acts your friends see. Reviewing always shares; these two are off by default.
   - **Share what you watch** (default off) — sends a watched message when you finish a movie or an episode.
   - **Share your watchlist** (default off) — a title you list is shared with your friends; one you drop is withdrawn.
 
-  Each shares from the moment it is switched on; what was sent before stays until you delete it from your own card on **Discovery → Friends**. See [Social → Sharing what you watch and track](Social#sharing-what-you-watch-and-track).
+  Each shares from the moment it is switched on; what was sent before stays until you delete it from your own card on **Discovery → Friends**. See [Social → Sharing what you watch and list](Social#sharing-what-you-watch-and-list).
 
 ### Acquisition
 
