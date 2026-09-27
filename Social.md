@@ -81,7 +81,7 @@ Your own rows carry **List** and **Download** only. To withdraw one of your own 
 
 Click anywhere else on the row to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and the friend's pennants.
 
-Past the newest fifty rows, **Show older** shows the next fifty.
+The Feed shows the newest twenty rows; **Show older** adds twenty more, up to sixty. Rows that arrive while you are scrolled down wait behind **N new** at the top of the column until you press it.
 
 Not on the Feed: what anyone watches (the Friends tab has it), and activity from someone you removed. Under **Everyone** and **Friends**, until you have a relay and a friend, the tab explains what is missing and offers both steps; under **You** it says what will land there once you review or list a title, with a **Settings → Social** button for the sharing toggles.
 
