@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what they watch and list) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking).
+The **Watchlist** is a tab of the Discovery page (`/discovery/watchlist`), alongside the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what they watch and list) — see [Social](Social). It holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking). A movie leaves the list on its own when it arrives in your library; turn off **Take arrived movies off your watchlist** in [Settings → Library](Settings-Reference#library) to keep it there.
 
 You put titles on the list and you take them off; nothing else does. Adding one costs nothing — no search, no download, no release calendar. Arming is a second, deliberate act.
 

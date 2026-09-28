@@ -59,7 +59,7 @@ Remap every keyboard and gamepad binding. Each row has separate KEY and PAD colu
 
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
 
-Four cards; every control saves the moment you change it.
+Five cards; every control saves the moment you change it.
 
 Neither kind of ignore rule will accept a folder you have already imported titles from — it names how many files are involved and asks you to remove those titles from your library first. Adding a rule also clears anything Media Centaur had recorded under it, including files waiting in the [Review Queue](Review-Queue); your files on disk are untouched.
 
@@ -69,6 +69,7 @@ Neither kind of ignore rule will accept a folder you have already imported title
 | **Media directories** | **Add** / edit / remove rows; **Scan now** | Directories Media Centaur monitors for video files, each with an optional display name and images directory (artwork cache location), edited in a dialog. Removing a directory takes two presses of its trash button: the first turns it into *Click again to remove*, the second removes it, and anything else you do in between cancels. Scan now forces a full re-scan of every directory — useful after bulk file moves. |
 | **Ignore rules** | **By path** — a list: type an absolute path and press **Add**; **Remove** on a row | A path and everything under it, never scanned. Checked as you type: must be absolute, must exist, must sit inside one of your media directories, not already listed. |
 | | **By folder name** — same list idiom | A folder name ignored wherever it appears in your media. Matched without regard to case. `Sample` and `Samples` are there by default — an encode sample is padding, and scanning one only produces a Review Queue entry with nothing to match. |
+| **Watchlist** | **Take arrived movies off your watchlist** (toggle, default on) | A movie on your [watchlist](Watchlist) leaves it when its file first arrives in the library. A second copy, a bonus feature or a drive coming back online is not an arrival, and a movie you list after it arrived stays listed. If you share your watchlist, the *wants to watch* your friends see is withdrawn with it. Series stay on the list. |
 | **Cleanup** | **Keep a missing file's entry for** (stepper, default 30 days) | How long library records for files on disconnected or unmounted drives are kept before cleanup. Explicitly deleted files are removed immediately regardless. Rungs: every day to 14, then 15, 20, 25, 30, 45, 60, 90. |
 | | **Recent changes window** (stepper, default 3 days) | How many days back the Status page's recent changes look. Same rungs. |
 
