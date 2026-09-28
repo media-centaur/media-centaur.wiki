@@ -22,7 +22,7 @@ Titles you already own can stay on the list — owning something is not the same
 
 ## The Watchlist tab
 
-Each row shows the poster, title and synopsis — with a pennant flying from the right edge for each thing a friend did with it: recommended, watched, tracking (see [Social](Social#where-a-friends-activity-shows)) — and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), **Tracking** or **Auto-grab** when a switch is on, and the next release date when it has one. The whole row is the control: click it to open the title.
+Each row shows the poster, title and synopsis — with a glyph at the right for each thing a friend did with it: a verdict, watched, wants to watch (see [Social](Social#where-a-friends-activity-shows)) — and quiet markers after the type and year: the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**), **Tracking** or **Auto-grab** when a switch is on, and the next release date when it has one. The whole row is the control: click it to open the title.
 
 Rows show the state; they never set it. Every verb lives in the title view.
 
@@ -43,7 +43,7 @@ With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to ac
 
 ## Opening a title
 
-A row opens the title's view — the same one the [Library](Browsing-Your-Library) opens — with its backdrop and logo, its type, year, runtime or season count, and the synopsis. A title your library has shows **Play** and its seasons or Cast there; one it doesn't shows **Download** in Play's place. What your friends did with it flies as [pennants](Social#where-a-friends-activity-shows) on the backdrop's right edge; a friend's note, when there is one, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too.
+A row opens the title's view — the same one the [Library](Browsing-Your-Library) opens — with its backdrop and logo, its type, year, runtime or season count, and the synopsis. A title your library has shows **Play** and its seasons or Cast there; one it doesn't shows **Download** in Play's place. What your friends did with it shows in the [capsule](Social#where-a-friends-activity-shows) at the top right of the picture; press it to see who. A friend's review, when you opened the title from it, leads the body under their name. Below the facts, one card: what TMDB knows of the title's dates — a movie's theaters, digital and disc dates, or a series' next episodes — beside the two switches. The dates read out as soon as TMDB has any; a title not yet on your list shows them too.
 
 Titles your library already has open in the [Library](Browsing-Your-Library) instead, and carry the same release timeline and switches there.
 

@@ -30,7 +30,7 @@ Ask your friends to add your npub the same way, on the same relay. Nothing arriv
 
 ## Reviewing a title
 
-Open the movie or series and press **Review** (the pencil). Every title opens the same view — from the Library, search results, the Feed or your watchlist — and **Review** sits beside the bookmark on the row that carries Play for a title you own, or Download for one you don't. Either way the dialog shows the title, three pennants for your verdict — **Dislike** (a thumbs down), **Like** (a thumbs up), **Love** (a heart on rose) — exactly as your friends will see it, a box for your words, and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press a pennant to choose it; press it again to clear it. None is chosen to begin with, and nothing is required: **Send** works with a verdict, words, both, or neither. Press **Cancel** to back out. A review with no relay connected is stored and published when one connects.
+Open the movie or series and press **Review** (the pencil). Every title opens the same view — from the Library, search results, the Feed or your watchlist — and **Review** sits beside the bookmark on the row that carries Play for a title you own, or Download for one you don't. Either way the dialog shows the title, three choices for your verdict — **Dislike**, **Like**, **Love** — a box for your words, and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press a choice to pick it; press it again to clear it. None is chosen to begin with, and nothing is required: **Send** works with a verdict, words, both, or neither. Press **Cancel** to back out. A review with no relay connected is stored and published when one connects.
 
 Reviewing the same title again replaces your earlier review, words included, for everyone.
 
@@ -74,13 +74,13 @@ Hover a row for its toolbar:
 
 | Control | Does |
 |---|---|
-| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row flies the friend's pennant, and their words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Notify you via Coming up or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
+| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row shows what friends did with it, and the friend's words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Notify you via Coming up or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
 | **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its rows back. |
 
 Your own rows carry **List** and **Download** only. To withdraw one of your own reviews or listings, open the row and use **Delete review** / **Delete listing** in the title view (see [Friends](#friends)); turning **Listed** off on your own listing withdraws it too.
 
-Click anywhere else on the row to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and the friend's pennants.
+Click anywhere else on the row to open the title view, which carries every other action — the other planning mode and, for a series, the scope select, the tracking switches, and what friends did with it.
 
 The Feed shows the newest twenty rows; **Show older** adds twenty more, up to sixty. Rows that arrive while you are scrolled down wait behind **N new** at the top of the column until you press it.
 
@@ -88,7 +88,7 @@ Not on the Feed: what anyone watches (the Friends tab has it), and activity from
 
 ## Friends
 
-**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's picture in a circle, or their initial when there is none, and their name (a person glyph in place of the initial for someone **Unnamed**), and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph turns gold when two or more friends did that same thing with that title. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
+**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's picture in a circle, or their initial when there is none, and their name (a person glyph in place of the initial for someone **Unnamed**), and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph is drawn in outline when one person did that thing with that title, in silver when two did, and in gold when three or more did. You count too. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
 
 Press a card to open it in place: every title as a row — *watched S02E05 of Sample Show*, *reviewed Movie B*, *wants to watch Show F* — with its glyphs and how long ago, then your name for the friend, which you can change (**Rename** saves it; the empty field shows the name it replaces, and saving it empty goes back to the name they publish), **Show their picture**, which hides or shows the friend's picture, for you only (on by default; off, their initial stands in), **Colour**, where you can pick another colour for their circle, for you only (**Theirs**, the first swatch, is the colour they chose and goes back to it), the friend's key, when you added them, and **Remove friend**. Press a poster or a row to open the title with that person's latest act at the top and the same actions as everywhere else. A friend who has shared nothing shows the name alone; nothing says what a person chooses not to share. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
@@ -100,7 +100,24 @@ Below the cards: **Add friend** takes a friend's npub and, optionally, a name yo
 
 ## Where a friend's activity shows
 
-Wherever a title appears, a **pennant** flies from the right edge for each thing your friends did with it: the friend's name with a heart on rose for Love, a thumbs up for Like, a thumbs down for Dislike, a speech bubble for a review without a verdict, an eye when they watched it, a bookmark when they want to watch it. **You** appears on your own reviews only — your own watching and listing never fly. Several friends stack on the same edge in that order, Love first; past two names the pennant counts (*Nick +2*). Hover a pennant for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Nick reviewed this*). The pennant appears on watchlist rows, search results on the Incoming page, and the title's view wherever it opens. A Feed row flies none: each action is its own row there. Nothing else in the app says who did what — a friend's words are the one thing that shows separately, at the top of the title view, under their name. Activity from someone no longer on your Friends list shows no pennant.
+What your friends did with a title shows as glyphs, in this order:
+
+| Glyph | Means |
+|---|---|
+| Heart | Loves it (a review) |
+| Thumbs up | Likes it (a review) |
+| Thumbs down | Dislikes it (a review) |
+| Speech bubble | Reviewed it without a verdict |
+| Eye | Watched it |
+| Bookmark | Wants to watch it |
+
+Each glyph is drawn by how many of the people you know did that thing with the title: in outline for one person, in silver for two, in gold for three or more. You count too — you and one friend liking a title makes the thumbs up silver. A glyph appears only when at least one friend did it; what you did alone is already shown by the title's own controls.
+
+- **Watchlist rows and Incoming search results** show the glyphs at the right of the row. Hover one for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Cleo wants to watch this*).
+- **The title's view** shows them in a dark capsule at the top right of the picture. Press it to see who: every review — the person, their verdict, how long ago and their words — then a line for each thing done without words (*Nick, Sam and you watched this*). Press it again, click elsewhere or press Back to close it.
+- **A title opened from a review** — from the Feed or a friend's card — shows that review above the synopsis, under the reviewer's name.
+
+A Feed row shows only its own verdict: each action is its own row there. The Library grid and Home's rows show none. Activity from someone no longer on your Friends list shows nowhere.
 
 ## Relay status
 
