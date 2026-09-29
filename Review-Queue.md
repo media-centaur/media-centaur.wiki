@@ -34,6 +34,7 @@ For each item you can:
 - **Confirm** — accept the top candidate. The file joins your library with that identity.
 - **Pick a different candidate** — if one of the lower candidates is correct.
 - **Search TMDB directly** — if none of the offered candidates match, search by title / year yourself.
+- **Choose the episode** — when you match a file to a TV series and its name doesn't say which episode it is (a yearly special, a single-file release), an **Episode** list appears with every episode of the series, grouped by season. If the year in the file's name identifies exactly one episode, that episode is already selected. **Approve** appears once the file has an episode.
 - **Mark as unidentifiable** — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk and Media Centaur stops looking at it: from **v1.31.0** it skips the file before reading its name or asking TMDB, rather than re-matching it on every scan and discarding the answer. There is no undo, and no screen lists what you've marked — **Status → Review** names each file it skipped and why. If a whole folder of files is not library content, an [ignore rule](Settings-Reference) is the better tool.
 - **Delete the file** — remove a pending file, or its whole folder, from disk when it's junk you don't want in your library. Media Centaur names exactly what it will remove — the folder by name, or the number of files — and asks you to click once more to confirm, so a delete is never a blind guess.
 
@@ -45,7 +46,7 @@ If it can't be added, it comes back marked **Not added**, with the reason and wh
 
 | Reason shown | What to do |
 |---|---|
-| The file has no season and episode number | You matched it to a TV series, but its name doesn't say which episode it is (common for yearly specials and single-file releases). Rename it with its season and episode, for example `Show.Name.S01E22.mkv`, or match it to a movie. |
+| The file has no season and episode number | The file was matched to a TV series, but nothing says which episode it is. Match it to the series and choose the episode from the **Episode** list, or match it to a movie. |
 | There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then confirm again. |
 | Adding it to the library failed / Importing it failed | Confirm again. If it keeps failing, **Status** shows the error. |
 | Importing it didn't finish before the app stopped | Media Centaur was stopped mid-import. Confirm again. |
