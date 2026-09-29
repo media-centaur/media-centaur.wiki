@@ -76,7 +76,11 @@ Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in *
 
 In **v1.46.0 and earlier**, a confirmed file left the queue before it was added to the library. If adding it then failed, the file was in neither place, and it came back to the queue after the next restart without the match you chose. The usual cause is a TV match for a file whose name has no season and episode number.
 
-From **v1.47.0** the file stays in the queue, marked **Importing**, until it is in the library, and comes back marked **Not added** with the reason if it can't be added — see [Review Queue → After confirming](Review-Queue#after-confirming). For a file with no season and episode number, choose its episode in the queue's **Episode** list after matching it to the series.
+From **v1.47.0** the file stays in the queue, marked **Importing**, until it is in the library, and comes back marked **Not added** with the reason if it can't be added — see [Review Queue → After confirming](Review-Queue#after-confirming). From **v1.48.0** a file with no season and episode number goes to [Episode mapping](Episode-Mapping) once you confirm its series, and you choose its episode there.
+
+### A file I confirmed as a series is in Episode mapping, not the library
+
+Its name doesn't say which episode it is — no episode number, or a season the show doesn't have — so it waits in [Episode mapping](Episode-Mapping) for you to place it. Open **Review → Episode mapping**, check the recommended episode, and **Confirm matches**.
 
 ### Files I don't want keep showing up in the Review Queue
 
