@@ -22,7 +22,7 @@ Rather than pollute your library with wrong guesses, low-confidence matches (con
 
 Open **Review** in the sidebar — the entry only appears when files are waiting, with a count of how many. (No Review entry means nothing needs you.) At the top of the page, tabs switch between the two review surfaces: **Identity** (this queue) and **[Episode mapping](Episode-Mapping)**.
 
-You'll see each pending file with:
+Files in the same folder under your media directory are one item — a season of a show, say. You'll see each item with:
 
 - The filename as detected.
 - The parser's best guess at title, year, type, season, episode.
@@ -34,9 +34,12 @@ For each item you can:
 - **Confirm** — accept the top candidate. The file joins your library with that identity.
 - **Pick a different candidate** — if one of the lower candidates is correct.
 - **Search TMDB directly** — if none of the offered candidates match, search by title / year yourself.
-- **Choose the episode** — when you match a file to a TV series and its name doesn't say which episode it is (a yearly special, a single-file release), an **Episode** list appears with every episode of the series, grouped by season. If the year in the file's name identifies exactly one episode, that episode is already selected. **Approve** appears once the file has an episode.
-- **Mark as unidentifiable** — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk and Media Centaur stops looking at it: from **v1.31.0** it skips the file before reading its name or asking TMDB, rather than re-matching it on every scan and discarding the answer. There is no undo, and no screen lists what you've marked — **Status → Review** names each file it skipped and why. If a whole folder of files is not library content, an [ignore rule](Settings-Reference) is the better tool.
+- **Mark as unidentifiable** (**Dismiss**) — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk and Media Centaur skips it on every scan, before reading its name or asking TMDB. Dismissed files are listed under **Dismissed** below the queue; **Restore** puts one back in the queue with the match it had. If a whole folder of files is not library content, an [ignore rule](Settings-Reference) is the better tool.
 - **Delete the file** — remove a pending file, or its whole folder, from disk when it's junk you don't want in your library. Media Centaur names exactly what it will remove — the folder by name, or the number of files — and asks you to click once more to confirm, so a delete is never a blind guess.
+
+The queue only decides **which title** a file is. A TV file whose name doesn't say which episode it is — a yearly special, a file named for its season only — is confirmed here as the series, then waits in [Episode mapping](Episode-Mapping) for its episode.
+
+If the files of one item carry different matches, **Approve All** is hidden and the item says so: search TMDB and pick the title once, and it applies to every file in the item.
 
 ## After confirming
 
@@ -46,12 +49,11 @@ If it can't be added, it comes back marked **Not added**, with the reason and wh
 
 | Reason shown | What to do |
 |---|---|
-| The file has no season and episode number | The file was matched to a TV series, but nothing says which episode it is. Match it to the series and choose the episode from the **Episode** list, or match it to a movie. |
 | There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then confirm again. |
 | Adding it to the library failed / Importing it failed | Confirm again. If it keeps failing, **Status** shows the error. |
 | Importing it didn't finish before the app stopped | Media Centaur was stopped mid-import. Confirm again. |
 
-A file that matched automatically but couldn't be added lands in the queue the same way, with its reason, instead of disappearing.
+A file that matched automatically but couldn't be added lands in the queue the same way, with its reason and the match it was imported under, instead of disappearing. Confirming it is the retry.
 
 ## When new files are added
 

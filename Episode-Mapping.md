@@ -1,12 +1,14 @@
 # Episode Mapping
 
-When a download numbers its episodes differently than the show does, the files wait here for you to place them — instead of Media Centaur inventing a season to hold them.
+When a file of a known show doesn't say which episode it is, or numbers it differently than the show does, it waits here for you to place it — instead of Media Centaur inventing a season to hold it.
 
 ## Why files land here
 
 A show's episode list comes from TMDB. Some shows — anime especially — are listed there as one long season with absolute numbering (episodes 1 through 38, no season breaks). The release world often packages a later broadcast run as its own "Season 2": files named `S02E01`, `S02E02`, and so on. Those numbers don't line up with the episode list. `S02E01` is really episode 29.
 
 Media Centaur is TMDB-only — it has no external mapping database (TheTVDB, XEM, AniDB) to look up that the release's "Season 2" means the show's episodes 29 onward. So when a file's season isn't on the show's episode list, the file is held here rather than matched wrong or used to fabricate a season that doesn't exist. You confirm where each file belongs, and Media Centaur proposes its best guess.
+
+A file whose name gives no episode number at all lands here too: a yearly special named for its year (`Show.Name.2025.1080p.mkv`), or a file named for its season only. If the year in the name identifies exactly one episode — by the episode's title, or else by the year it aired — that episode is the recommendation.
 
 This is a separate step from the [Review Queue](Review-Queue). The Review Queue answers **which show** a file is — settled before a file ever reaches here. Episode Mapping answers **which episode**, given the show is already known.
 
@@ -20,9 +22,9 @@ For each show you can:
 
 - **Accept the recommendation** — if the pre-filled mapping is right, click **Confirm matches**.
 - **Change one file** — pick a different episode in that file's picker, then confirm.
-- **Use a different interpretation** — under *Other interpretations*, Media Centaur lists other ways it could read the batch (by gap-fill order, by episode titles), each with a confidence percentage. Click **Use these** to fill every picker from that interpretation, then confirm.
+- **Use a different interpretation** — under *Other interpretations*, Media Centaur lists other ways it could read the batch (by gap-fill order, by episode titles, by the year in an episode's title or the year it aired), each with a confidence percentage. Click **Use these** to fill every picker from that interpretation, then confirm.
 - **Leave a file for later** — set its picker to **— don't map yet —**. Confirming maps the rest and leaves that file waiting. Use this when only part of a batch is clear.
-- **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue. Press it twice: the first press arms it, the second clears. There is no undo.
+- **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue. Press it twice: the first press arms it, the second clears. Dismissed files are listed under **Dismissed** below the list of shows; **Restore** puts one back.
 
 ## What confirming does
 
