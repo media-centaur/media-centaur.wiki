@@ -39,7 +39,18 @@ For each item you can:
 
 ## After confirming
 
-Once confirmed, media import re-runs metadata and artwork for that file. Within seconds it appears in the library grid.
+A confirmed file stays in the queue, marked **Importing**, while Media Centaur fetches its metadata and artwork and adds it to the library. It leaves the queue once it is in the library, usually within seconds.
+
+If it can't be added, it comes back marked **Not added**, with the reason and what to do about it. The match you chose is kept.
+
+| Reason shown | What to do |
+|---|---|
+| The file has no season and episode number | You matched it to a TV series, but its name doesn't say which episode it is (common for yearly specials and single-file releases). Rename it with its season and episode, for example `Show.Name.S01E22.mkv`, or match it to a movie. |
+| There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then confirm again. |
+| Adding it to the library failed / Importing it failed | Confirm again. If it keeps failing, **Status** shows the error. |
+| Importing it didn't finish before the app stopped | Media Centaur was stopped mid-import. Confirm again. |
+
+A file that matched automatically but couldn't be added lands in the queue the same way, with its reason, instead of disappearing.
 
 ## When new files are added
 

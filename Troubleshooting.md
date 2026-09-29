@@ -72,6 +72,12 @@ If a file was added while the TMDB metadata service was briefly unreachable, old
 
 Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Library** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
 
+### I confirmed a file in the Review Queue and it never showed up in the library
+
+In **v1.46.0 and earlier**, a confirmed file left the queue before it was added to the library. If adding it then failed, the file was in neither place, and it came back to the queue after the next restart without the match you chose. The usual cause is a TV match for a file whose name has no season and episode number.
+
+In later versions the file stays in the queue, marked **Importing**, until it is in the library, and comes back marked **Not added** with the reason if it can't be added — see [Review Queue → After confirming](Review-Queue#after-confirming). For a file with no season and episode number, rename it with them (for example `Show.Name.S01E22.mkv`).
+
 ### Files I don't want keep showing up in the Review Queue
 
 Screen recordings, game captures and downloaded clips sitting in a media directory are video files, so Media Centaur tries to identify them and files what it can't match into the [Review Queue](Review-Queue). Add an **Ignore rule** for them in **Settings → Library → Ignore rules** — by path if they live in one folder, by folder name if that folder appears in several places.
