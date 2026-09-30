@@ -146,13 +146,17 @@ Centaur follows it through the same lifecycle whether it was an automatic
 grab or one you searched for and picked yourself:
 
 1. **Searching** — looking for an acceptable release (automatic pursuits only).
-2. **Grabbed** — Prowlarr has handed the release to your download client and is waiting
+2. **Grabbing** — a release has been chosen (by you, by an approved plan, or by the
+   search) and is being sent to Prowlarr. Usually seconds; it waits here while Prowlarr
+   or your download client is unreachable, and continues on its own when they return.
+   If Prowlarr refuses the release, the pursuit searches for another one.
+3. **Grabbed** — Prowlarr has handed the release to your download client and is waiting
    for it to appear in the client's queue. Usually seconds.
-3. **Downloading** — the release is downloading in your download client.
-4. **Downloaded** — Media Centaur watched the download at your client and has seen it
+4. **Downloading** — the release is downloading in your download client.
+5. **Downloaded** — Media Centaur watched the download at your client and has seen it
    leave, so the file is finished.
-5. **In review** — the file is waiting for your approval in the [Review Queue](Review-Queue).
-6. **Landed** — the file is in your library. The pursuit completes and clears from **Active Pursuits**.
+6. **In review** — the file is waiting for your approval in the [Review Queue](Review-Queue).
+7. **Landed** — the file is in your library. The pursuit completes and clears from **Active Pursuits**.
 
 A manual grab clears itself once its file lands in your library — you no
 longer have to cancel it by hand.
