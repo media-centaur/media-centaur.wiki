@@ -43,7 +43,7 @@ If the files of one item carry different matches, **Approve All** is hidden and 
 
 ## After confirming
 
-A confirmed file stays in the queue, marked **Importing**, while Media Centaur fetches its metadata and artwork and adds it to the library. It leaves the queue once it is in the library, usually within seconds.
+A confirmed file stays in the queue, marked **Importing**, while Media Centaur fetches its metadata and artwork and adds it to the library. It leaves the queue once it is in the library, usually within seconds. If Media Centaur stops or restarts mid-import, the import resumes by itself, within a few minutes or when the app starts again; you don't confirm it twice.
 
 If it can't be added, it comes back marked **Not added**, with the reason and what to do about it. The match you chose is kept.
 
@@ -51,7 +51,6 @@ If it can't be added, it comes back marked **Not added**, with the reason and wh
 |---|---|
 | There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then confirm again. |
 | Adding it to the library failed / Importing it failed | Confirm again. If it keeps failing, **Status** shows the error. |
-| Importing it didn't finish before the app stopped | Media Centaur was stopped mid-import. Confirm again. |
 
 A file that matched automatically but couldn't be added lands in the queue the same way, with its reason and the match it was imported under, instead of disappearing. Confirming it is the retry.
 
