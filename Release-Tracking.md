@@ -15,11 +15,11 @@ That cuts both ways:
 
 ## Where it appears
 
-A tracked title's row on the **Watchlist** tab of the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group) carries its next release at the right: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. Rows are ordered nearest first, and the list has no cap.
+A tracked title's row on the **Watchlist** tab of the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group) carries its next release still to come at the right: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. Rows are ordered nearest first, and the list has no cap.
 
 Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — have no next release. Their rows follow the dated ones, with **Tracking** or **Auto-grab** as the marker.
 
-A release that has already come out and is still missing stays on the row for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a series with **Auto-grab** on wants every episode it is missing. If you do not want those searched for, open the row and turn Auto-grab off; the release leaves the row when the searching stops. A release that landed reads **Landed** for a week, then it is the History tab's.
+A release that has already come out and is still missing stays on the row for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a series with **Auto-grab** on wants every episode it is missing. If you do not want those searched for, open the row and turn Auto-grab off; the release leaves the row when the searching stops. A release you have reads **Landed** for a week when nothing later is scheduled; otherwise the row moves on to the next one.
 
 Home's **Coming up** shelf shows the same tracked releases for the next three months.
 
@@ -28,7 +28,7 @@ The status pills:
 | Pill | Meaning |
 |---|---|
 | **Landed** | You already have it |
-| **In pursuit** | Released and being grabbed now — click the pill to jump to the live download |
+| **In pursuit** | Released and being grabbed now — the download is on the Activity tab |
 | **Will grab** | A future release that will be grabbed automatically the moment it appears — shown only when a grab will genuinely fire |
 | **Searching** | A release whose date has passed that you still don't have — indexers are being re-checked for it now |
 | **Tracked** | Dated, but won't auto-grab (Auto-grab is off for it, your Download button default asks first, or Prowlarr isn't configured) |
@@ -65,11 +65,11 @@ A plan is made only for a title with **Auto-grab** on. What happens to it is you
 
 A title with **Track release dates** on and **Auto-grab** off is never planned; its next release only shows on its watchlist row. Searching from the Incoming page still works.
 
-Quality is governed by the Auto-acquisition settings: the **maximum quality** and the **release size preference**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from the watchlist and press **Reset** on the acceptance row under *Automation*.
+Quality is governed by the Auto-acquisition settings, **Highest resolution** and **Within a resolution**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from the watchlist and press **Reset** on the acceptance row under *Automation*.
 
 ### The waiting state
 
-An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the row's pill switches to **In pursuit** — click it to jump to the live download. Giving up is your call, never a timeout.
+An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the row's pill switches to **In pursuit**; the download itself is on the Activity tab. Giving up is your call, never a timeout.
 
 ### Manual control
 
