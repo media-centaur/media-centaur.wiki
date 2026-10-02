@@ -70,7 +70,7 @@ The page is always in the sidebar. Without Prowlarr it's a release forecast — 
 
 ## Can I link straight to a title?
 
-Yes. Discovery and Incoming carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
+Yes. Social and Incoming carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
 
 ## Why does a plan's swap picker sometimes start empty?
 

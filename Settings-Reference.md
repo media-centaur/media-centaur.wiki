@@ -47,7 +47,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Play button on cards** (default on) — the play button that appears when you hover a card with the mouse, starting playback in one click. Turn it off to make the detail page the only route from a card to Play.
 - **Auto-play next episode** (default on) — when a TV episode ends, the next one starts in the same player window, and a **Next Episode** button appears in mpv while the credits roll. Turn it off to stop playback at the end of every episode. Takes effect at the next episode boundary — no restart needed.
 - **Letterboxd links** (default on) — movie pages carry a small Letterboxd button beside the Manage cog, opening the film's Letterboxd page in a new tab — log a diary entry or read ratings there. Movies only; Letterboxd doesn't cover TV. No Letterboxd account or API key is involved — it's a plain link.
-- **Discovery** (default off) — shows the Discovery page in the sidebar; its Feed and Friends tabs — what you and your friends review and want to watch, and what each friend is watching and listing — are documented at [Social](Social). The [Watchlist](Watchlist) is Incoming's first tab and is not gated. Your identity and relays are on the **Social** section of Settings, which is always shown. The feature is an early preview and may still change shape, so it's opt-in. Only the sidebar entry and the **Review** control on movie and series pages are affected: `/discovery` stays reachable by URL, the bookmark controls stay in place, and saved titles, relays and friends are kept either way.
+- **Social** (default off) — shows the Social page in the sidebar; its Feed and Friends tabs — what you and your friends review and want to watch, and what each friend is watching and listing — are documented at [Social](Social). The [Watchlist](Watchlist) is Incoming's first tab and is not gated. Your identity and relays are on the **Social** section of Settings, which is always shown. The feature is an early preview and may still change shape, so it's opt-in. Only the sidebar entry and the **Review** control on movie and series pages are affected: `/social` stays reachable by URL, the bookmark controls stay in place, and saved titles, relays and friends are kept either way.
 - **Apps** (default off) — shows the [Apps](Apps) launcher in the sidebar. Only the sidebar entry is affected: `/apps` stays reachable by URL, and apps you've added are kept either way.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
@@ -87,7 +87,7 @@ A passing test is required before TMDB-dependent features appear (Rematch, Revie
 
 ### Social
 
-Your profile, identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Discovery → Friends**. This section is always shown; the **Discovery** preference only gates the sidebar entry and the Review control.
+Your profile, identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Social → Friends**. This section is always shown; the **Social** preference only gates the sidebar entry and the Review control.
 
 - **Your profile** — the name your friends see you under, up to 50 characters, the colour of your circle, and the picture beside it, in two columns: **Picture** on the left, **Name** and **Colour** on the right, **Save** below them. Before you have an identity the button reads **Create profile**, and pressing it creates your identity too; until then this is the only card in the section. Afterwards the button reads **Save**, and a saved profile replaces the old one on your relays. A name is required here; a friend who never saves one shows as **Unnamed** to you.
   - **Colour** — the colour of the circle friends see you in. Eight colours to pick from, or drag the slider under them to any other; a new profile starts on one of the eight at random. Friends can choose another colour for you on your card, for themselves only.
@@ -98,7 +98,7 @@ Your profile, identity, relays and sharing choices for the friends network — s
   - **Share what you watch** (default off) — sends a watched message when you finish a movie or an episode.
   - **Share your watchlist** (default off) — a title you list is shared with your friends; one you drop is withdrawn.
 
-  Each shares from the moment it is switched on; what was sent before stays until you delete it from your own card on **Discovery → Friends**. See [Social → Sharing what you watch and list](Social#sharing-what-you-watch-and-list).
+  Each shares from the moment it is switched on; what was sent before stays until you delete it from your own card on **Social → Friends**. See [Social → Sharing what you watch and list](Social#sharing-what-you-watch-and-list).
 
 ### Acquisition
 
@@ -144,7 +144,7 @@ The Incoming page's download features and Release Tracking's grab buttons stay h
 
 **Download button** (its control appears once Prowlarr's test passes; until then the card says so)
 
-What the **Download** button does on a title you don't own yet — on the Discovery page's title view and on Incoming. The button performs the chosen mode; its menu carries the other one.
+What the **Download** button does on a title you don't own yet — on the Social page's title view and on Incoming. The button performs the chosen mode; its menu carries the other one.
 
 | Setting | Options | Default |
 |---|---|---|

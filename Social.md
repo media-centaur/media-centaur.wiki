@@ -1,8 +1,8 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), the first tab of Incoming.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), the first tab of Incoming.
 
-Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery` and `/discovery/friends` either way.
+The Social page is an early preview. Turn on **Social** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/social` and `/social/friends` either way.
 
 ## How it works
 
@@ -21,10 +21,10 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 
 ## Setup
 
-1. Turn on **Discovery** under **Settings → Preferences**.
+1. Turn on **Social** under **Settings → Preferences**.
 2. Open **Settings → Social**, type your name under **Your profile** and press **Create profile**. This creates your identity; **Your identity**, **Relays** and **Sharing** appear below. Press **Copy** beside your npub under **Your identity** and give it to your friends.
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
-4. Open **Discovery → Friends**, paste a friend's npub and press **Add friend**. The name field is optional: leave it empty to see the name they publish, or fill it to see them under your own name for them. Only you see that name.
+4. Open **Social → Friends**, paste a friend's npub and press **Add friend**. The name field is optional: leave it empty to see the name they publish, or fill it to see them under your own name for them. Only you see that name.
 
 Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Your profile** and press **Save**. To add a picture, choose a file under **Your profile** and press **Save**: friends see it beside your name on their Feed rows, the Feed's rail and the Friends page. See [Settings → Social](Settings-Reference#social) for the file types and sizes.
 
@@ -34,7 +34,7 @@ Open the movie or series and press **Review** (the pencil). Every title opens th
 
 Reviewing the same title again replaces your earlier review, words included, for everyone.
 
-The Review control only appears while the **Discovery** preference is on.
+The Review control only appears while the **Social** preference is on.
 
 ## Sharing what you watch and list
 
@@ -49,7 +49,7 @@ Turning one on shares from then on, not what you watched or listed before. Turni
 
 ## Feed
 
-**Discovery → Feed** is what you and your friends did, newest first: every review and every listing, one row each. A row is the person's picture in a circle, or their initial when there is none (yours is filled blue), the title's poster, who did what with the title's name and year, the review's words when there are any, and how long ago at the row's right edge. Two friends reviewing one title are two rows; a friend reviewing a title and then listing it is two rows; your own review sits among them. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of rows shown. Beside the Feed, a rail shows the same person cards the Friends tab has, three titles each, newest activity first; press one to open that person on the Friends tab.
+**Social → Feed** is what you and your friends did, newest first: every review and every listing, one row each. A row is the person's picture in a circle, or their initial when there is none (yours is filled blue), the title's poster, who did what with the title's name and year, the review's words when there are any, and how long ago at the row's right edge. Two friends reviewing one title are two rows; a friend reviewing a title and then listing it is two rows; your own review sits among them. Nothing is grouped and nothing moves once it has landed. The tab's count is the number of rows shown. Beside the Feed, a rail shows the same person cards the Friends tab has, three titles each, newest activity first; press one to open that person on the Friends tab.
 
 The pill at the right of the tabs picks whose rows you see:
 
@@ -59,7 +59,7 @@ The pill at the right of the tabs picks whose rows you see:
 | **Friends** | Your friends' only. |
 | **You** | Your own only — what you have broadcast. A review is always shared; a listing only while [Share your watchlist](#sharing-what-you-watch-and-list) is on. |
 
-The choice stays in the address: a refresh, or coming back to Discovery from the sidebar, returns to it; switching to Friends and back through the tabs starts again at Everyone.
+The choice stays in the address: a refresh, or coming back to Social from the sidebar, returns to it; switching to Friends and back through the tabs starts again at Everyone.
 
 A row shows:
 
@@ -88,7 +88,7 @@ Not on the Feed: what anyone watches (the Friends tab has it), and activity from
 
 ## Friends
 
-**Discovery → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's picture in a circle, or their initial when there is none, and their name (a person glyph in place of the initial for someone **Unnamed**), and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph is drawn in outline when one person did that thing with that title, in silver when two did, and in gold when three or more did. You count too. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
+**Social → Friends** is one card per person, sorted by who did something most recently. **You** is first. A card is the person's picture in a circle, or their initial when there is none, and their name (a person glyph in place of the initial for someone **Unnamed**), and under them a strip of posters — one per title the person did something with, newest first, five on this tab (three on the Feed's rail). Above each poster sit the glyphs for what they did with it, centred: a heart, a thumbs up or a thumbs down for a review's verdict (a speech bubble for a review without one), an eye when they watched it, a bookmark when they want to watch it. A glyph is drawn in outline when one person did that thing with that title, in silver when two did, and in gold when three or more did. You count too. A title with no poster yet shows its name in the slot. The card carries no clock; the Feed says when.
 
 Press a card to open it in place: every title as a row — *watched S02E05 of Sample Show*, *reviewed Movie B*, *wants to watch Show F* — with its glyphs and how long ago, then your name for the friend, which you can change (**Rename** saves it; the empty field shows the name it replaces, and saving it empty goes back to the name they publish), **Show their picture**, which hides or shows the friend's picture, for you only (on by default; off, their initial stands in), **Colour**, where you can pick another colour for their circle, for you only (**Theirs**, the first swatch, is the colour they chose and goes back to it), the friend's key, when you added them, and **Remove friend**. Press a poster or a row to open the title with that person's latest act at the top and the same actions as everywhere else. A friend who has shared nothing shows the name alone; nothing says what a person chooses not to share. A friend you removed keeps nothing on this tab; their past activity is kept but shown nowhere.
 
@@ -167,5 +167,5 @@ Common failures — a relay stuck on **Rejected** or **Not connected**, a friend
 ## Related
 
 - **[Watchlist](Watchlist)** — where saved titles land: the first tab of Incoming.
-- **[Settings Reference](Settings-Reference#preferences)** — the Discovery preference.
+- **[Settings Reference](Settings-Reference#preferences)** — the Social preference.
 - **[FAQ](FAQ#who-can-see-my-activity)** — who can read what you send.

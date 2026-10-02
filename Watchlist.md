@@ -68,5 +68,5 @@ If the plan finds nothing at all — most often a movie still in theaters, which
 ## Related
 
 - **[Release Tracking](Release-Tracking)** — the next release on the row and automatic grabs.
-- **[Social](Social)** — the Discovery page's Feed and Friends tabs.
+- **[Social](Social)** — the Social page's Feed and Friends tabs.
 - **[Searching & Downloading](Searching-and-Downloading)** — media search, download plans.
