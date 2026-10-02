@@ -92,13 +92,13 @@ Coming back down to the list returns you to where you left off, not to the top.
 
 A plan board has three parts stacked top to bottom: the status line and verdict with their buttons, the episode grid, and the releases with the footer (Discard, Approve plan). **Up**/**Down** move between the parts; inside the grid the arrows move between episodes in every direction, and the line under the grid names the episode under the cursor and its best release. A movie plan has no grid. `Esc` / B closes the board from anywhere — while it is still searching, **Stop searching** in the footer is what stops it.
 
-### On the Discovery rows
+### On the Watchlist rows
 
-**Up**/**Down** walk the rows on the Watchlist tab; **Enter** / A opens the title. The Feed's rows and its scope pill are mouse-only for now.
+On Incoming's Watchlist tab, **Up**/**Down** walk the rows; **Enter** / A opens the title. **Up** from the first row reaches the tabs, and **Up** again the search box. On Discovery, the Feed's rows and its scope pill are mouse-only for now.
 
-### In the Discovery title view
+### In the title view from a row
 
-Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. **Enter** / A on the chevron beside **Download** opens its menu (the other planning mode); on a series **Enter** / A on the scope select beside it (**Season 1**) opens the scope menu. **Down** enters an open menu, **Up** returns to the row, and `Esc` / B closes the menu and puts the cursor back on the row; a second `Esc` / B closes the view. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Up**/**Down** move between **Notify you via Coming up** and **Auto-grab**; **Enter** / A flips the switch. The release dates beside them are a readout, not a stop. `Esc` / B closes the view and puts the cursor back on the row you opened.
+Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. **Enter** / A on the chevron beside **Download** opens its menu (the other planning mode); on a series **Enter** / A on the scope select beside it (**Season 1**) opens the scope menu. **Down** enters an open menu, **Up** returns to the row, and `Esc` / B closes the menu and puts the cursor back on the row; a second `Esc` / B closes the view. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Up**/**Down** move between **Track release dates** and **Auto-grab**; **Enter** / A flips the switch. The release dates beside them are a readout, not a stop. `Esc` / B closes the view and puts the cursor back on the row you opened.
 
 ## In mpv (during playback)
 

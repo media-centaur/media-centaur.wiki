@@ -64,7 +64,7 @@ See [Prowlarr Integration](Prowlarr-Integration).
 
 ## Where did the Upcoming and Downloads pages go?
 
-They merged. As of v0.103.0, everything arriving in your collection lives on one page — **Incoming** (`/incoming`): a search box to add or plan titles, with three tabs below it — **Coming up** (tracked releases), **Activity** (live downloads and draft plans), and **History** (everything that finished). Old `/upcoming` and `/download` links and bookmarks redirect automatically.
+They merged. As of v0.103.0, everything arriving in your collection lives on one page — **Incoming** (`/incoming`): a search box to add or plan titles, with three tabs below it — **Watchlist** (every title you listed, a tracked one with its next release), **Activity** (live downloads and draft plans), and **History** (everything that finished). Old `/upcoming` and `/download` links and bookmarks redirect automatically.
 
 The page is always in the sidebar. Without Prowlarr it's a release forecast — search for a title and track it — and the download features appear once Prowlarr and a download client pass their connection tests. See [Release Tracking](Release-Tracking) and [Searching & Downloading](Searching-and-Downloading).
 

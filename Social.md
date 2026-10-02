@@ -1,8 +1,8 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch), the **Watchlist** (what you saved), and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Discovery** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), the first tab of Incoming.
 
-Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery`, `/discovery/watchlist` and `/discovery/friends` either way.
+Discovery is an early preview. Turn on **Discovery** under [Settings → Preferences](Settings-Reference#preferences) to add it to the sidebar's Watch group; the pages stay reachable at `/discovery` and `/discovery/friends` either way.
 
 ## How it works
 
@@ -59,7 +59,7 @@ The pill at the right of the tabs picks whose rows you see:
 | **Friends** | Your friends' only. |
 | **You** | Your own only — what you have broadcast. A review is always shared; a listing only while [Share your watchlist](#sharing-what-you-watch-and-list) is on. |
 
-The choice stays in the address: a refresh, or coming back to Discovery from the sidebar, returns to it; switching to Watchlist or Friends and back through the tabs starts again at Everyone.
+The choice stays in the address: a refresh, or coming back to Discovery from the sidebar, returns to it; switching to Friends and back through the tabs starts again at Everyone.
 
 A row shows:
 
@@ -74,7 +74,7 @@ Hover a row for its toolbar:
 
 | Control | Does |
 |---|---|
-| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row shows what friends did with it, and the friend's words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Notify you via Coming up or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
+| **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row shows what friends did with it, and the friend's words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
 | **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its rows back. |
 
@@ -166,6 +166,6 @@ Common failures — a relay stuck on **Rejected** or **Not connected**, a friend
 
 ## Related
 
-- **[Watchlist](Watchlist)** — the Discovery tab where saved titles land.
+- **[Watchlist](Watchlist)** — where saved titles land: the first tab of Incoming.
 - **[Settings Reference](Settings-Reference#preferences)** — the Discovery preference.
 - **[FAQ](FAQ#who-can-see-my-activity)** — who can read what you send.
