@@ -26,7 +26,7 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
 4. Open **Social → Friends**, paste a friend's npub and press **Add friend**. The name field is optional: leave it empty to see the name they publish, or fill it to see them under your own name for them. Only you see that name.
 
-Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Your profile** and press **Save**. To add a picture, choose a file under **Your profile** and press **Save**: friends see it beside your name on their Feed rows, the Feed's rail and the Friends page. See [Settings → Social](Settings-Reference#social) for the file types and sizes.
+Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend; until then the Friends tab says which of the two is missing. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Your profile** and press **Save**. To add a picture, choose a file under **Your profile** and press **Save**: friends see it beside your name on their Feed rows, the Feed's rail and the Friends page. See [Settings → Social](Settings-Reference#social) for the file types and sizes.
 
 ## Reviewing a title
 
