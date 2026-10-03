@@ -76,7 +76,7 @@ Hover a row for its toolbar:
 |---|---|
 | **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row shows what friends did with it, and the friend's words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), season 1 for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
-| **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results (marked *Ignored*), and listing it again from its page brings its rows back. |
+| **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed whoever reviews or lists it next; it still shows on the Friends tab and in search results. Two ways back: **Stop ignoring** on the title's page, which forgets the title, or listing it again, which brings its rows back as well. |
 
 Your own rows carry **List** and **Download** only. To withdraw one of your own reviews or listings, open the row and use **Delete review** / **Delete listing** in the title view (see [Friends](#friends)); turning **Listed** off on your own listing withdraws it too.
 
