@@ -18,13 +18,14 @@ Launching a Steam game starts it through the Steam client, so Steam must be able
 
 1. Open **Apps** and click **Manage**, then **Add app**, then the **Manual** tab.
 2. Enter a **Name** and the **Command** that starts the program — one line, exactly as you'd type it in a terminal. `env` variables, quoting, and `&&` chains all work.
-3. **Save**.
+3. Optionally, give it a **Banner**: click **Choose image** and pick a JPEG, PNG or WebP up to 10 MB. A box in the card's shape appears over the image — drag it to choose what shows, and drag its corners to make it bigger or smaller. *How it will look* shows the card as it will be.
+4. **Save**.
 
-Manual apps show a monogram tile until artwork exists for them.
+A manual app without a banner shows a monogram tile.
 
 ## Editing and removing
 
-In **Manage** mode, clicking a card opens it for editing (name and command), and each card carries a remove button. Removing an app deletes its entry and cached artwork; the program itself is untouched.
+In **Manage** mode, clicking a card opens it for editing (name and command, and for a manual app its banner: **Choose image** replaces it, **Remove** then **Save** goes back to the monogram), and each card carries a remove button. A Steam game's banner always follows its store page, so its edit form has no banner. Removing an app deletes its entry and cached artwork; the program itself is untouched.
 
 ## How launching works
 
