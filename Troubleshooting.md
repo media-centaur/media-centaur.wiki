@@ -1,8 +1,10 @@
 # Troubleshooting
 
-**Status** is your first stop. Open a subsystem there — file watching, media import, downloads, metadata — and its **Technical logs** section shows what that part of the app has recently been doing. **Status → System** also carries the service's systemd journal, which survives restarts and is where to look after a crash. It reads only while you have the section open. If the lines stop arriving — the service restarting under an open panel will do that — **Reconnect** starts the reader again without closing the page.
+**Status** is your first stop. Open a subsystem there — file watching, media import, downloads, metadata — and its **Technical logs** section shows the latest lines from that part of the app. **Open in console** takes you to the full log for that subsystem. **Status → System** also carries the service's systemd journal, which survives restarts and is where to look after a crash. It reads only while you have the section open. If the lines stop arriving — the service restarting under an open panel will do that — **Reconnect** starts the reader again without closing the page.
 
-For everything at once, `/console` holds the full log stream with filtering by component, level and text. Type the address; nothing links to it. The text you search for stays in the box after a reload, and **copy** and **download** hand over exactly the lines the search shows.
+The console (`/console`) holds the full log stream with filtering by component, level and text. Opened from a subsystem's **Open in console**, it shows only that subsystem's lines; what you change there lasts for that visit only, and **Show all logs** returns to your own console filter. To open the full console directly, type the address. The text you search for stays in the box after a reload, and **copy** and **download** hand over exactly the lines the search shows.
+
+The console and the systemd journal read oldest at the top, with new lines arriving at the bottom. They follow new lines as they arrive. Scroll up and they stay where you are while new lines keep arriving below; a button counts them, and pressing it — or pressing End, or scrolling back to the bottom — follows again. Nothing is lost while you read.
 
 ## Reset by re-running the installer
 
