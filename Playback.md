@@ -103,7 +103,11 @@ The highlights:
 
 When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** always resumes at the next unfinished episode, so quitting mid-credits or mid-episode loses nothing.
 
-If you finished a movie (it reached the end credits, or 90% of its length) before closing mpv, the movie's page opens with a row above its buttons: **Review** to share what you thought with friends, **Delete this file** to clear it off disk (press twice to confirm), and **Done** to dismiss the row. A movie that's part of a collection doesn't show it. Turn it off under Settings → Preferences → **Ask after finishing a movie**.
+If you finished a movie (it reached the end credits, or 90% of its length) before closing mpv, the movie's page opens with a row above its buttons: **Review** to share what you thought with friends, **Delete this file** to clear it off disk (press twice to confirm), and **Done** to dismiss the row. For a movie in a collection, the collection opens on that movie, and Delete removes only that movie's files.
+
+The same happens when you finish a show — when the episode you finished is the latest one TMDB lists as aired, not just the last one you have downloaded. If the show has ended, the row offers **Review**, **Delete all files** and **Done**. If it's still airing, the row says you're caught up and offers **Review**, **Track release dates** (so the next episode shows on your watchlist) and **Done**; nothing is offered for deletion. Finishing an earlier episode shows nothing.
+
+Turn it off under Settings → Preferences → **Ask after finishing a title**.
 
 ## Recovery
 
