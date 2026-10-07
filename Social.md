@@ -10,7 +10,7 @@ Activity travels over [Nostr](https://nostr.com) relays that you choose.
 
 - Your install has one **identity**: a key pair. The public half is your **npub** — the thing friends add. The private half is your **secret key** (`nsec1…`); anyone who has it can publish as you.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries.
-- Your **profile** is the name your friends see you under, the colour of your circle and, if you choose one, your picture. You set it under **Settings → Social → Your profile**; it is sent to your relays like any other message, and a newer one replaces the old one for everyone.
+- Your **profile** is the name your friends see you under, the colour of your circle and, if you choose one, your picture. You set it under **Settings → Social → Social profile**; it is sent to your relays like any other message, and a newer one replaces the old one for everyone.
 - A **friend** is a public key you follow. You see them under the name they publish in their profile, or under a name you give them yourself, which only you see and which takes its place. A friend with neither shows as **Unnamed**. You see the picture they publish, unless you switch it off on their card. You only read activity from keys on your list, and only from the relays you configured — anything else that arrives is discarded.
 - An **activity** is one signed message about one title. Three kinds:
   - A **review**: the title, your verdict if you give one — **Dislike**, **Like** or **Love** — and your words if you write any, up to 500 characters. Neither is required. Reviewing the same title again replaces your earlier message rather than adding a second one.
@@ -22,11 +22,11 @@ Whatever you publish is readable by anyone who can read the relays you publish t
 ## Setup
 
 1. Turn on **Social** under **Settings → Preferences**.
-2. Open **Settings → Social**, type your name under **Your profile** and press **Create profile**. This creates your identity; **Your identity**, **Relays** and **Sharing** appear below. Press **Copy** beside your npub under **Your identity** and give it to your friends.
+2. Open **Settings → Social**, type your name under **Social profile** and press **Create social profile**. This creates your identity; **Your identity**, **Relays** and **Sharing** appear below. Press **Copy** beside your npub under **Your identity** and give it to your friends.
 3. Under **Relays** on the same section, type your group's relay address (`wss://…`) and press **Add relay**. The row shows **Connected** once the relay accepts you.
 4. Open **Social → Friends**, paste a friend's npub and press **Add friend**. The name field is optional: leave it empty to see the name they publish, or fill it to see them under your own name for them. Only you see that name.
 
-Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend; until then the Friends tab says which of the two is missing. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Your profile** and press **Save**. To add a picture, choose a file under **Your profile** and press **Save**: friends see it beside your name on their Feed rows, the Feed's rail and the Friends page. See [Settings → Social](Settings-Reference#social) for the file types and sizes.
+Ask your friends to add your npub the same way, on the same relay. Nothing arrives until you have at least one relay and one friend; until then the Friends tab says which of the two is missing. Your name reaches a friend the first time you are both connected to the same relay; change it later under **Social profile** and press **Save**. To add a picture, choose a file under **Social profile** and press **Save**: friends see it beside your name on their Feed rows, the Feed's rail and the Friends page. See [Settings → Social](Settings-Reference#social) for the file types and sizes.
 
 ## Reviewing a title
 
@@ -148,7 +148,7 @@ To move the identity to another machine:
 2. Paste the `nsec1…` value into **Replace with another secret key**.
 3. Press **Replace identity**. The button becomes **Click again to replace** — press it again to confirm.
 
-Your npub updates immediately and relay connections re-sign with the new key. Friends do not need to re-add you. The profile you saved under the key comes back from your relays once they connect; if it never reached a relay, save your name again under **Your profile**. The old key is gone from this install once replaced, so keep the backup until you are sure.
+Your npub updates immediately and relay connections re-sign with the new key. Friends do not need to re-add you. The profile you saved under the key comes back from your relays once they connect; if it never reached a relay, save your name again under **Social profile**. The old key is gone from this install once replaced, so keep the backup until you are sure.
 
 ## The wire protocol
 
