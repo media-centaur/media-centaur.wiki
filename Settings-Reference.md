@@ -11,7 +11,7 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 The Settings page is organised into four groups in the sidebar:
 
 - **Operational** — System (version, updates, database, service control), Services.
-- **General** — Preferences, Controls.
+- **General** — Preferences, Profiles, Controls.
 - **Media** — Library, TMDB, Acquisition, Media Import, Playback, Language.
 - **Infrastructure** — Maintenance, Danger Zone.
 
@@ -50,6 +50,17 @@ Each toggle takes effect immediately and persists across restarts.
 - **Letterboxd links** (default on) — movie pages carry a small Letterboxd button beside the Manage cog, opening the film's Letterboxd page in a new tab — log a diary entry or read ratings there. Movies only; Letterboxd doesn't cover TV. No Letterboxd account or API key is involved — it's a plain link.
 - **Apps** (default off) — shows the [Apps](Apps) launcher in the sidebar. Only the sidebar entry is affected: `/apps` stays reachable by URL, and apps you've added are kept either way.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
+
+### Profiles
+
+Who watches on this install. One card per profile:
+
+- **Picture** — **Add picture** (or **Change picture**) opens the picture field: choose a JPEG, PNG or WebP, drag the square to choose what shows, **Save picture**. **Remove** clears it on the next save.
+- **Name** — up to 50 characters; saves when you leave the field or press Enter.
+- **Colour** — the circle's colour, from the swatches or the ring.
+- **Remove profile** — click, then click again to confirm. The last profile can't be removed.
+
+**Add profile** adds another person. With more than one profile the app asks **Who's watching?** when it opens, and the sidebar shows the active profile; press it to switch. In this release every profile still shares one watch history; the next release gives each its own.
 
 ### Controls
 
