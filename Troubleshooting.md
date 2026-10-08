@@ -148,6 +148,16 @@ If you still see the failure on a machine where a desktop session is clearly run
 - Quitting with `q` skips the save (that's the point of `q` vs `Q`). Use `Q` or `Esc` to quit-and-save.
 - Completion is locked at 90% of duration; once complete, it never regresses.
 
+### A film that was playing during *Update now* is not tracked afterwards
+
+Only on the update to the release that introduced [profiles](Profiles). Media Centaur records a playing film under the profile that started it, and it learns that profile back from the running mpv when it restarts. An mpv started by the release before profiles carries no profile, so after the update Media Centaur leaves it alone rather than guess: the film keeps playing, but its position is not saved and nothing is recorded in Watch History when it ends. Close mpv and press **Play** again; the title resumes from the last position saved before the update.
+
+Automatic updates wait for playback to end, so this only happens with a manual **Update now** while something is playing.
+
+### Progress from the seconds around an update may be lost
+
+During an update the database is migrated a few seconds before the new version starts serving. In that window the version going out cannot save position, so a film playing through a manual **Update now** loses at most the last few seconds of position; everything saved before the update is kept.
+
 ## Acquisition (Prowlarr / Download client) not working
 
 - **No download features on the Incoming page** (no release search, no plans, no grab buttons — the page only shows the release forecast) — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.
