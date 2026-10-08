@@ -28,6 +28,7 @@
 - [Searching & Downloading](Searching-and-Downloading)
 - [Watch History](Watch-History)
 - [Playback](Playback)
+- [Profiles](Profiles)
 - [Apps](Apps)
 - [Keyboard & Gamepad](Keyboard-and-Gamepad)
 - [Review Queue](Review-Queue)

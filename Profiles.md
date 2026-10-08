@@ -1,0 +1,52 @@
+# Profiles
+
+A profile is one person who watches on this install. Each profile keeps its own:
+
+- watch progress and resume points,
+- Continue Watching on the [Home page](Home-Page),
+- the [Watch History](Watch-History) page,
+- remembered audio and subtitle tracks ([Playback](Playback#language--subtitle-preferences)),
+- the prompt after finishing a title ([Playback](Playback#after-mpv-closes)).
+
+Everything else is the install's, shared by every profile: the library, the [watchlist](Watchlist), release tracking and downloads, [Social](Social) (your identity, social profile, relays, friends and what you share), every setting, and the Status page.
+
+A profile is not an account. There is no password and no permissions: every profile sees the whole library and every page, and any profile can edit any other under Settings → Profiles.
+
+## One profile
+
+A new install, and one upgraded from a version before profiles, has one profile, **Me**. With one profile nothing asks who is watching, the sidebar shows no profile, and the app behaves as it did before profiles. An upgraded install's existing progress and history belong to Me. Rename it, or give it a picture and a colour, under [Settings → Profiles](Settings-Reference#profiles).
+
+## Who's watching?
+
+With two or more profiles the app opens on **Who's watching?**: one circle per profile, showing its picture or the first letter of its name. Pick one and the page you were headed for opens as that person. The choice lasts until the browser closes; the next time the browser opens, the app asks again. It never asks mid-session.
+
+To add a person here, type a name under **Add profile** and press Enter. Up to eight profiles.
+
+With the keyboard or gamepad, the arrows move between the circles and Enter or A picks.
+
+## Switching
+
+With more than one profile the sidebar shows the active profile's circle and name at the top. Press it to return to **Who's watching?** and pick someone else. Everything that opens from then on is the new profile's: Continue Watching, the point **Play** resumes from, the History page, remembered tracks.
+
+A switch does not touch what is already playing. A film started by one profile keeps recording under that profile until mpv closes, whoever is active in the browser by then.
+
+## Settings → Profiles
+
+Add, rename, picture, colour and remove are under [Settings → Profiles](Settings-Reference#profiles).
+
+Removing a profile removes its watching with it: progress, history and remembered tracks. The library, your files and the watchlist are untouched. The last profile can't be removed. A browser that was using the removed profile goes back to **Who's watching?**.
+
+## What's per profile and what's shared
+
+| Per profile | Shared by everyone |
+|---|---|
+| Watch progress and resume | The library and your files |
+| Continue Watching | The watchlist |
+| The Watch History page | Release tracking and downloads |
+| Remembered audio and subtitle tracks | Social: identity, social profile, relays, friends, sharing |
+| The prompt after finishing a title | Every setting, including Preferences and Controls |
+| | The Status page, including its Playback figures |
+
+## Friends
+
+Sharing is the install's, not the profile's. With **Share what you watch** on, whatever any profile finishes is sent under your one social identity, and your friends see one person. See [Social](Social).

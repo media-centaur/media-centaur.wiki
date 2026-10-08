@@ -20,7 +20,7 @@ Start with **[Installation](Installation)** → **[First Run](First-Run)** → *
 The left sidebar is organised as a short book:
 
 - **Getting Started** — install, first run, add your library.
-- **Using Media Centaur** — browsing, watchlist, friends' reviews, playback, input, review queue, release tracking, watch history.
+- **Using Media Centaur** — browsing, watchlist, friends' reviews, playback, profiles, input, review queue, release tracking, watch history.
 - **Setup Guides** — TMDB, Prowlarr, download clients, backup, running as a service.
 - **Reference** — settings, FAQ, troubleshooting.
 

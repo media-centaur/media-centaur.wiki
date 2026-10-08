@@ -25,13 +25,13 @@ Media Centaur figures out *what* to play for you:
 
 Media Centaur also figures out *which tracks* to play. A per-install **policy** (Settings → Playback → **Language & Subtitles**) decides the audio language and whether subtitles appear — for example "original audio when available, English subtitles only when the audio isn't a language I understand." The matching tracks are selected automatically when mpv launches, so you don't re-pick them every time.
 
-**Per-title overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centaur remembers it for that specific show or movie and applies it on the next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
+**Per-title overrides.** When a show or movie needs different tracks than your default, just change the audio or subtitle track in mpv (press `TAB`) during playback. If your choice differs from what the policy picked, Media Centaur remembers it for that specific show or movie, for the [profile](Profiles) that was watching, and applies it on that profile's next play — the next episode, or a rewatch. Overrides are stored as *languages*, not track numbers, so they survive a re-download that reorders the tracks in the file.
 
 A remembered override shows up in the show or movie's detail view: open **Manage** (the cog) and look for the **Remembered tracks** line (for example *"Japanese audio · English subtitles"*). Press **Reset to default** there to forget it and go back to following your policy.
 
 ## Resume
 
-Progress is saved as you watch:
+Progress belongs to the [profile](Profiles) that pressed **Play**: resume points, completion and the Continue Watching row are that profile's, and another profile starts the same title from its own position. It is saved as you watch:
 
 - Every 60 seconds during continuous playback.
 - On pause, stop, or end-of-file.
@@ -61,7 +61,7 @@ mpv's full diagnostic output is also captured to **Status → Playback** (and to
 
 ## Multiple concurrent playback
 
-Media Centaur can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately.
+Media Centaur can track multiple mpv processes at once — useful if you want to preview something on a second screen while the main TV is playing something else. Each session is tracked independently and its progress is saved separately, under the profile that started it; switching profiles in the browser does not move a running session to the new profile.
 
 ## Built into the player
 
@@ -107,8 +107,10 @@ If you finished a movie (it reached the end credits, or 90% of its length) befor
 
 The same happens when you finish a show — when the episode you finished is the latest one TMDB lists as aired, not just the last one you have downloaded. If the show has ended, the row offers **Review**, **Delete all files** and **Done**. If it's still airing, the row says you're caught up and offers **Review**, **Track release dates** (so the next episode shows on your watchlist) and **Done**; nothing is offered for deletion. Finishing an earlier episode shows nothing.
 
+The row opens for the [profile](Profiles) that was watching. If the browser has switched to another profile by the time mpv closes, nothing opens.
+
 Turn it off under Settings → Preferences → **Ask after finishing a title**.
 
 ## Recovery
 
-If you restart Media Centaur while mpv is still playing, Media Centaur reconnects to the running mpv process on startup and resumes observing — no interruption, no lost progress.
+If you restart Media Centaur while mpv is still playing, Media Centaur reconnects to the running mpv process on startup and resumes observing, under the profile that started it — no interruption, no lost progress. The one exception is the update that introduced profiles: see [Troubleshooting](Troubleshooting#a-film-that-was-playing-during-update-now-is-not-tracked-afterwards).

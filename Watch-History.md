@@ -1,6 +1,6 @@
 # Watch History
 
-The Watch History page (`/history`) is a chronological record of everything you've watched in Media Centaur — every play, pause, completion, and resume. Open it via the **Watch history** link on the Status page's Playback drill-in, or navigate directly to `/history`. (It has no sidebar entry of its own — it's a record you consult occasionally, not a daily destination.)
+The Watch History page (`/history`) is a chronological record of everything the active [profile](Profiles) has watched in Media Centaur — every play, pause, completion, and resume. Another profile's watching is on its own page, after a switch; the Playback figures on the Status page count every profile together. Open it via the **Watch history** link on the Status page's Playback drill-in, or navigate directly to `/history`. (It has no sidebar entry of its own — it's a record you consult occasionally, not a daily destination.)
 
 [![Watch history — stats and heatmap](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/history-heatmap.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/history-heatmap.png)
 
@@ -35,3 +35,4 @@ Watch History is populated by mpv playback sessions. A session writes events at 
 
 - **[Playback](Playback)** — what generates each event.
 - **[Browsing Your Library](Browsing-Your-Library)** — the Continue Watching zone is the live counterpart to Watch History.
+- **[Profiles](Profiles)** — whose history this is, and how to switch.
