@@ -26,7 +26,7 @@ With the keyboard or gamepad, the arrows move between the circles and Enter or A
 
 ## Switching
 
-With more than one profile the sidebar shows the active profile's circle and name at the top. Press it to return to **Who's watching?** and pick someone else. Everything that opens from then on is the new profile's: Continue Watching, the point **Play** resumes from, the History page, remembered tracks.
+With more than one profile the sidebar's **System** group starts with the active profile's name, behind a person icon in the profile's colour. Press it to return to **Who's watching?** and pick someone else. Everything that opens from then on is the new profile's: Continue Watching, the point **Play** resumes from, the History page, remembered tracks.
 
 A switch does not touch what is already playing. A film started by one profile keeps recording under that profile until mpv closes, whoever is active in the browser by then.
 

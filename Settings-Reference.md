@@ -60,7 +60,7 @@ Who watches on this install. One card per profile:
 - **Colour** — the circle's colour, from the swatches or the ring.
 - **Remove profile** — click, then click again to confirm. The profile's progress, history and remembered tracks go with it; the library and the watchlist stay. The last profile can't be removed.
 
-**Add profile** adds another person, up to eight. With more than one profile the app asks **Who's watching?** when it opens, and the sidebar shows the active profile; press it to switch. Each profile keeps its own progress, resume points, Continue Watching, history and remembered tracks; everything else is shared. See [Profiles](Profiles).
+**Add profile** adds another person, up to eight. With more than one profile the app asks **Who's watching?** when it opens, and the active profile's name heads the sidebar's **System** group; press it to switch. Each profile keeps its own progress, resume points, Continue Watching, history and remembered tracks; everything else is shared. See [Profiles](Profiles).
 
 ### Controls
 
