@@ -20,7 +20,9 @@ A new install, and one upgraded from a version before profiles, has one profile,
 
 With two or more profiles the app opens on **Who's watching?**: one circle per profile, showing its picture or the first letter of its name. Pick one and the page you were headed for opens as that person. The choice lasts until the browser closes; the next time the browser opens, the app asks again. It never asks mid-session.
 
-To add a person here, type a name under **Add profile** and press Enter. Up to eight profiles.
+To add a person here, press **Add profile**, the dashed circle at the end of the row, type a name and press **Add** (or Enter); **Cancel** or Escape closes it. Up to eight profiles. A new profile starts on a colour of its own, the first of the eight that nobody has, so the circles differ from the start; change it under [Settings → Profiles](Settings-Reference#profiles).
+
+When you open **Who's watching?** from the sidebar to switch, the profile you are already using has a ring around its circle.
 
 With the keyboard or gamepad, the arrows move between the circles and Enter or A picks.
 
