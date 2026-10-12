@@ -32,7 +32,7 @@ The relay is [`social-relay`](https://github.com/media-centaur/social-relay): on
 
    A JSON document with `"supported_nips":[1,9,11,42,86]` and a `"version"` means the relay and the proxy are working.
 
-6. Add each member (next section), then they add `wss://relay.example.com` under **Settings → Social → Relays**. The row reads **Connected** once the relay has accepted their key. Members also add each other under **Friends**; the relay does not do that for them.
+6. Add each member (next section), then they add `wss://relay.example.com` under **Settings → Social → Relays**. The row reads **Connected** once the relay has accepted their key. Tell them to choose **Everyone on this relay** when they add it: every member then sees every other without adding anyone.
 
 ## Configuration
 
@@ -59,7 +59,7 @@ docker run --rm -e SOCIAL_RELAY_ADMIN_KEY ghcr.io/media-centaur/social-relay mem
 
 Changes apply at once. A member whose Media Centaur is already connected starts reading without reconnecting; a removed member stops receiving immediately. Members survive relay restarts.
 
-A removed member's earlier activity stays on the relay until they make the same statement again; they cannot delete them and neither can you, short of stopping the relay and deleting the database file.
+A removed member's activity is deleted from the relay when you remove them (social-relay v0.8.0 or later; an older relay keeps it). Their Media Centaur republishes it if you add them back.
 
 ## Backup and upgrades
 
