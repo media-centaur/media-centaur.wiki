@@ -1,13 +1,11 @@
 # Download Clients
 
-Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on the Incoming page (`/incoming`), Media Centaur needs a direct driver for that client. Two drivers exist, one per protocol slot:
+Media Centaur sends each grab to your download client itself, shows the live queue on the Incoming page (`/incoming`) and cancels there, so it needs a direct driver for the client. Two drivers exist, one per protocol slot:
 
 - **Torrent client:** qBittorrent
 - **Usenet client:** SABnzbd
 
-You can configure one client per protocol, and both at once. Prowlarr routes each grab to the right client by the indexer's protocol — torrent indexers to qBittorrent, usenet indexers to SABnzbd — and Media Centaur shows both queues merged in Incoming's **In flight** section.
-
-**Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your media directory, and the library ingests them. The only thing missing is the live queue view.
+You can configure one client per protocol, and both at once. Each grab goes to the client of the release's protocol — torrent releases to qBittorrent, usenet releases to SABnzbd — under that client's **Category**, and Media Centaur shows both queues merged in Incoming's **In flight** section. Prowlarr is search only; grabs made by Media Centaur do not appear in Prowlarr's **History**.
 
 [![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
@@ -19,21 +17,20 @@ Searches surface results grouped by query — each expansion runs in parallel �
 
 ## Clients that work today
 
-| Client | Grabs (via Prowlarr) | Live queue view |
-|---|---|---|
-| qBittorrent | ✅ | ✅ |
-| SABnzbd | ✅ | ✅ |
-| Transmission | ✅ | — (driver wanted) |
-| Deluge | ✅ | — (driver wanted) |
-| rTorrent / Flood | ✅ | — (driver wanted) |
-| µTorrent | ✅ | — (driver wanted) |
-| Aria2 | ✅ | — (driver wanted) |
-| NZBGet | ✅ | — (driver wanted) |
-| Anything else Prowlarr supports | ✅ | — |
+| Client | Grabs and live queue view |
+|---|---|
+| qBittorrent | ✅ |
+| SABnzbd | ✅ |
+| Transmission | — (driver wanted) |
+| Deluge | — (driver wanted) |
+| rTorrent / Flood | — (driver wanted) |
+| µTorrent | — (driver wanted) |
+| Aria2 | — (driver wanted) |
+| NZBGet | — (driver wanted) |
 
 ## Requesting a driver
 
-If you'd like the in-app queue view for a specific client, [open a GitHub issue](https://github.com/media-centaur/media-centaur/issues/new) mentioning:
+If you'd like Media Centaur to work with a specific client, [open a GitHub issue](https://github.com/media-centaur/media-centaur/issues/new) mentioning:
 
 - Which client (and version).
 - Which credentials / host setup you have available.
@@ -43,7 +40,7 @@ The driver layer is a small, pluggable behaviour — adding a new client is a co
 
 ## Configuring the client inside Prowlarr
 
-Each client has its own set of fields in Prowlarr's **Settings → Download Clients → Add** dialog.
+Registering the client in Prowlarr is optional. Media Centaur does not send grabs through Prowlarr's entry; **Detect from Prowlarr** reads it to prefill the client's address, username and category in Media Centaur, and Prowlarr's own interface uses it for grabs you make there. Each client has its own set of fields in Prowlarr's **Settings → Download Clients → Add** dialog.
 
 ### qBittorrent
 
@@ -53,29 +50,13 @@ Each client has its own set of fields in Prowlarr's **Settings → Download Clie
 | Port | `8080` (default Web UI port) |
 | Username | your qBittorrent username |
 | Password | your qBittorrent password |
-| Category | `media-centaur` (optional, for organisation) |
+| Category | `prowlarr` (Detect copies it into Media Centaur) |
 
 In qBittorrent, set the default save path (or the category save path if you set a category) to a directory inside one of your Media Centaur media directories (Settings → Library → Media Directories).
 
 #### Running qBittorrent in Docker
 
 If you don't have qBittorrent installed yet, the fastest path is the dedicated [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) repo. One `curl … | sh` brings up Prowlarr + qBittorrent + FlareSolverr + a VPN gateway, pre-registers qBittorrent with Prowlarr, and verifies VPN isolation before exiting. See the [Quickest start: prowlarr-stack](Prowlarr-Integration#quickest-start-prowlarr-stack) section of the Prowlarr Integration page.
-
-### Transmission
-
-| Field | Value |
-|---|---|
-| Host | `localhost` |
-| Port | `9091` |
-| URL Base | `/transmission/` |
-
-### Deluge
-
-| Field | Value |
-|---|---|
-| Host | `localhost` |
-| Port | `8112` |
-| Password | your Deluge Web UI password |
 
 ### SABnzbd (usenet)
 
@@ -84,24 +65,29 @@ If you don't have qBittorrent installed yet, the fastest path is the dedicated [
 | Host | `localhost` |
 | Port | `8080` |
 | API Key | SABnzbd → **Settings → General** |
+| Category | `prowlarr` (Detect copies it into Media Centaur) |
 
-## Configuring the in-app queue view
+## Configuring your clients in Media Centaur
 
-If you want Incoming's live queue and in-app cancel, give Media Centaur direct credentials in **Settings → Acquisition**. There is one subform per protocol slot; fill in the clients you use.
+Give Media Centaur direct credentials in **Settings → Acquisition**. There is one subform per protocol slot; fill in the clients you use.
 
 **Torrent Client**
 
 - **Type:** qBittorrent
 - **URL:** e.g. `http://localhost:8080`
 - **Username / Password:** your qBittorrent Web UI credentials
+- **Category:** the category Media Centaur files its downloads under, default `prowlarr`
 
 **Usenet Client**
 
 - **Type:** SABnzbd
 - **URL:** e.g. `http://localhost:8085`
 - **API Key:** SABnzbd → **Config → General → API Key**
+- **Category:** the category Media Centaur files its downloads under, default `prowlarr`
 
-Press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
+The client puts a download's completed folder under its category, so the category's completed folder must be inside a watched media directory (**Settings → Library → Media Directories**); otherwise the file downloads but never reaches the library. A client already registered in Prowlarr normally has such a category, and **Detect from Prowlarr** fills the field from it. Clear the field to send no category.
+
+Press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled with the address, username and category, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
 
 Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Incoming's download features appear once Prowlarr plus at least one client have passing tests.
 
@@ -113,5 +99,5 @@ Download-client credentials are never read from TOML by design — they have to 
 
 ## Related
 
-- **[Prowlarr Integration](Prowlarr-Integration)** — the routing piece.
+- **[Prowlarr Integration](Prowlarr-Integration)** — the search piece.
 - **[Release Tracking](Release-Tracking)** — what sends grabs automatically.

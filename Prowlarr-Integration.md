@@ -1,6 +1,6 @@
 # Prowlarr Integration
 
-[Prowlarr](https://prowlarr.com/) is an indexer aggregator that connects search sources (torrent / usenet indexers) to your download client. Media Centaur integrates with Prowlarr to add manual search, automated acquisition, and release-grab buttons to the UI.
+[Prowlarr](https://prowlarr.com/) is an indexer aggregator that searches torrent and usenet indexers through one API. Media Centaur searches through Prowlarr to add manual search, automated acquisition, and release-grab buttons to the UI, then sends each chosen release to your download client itself.
 
 **Prowlarr is entirely optional** — Media Centaur is a full library manager without it. If you don't need to search or download, skip this page.
 
@@ -9,9 +9,11 @@
 ## Architecture
 
 ```
-Media Centaur  →  Prowlarr  →  Download client  →  media directory  →  Media Centaur
-  (search)       (indexers)   (qBit/Deluge/etc)   (Watcher picks up)
+Media Centaur  →  Prowlarr  →  Media Centaur  →  Download client  →  media directory  →  Media Centaur
+  (search)       (indexers)     (grab)          (qBit/SABnzbd)     (Watcher picks up)
 ```
+
+Prowlarr is search only. Media Centaur fetches the chosen release through Prowlarr and sends it to your download client directly, under that client's **Category**, so a grab made by Media Centaur does not show in Prowlarr's **History**.
 
 The critical link: **your download client must save completed downloads to a directory that Media Centaur is watching.** Otherwise the file downloads but never reaches the library.
 
@@ -19,7 +21,7 @@ The critical link: **your download client must save completed downloads to a dir
 
 - **Media search** — search TMDB from the Incoming page, pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
 - **Automatic downloads** — release tracking plans and grabs new episodes of tracked shows as they air. See [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads).
-- **Download queue view** — with a client that has a direct driver (qBittorrent, SABnzbd), the Incoming page (`/incoming`) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
+- **Downloads** — Media Centaur sends each grab to your qBittorrent or SABnzbd itself, and the Incoming page (`/incoming`) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
 ## Quickest start: prowlarr-stack
 
@@ -50,7 +52,7 @@ Prefer rolling your own? Keep reading.
 ## Required infrastructure
 
 1. A running Prowlarr with at least one indexer configured.
-2. A download client that Prowlarr is configured to use.
+2. A download client Media Centaur has a driver for (qBittorrent or SABnzbd), configured under **Settings → Acquisition**.
 
 Without both, the Incoming page shows only its release forecast — no release search, no plans, no grab buttons. No errors, just graceful degradation.
 
@@ -90,9 +92,9 @@ For best 4K coverage, add indexers that carry remux and UHD releases.
 
 For a deeper guide — picking a sensible set, why "more isn't better," diagnosing slow searches, and which indexers to disable when the stack feels sluggish — see **[Indexer setup & optimization](https://github.com/media-centaur/prowlarr-stack/blob/main/docs/indexers.md)** in the prowlarr-stack repo. It applies whether or not you're using that stack.
 
-### 2. Add a download client
+### 2. Add a download client (optional)
 
-**Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
+**Settings → Download Clients → Add.** Pick your client and fill in its host, port, credentials and category. Media Centaur does not send grabs through this entry: **Detect from Prowlarr** reads it to prefill the client's address, username and category in Media Centaur's own settings, and Prowlarr's own interface uses it for grabs you make there. See [Download Clients](Download-Clients) for the per-client fields.
 
 > If you used the [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) installer, qBittorrent is already registered in Prowlarr — skip this step.
 
@@ -113,7 +115,7 @@ In your download client, set the completed-download location to a directory Medi
 
 ### 4. Verify
 
-In Prowlarr, click the search icon next to any indexer to confirm it returns results. Then click the download icon on a result to confirm the grab routes to your client and the file lands in the completion directory.
+In Prowlarr, click the search icon next to any indexer to confirm it returns results. Media Centaur's own link to the client is tested under **Settings → Acquisition** (below); the download icon on a Prowlarr result tests Prowlarr's entry, not Media Centaur's.
 
 ## Configure Media Centaur
 
@@ -147,10 +149,11 @@ grab or one you searched for and picked yourself:
 
 1. **Searching** — looking for an acceptable release (automatic pursuits only).
 2. **Grabbing** — a release has been chosen (by you, by an approved plan, or by the
-   search) and is being sent to Prowlarr. Usually seconds; it waits here while Prowlarr
-   or your download client is unreachable, and continues on its own when they return.
-   If Prowlarr refuses the release, the pursuit searches for another one.
-3. **Grabbed** — Prowlarr has handed the release to your download client and is waiting
+   search); Media Centaur fetches it through Prowlarr and sends it to your download
+   client. Usually seconds; it waits here while Prowlarr or your download client is
+   unreachable, checking once a minute, and continues on its own when they return.
+   If the client refuses the release, the pursuit searches for another one.
+3. **Grabbed** — your download client accepted the release and Media Centaur is waiting
    for it to appear in the client's queue. Usually seconds.
 4. **Downloading** — the release is downloading in your download client.
 5. **Downloaded** — Media Centaur watched the download at your client and has seen it
@@ -161,10 +164,12 @@ grab or one you searched for and picked yourself:
 A manual grab clears itself once its file lands in your library — you no
 longer have to cancel it by hand.
 
-Prowlarr reports whether it managed to *hand over* a release, not whether the download
-started, which is why **Grabbed** and **Downloading** are separate stages. A pursuit that
-stays **Grabbed** for half an hour becomes **Not at your client**: the hand-off was accepted
-and the download never appeared, so a different release is the recovery.
+The client reports that it *accepted* a release, not that the download started, which is
+why **Grabbed** and **Downloading** are separate stages. Media Centaur records the client's
+job id at grab time and recognises the download by it, including while SABnzbd is still
+fetching the NZB. A pursuit that stays **Grabbed** for half an hour becomes **Not at your
+client**: the release was accepted and the download never appeared, so a different release
+is the recovery.
 
 If a pursuit downloaded but never reached your library, it sits on
 **Downloaded — Finished at your download client. Importing, or already in your library.** instead of completing. The usual cause is a
@@ -185,7 +190,7 @@ No warnings — acquisition is simply inactive.
 ## Troubleshooting
 
 - **Search returns no results** — verify at least one indexer is configured and returns results inside Prowlarr itself.
-- **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
+- **Grab succeeds but download never starts** — check the client's own queue and logs for the rejected addition; a full disk or an unwritable category path makes a client drop what it is given. Prowlarr's **History** does not list grabs made by Media Centaur.
 - **Download completes but doesn't appear in library** — the completion directory isn't inside a media directory. Fix the download client's save path.
 - **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centaur host.
 - **prowlarr-stack: VPN-isolation check failed** — `docker logs gluetun` will tell you why; usually a wrong VPN credential. Re-run `./setup --reconfigure` to enter new values.
