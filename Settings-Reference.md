@@ -148,12 +148,11 @@ The Incoming page's download features and Release Tracking's grab buttons stay h
 
 | Row | Form fields |
 |---|---|
-| **Torrent client** (qBittorrent) | **Client**; **Address** (e.g. `http://localhost:8080`); **Username**; **Password**; **Category** (default `prowlarr`). |
-| **Usenet client** (SABnzbd) | **Client**; **Address** (e.g. `http://localhost:8085`); **API key** (SABnzbd → Config → General → API Key); **Category** (default `prowlarr`). |
+| **Torrent client** (qBittorrent) | **Client**; **Address** (e.g. `http://localhost:8080`); **Username**; **Password**. |
+| **Usenet client** (SABnzbd) | **Client**; **Address** (e.g. `http://localhost:8085`); **API key** (SABnzbd → Config → General → API Key). |
 
-- **Category** is what Media Centaur files its downloads under at that client. The client puts the completed folder under it, so it must be inside a watched media directory. Clear the field to send no category.
-- **Detect from Prowlarr** (on the card, available once Prowlarr is stored) reads Prowlarr's configured download clients and puts each on its slot's row as *Detected from Prowlarr, not saved*, with the address, username and category filled in. Prowlarr never returns credentials: press **Review**, enter the password or API key, check the address (Prowlarr often reports a Docker-internal hostname such as `qbittorrent:8080` that only resolves inside the container network), then **Save and test**.
-- One client per protocol: Media Centaur sends each grab to the client of the release's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
+- **Detect from Prowlarr** (on the card, available once Prowlarr is stored) reads Prowlarr's configured download clients and puts each on its slot's row as *Detected from Prowlarr, not saved*. Prowlarr never returns credentials: press **Review**, enter the password or API key, check the address (Prowlarr often reports a Docker-internal hostname such as `qbittorrent:8080` that only resolves inside the container network), then **Save and test**.
+- One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
 - The address on the row opens the client's own web UI, where per-job details Media Centaur doesn't mirror live (such as the full log of a failed SABnzbd repair).
 
 **Download button** (its control appears once Prowlarr's test passes; until then the card says so)

@@ -54,10 +54,11 @@ Reinventing any of the above is a multi-year project. Delegating to mpv is how M
 
 It's entirely optional and wraps [Prowlarr](https://prowlarr.com/):
 
-1. You search in Media Centaur (or Release Tracking triggers a search); Prowlarr runs the search against your indexers.
-2. Media Centaur fetches the chosen release through Prowlarr and sends it to your download client itself (qBittorrent or SABnzbd), under that client's **Category**. The grab does not appear in Prowlarr's History. Prowlarr serves the release, so its VPN or proxy path is the only one used; leave each indexer's **Redirect** setting off in Prowlarr.
-3. The download client downloads the file into a media directory.
-4. Media Centaur's watcher sees the file, identifies it, and adds it to the library.
+1. You search in Media Centaur (or Release Tracking triggers a search).
+2. Media Centaur sends a grab to Prowlarr.
+3. Prowlarr routes the grab to *its* configured download client.
+4. The download client downloads the file into a media directory.
+5. Media Centaur's watcher sees the file, identifies it, and adds it to the library.
 
 See [Prowlarr Integration](Prowlarr-Integration).
 
