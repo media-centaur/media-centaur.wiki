@@ -13,7 +13,7 @@ Media Centaur  →  Prowlarr  →  Media Centaur  →  Download client  →  med
   (search)       (indexers)     (grab)          (qBit/SABnzbd)     (Watcher picks up)
 ```
 
-Prowlarr is search only. Media Centaur fetches the chosen release through Prowlarr and sends it to your download client directly, under that client's **Category**, so a grab made by Media Centaur does not show in Prowlarr's **History**.
+Prowlarr is search only. Media Centaur fetches the chosen release through Prowlarr's link — which, for a usenet release, redirects to the indexer's own NZB link, so the machine running Media Centaur must reach your indexers as Prowlarr's does — and sends it to your download client directly, under that client's **Category**. A grab made by Media Centaur does not show in Prowlarr's **History**.
 
 The critical link: **your download client must save completed downloads to a directory that Media Centaur is watching.** Otherwise the file downloads but never reaches the library.
 
@@ -149,10 +149,11 @@ grab or one you searched for and picked yourself:
 
 1. **Searching** — looking for an acceptable release (automatic pursuits only).
 2. **Grabbing** — a release has been chosen (by you, by an approved plan, or by the
-   search); Media Centaur fetches it through Prowlarr and sends it to your download
-   client. Usually seconds; it waits here while Prowlarr or your download client is
-   unreachable, checking once a minute, and continues on its own when they return.
-   If the client refuses the release, the pursuit searches for another one.
+   search); Media Centaur fetches it from the indexer through Prowlarr's link and
+   sends it to your download client. Usually seconds; it waits here while Prowlarr
+   or your download client is unreachable, checking once a minute, and continues on
+   its own when they return. If the indexer cannot serve the release or the client
+   refuses it, the pursuit searches for another one.
 3. **Grabbed** — your download client accepted the release and Media Centaur is waiting
    for it to appear in the client's queue. Usually seconds.
 4. **Downloading** — the release is downloading in your download client.
