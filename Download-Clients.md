@@ -15,7 +15,9 @@ Searches surface results grouped by query â€” each expansion runs in parallel â€
 
 [![Download search results](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/download-search.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/download-search.png)
 
-## Clients that work today
+## Supported clients
+
+Only a client with a driver receives grabs and shows its queue in Media Centaur.
 
 | Client | Grabs and live queue view |
 |---|---|

@@ -12,7 +12,7 @@ Open the listed URL and Media Centaur will redirect you to a guided **Setup Tour
 4. **mpv** — the media player Media Centaur launches when you press Play.
 5. **ffprobe** — used to detect embedded subtitle tracks. Auto-detected on common Linux/macOS paths.
 6. **Prowlarr** *(optional)* — indexer aggregator for in-app search.
-7. **Download client** *(optional)* — qBittorrent / Transmission, for grab-progress tracking.
+7. **Download client** *(optional)* — qBittorrent or SABnzbd, which receives grabs and reports progress.
 8. **Summary** — review every component with status glyphs (✓ / ! / ✗ / —) and an Edit link back to anything that still needs work.
 
 Each configuration step names what it is, states its current status, and lists **What you'll need**. Inputs and the **Test connection** button live below.
