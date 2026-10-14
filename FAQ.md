@@ -88,6 +88,10 @@ Releases that carry no id — most of what public torrent indexers return — ar
 
 When the match gets one wrong, the gap banner's **Show them anyway** lists every rejected release with the reason, and choosing one assigns it to the plan.
 
+## Will a new movie be grabbed as a cam?
+
+No. A cam, telesync, telecine, screener or workprint is a copy made before the retail release, and the resolution in its name (`CAM-Rip.1080p`) describes the encode, not the picture. Automatic grabs never take one, even for a title set to take lower quality. When such a copy is the only release, the plan board reports the movie as available only in lower quality, with the copy labelled *Cam*, *Telesync* and so on. You can still choose it from there by hand.
+
 ## Why does the board say a show is only available in lower quality?
 
 Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. It does not start tracking the show — the acceptance is kept against the title itself. Reverse it with **Undo** on the plan board. Once the board is gone, **Reset** clears it: for a title in your library it sits in the Manage sheet behind the gear, above the file list; for one you don't own yet it sits with the tracking controls on the title's page.

@@ -65,7 +65,7 @@ A plan is made only for a title with **Auto-grab** on. What happens to it is you
 
 A title with **Track release dates** on and **Auto-grab** off is never planned; its next release only shows on its watchlist row. Searching from the Incoming page still works.
 
-Quality is governed by the Auto-acquisition settings, **Highest resolution** and **Within a resolution**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists. **Undo** on the board clears it; once the board is gone, open the title from the watchlist and press **Reset** on the acceptance row under *Automation*.
+Quality is governed by the Auto-acquisition settings, **Highest resolution** and **Within a resolution**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists, except a cam, telesync, telecine, screener or workprint, which is never grabbed automatically. **Undo** on the board clears it; once the board is gone, open the title from the watchlist and press **Reset** on the acceptance row under *Automation*.
 
 ### The waiting state
 
