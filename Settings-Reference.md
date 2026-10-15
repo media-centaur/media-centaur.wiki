@@ -64,7 +64,7 @@ Who watches on this install. One card per profile:
 
 ### Controls
 
-Remap every keyboard and gamepad binding. Each row has separate KEY and PAD columns — click the pencil icon to listen for a new key or pad button, click the X to clear a binding. Choose **Xbox** or **PlayStation** glyph style at the top. Reset per-category or all at once; **Reset all** arms on the first press and resets on the second. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
+Remap every keyboard and gamepad binding. Each row shows the action's Key and Pad as keycaps — press a keycap, then the key or gamepad button to put there; the X beside a keycap unbinds it. Choose **Xbox** or **PlayStation** glyph style on the Bindings card. Reset per category on each card, or **Reset all** on the Bindings card, which arms on the first press and resets on the second. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
 
 ### Library
 

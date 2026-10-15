@@ -11,12 +11,13 @@ Every keyboard key and gamepad button listed below can be customized at **Settin
 To rebind:
 
 1. Open Settings → Controls
-2. Hover the binding you want to change
-3. Click the pencil icon on the Key (or Pad) slot
-4. Press the new key (or gamepad button) you want to bind
-5. If the key was already used, the two bindings swap automatically
+2. Press the keycap you want to change — the Key or the Pad one
+3. Press the new key (or gamepad button) you want to bind
+4. If the key was already used, the two bindings swap automatically
 
-Press Escape during listening mode to cancel. Click the X icon to clear a binding (leave it unbound).
+Press Escape while a keycap says *press…* to cancel. The X beside a keycap unbinds it, leaving the slot empty.
+
+With a keyboard or gamepad: Down walks the rows, Right steps into a row's keycaps, Select on a keycap starts listening, and Select on the row itself rebinds its key.
 
 Gamepad glyphs (A/B/X/Y vs ✕/○/□/△) are display-only — toggle between Xbox and PlayStation style at the top of the Controls page.
 
