@@ -95,7 +95,7 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### On the Watchlist rows
 
-On Incoming's Watchlist tab, **Up**/**Down** walk the rows; **Enter** / A opens the title. **Up** from the first row reaches the tabs, and **Up** again the search box. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs. The Feed's scope pill is mouse-only for now.
+On Incoming's Watchlist tab, **Up**/**Down** walk the rows; **Enter** / A opens the title. **Up** from the first row reaches the tabs, and **Up** again the search box. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs. The Feed's scope pill is mouse-only for now. On a person's page, **Up**/**Down** walk the rows the same way; **Down** past the last row enters **Your view of** them, where **Up**/**Down** move between its controls and **Up** from the top returns to the rows.
 
 ### In the title view from a row
 

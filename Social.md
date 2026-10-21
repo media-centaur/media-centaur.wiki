@@ -11,7 +11,7 @@ Activity travels over [Nostr](https://nostr.com) relays that you choose.
 - Your install has one **identity**: a key pair. The public half is your **npub** — the thing friends add. The private half is your **secret key** (`nsec1…`); anyone who has it can publish as you.
 - A **relay** is a server that stores and forwards signed messages. You pick which relays to use. Your group's own relay first (see [running a relay](#running-a-relay)); public relays are extra entries. When you add a relay you choose who to follow on it: **Everyone on this relay**, for your group's own relay, or **Only people I add** (the default), for anything larger. Change it on the relay's row later.
 - Your **profile** is the name your friends see you under, the colour of your circle and, if you choose one, your picture. You set it under **Settings → Social → Social profile**; it is sent to your relays like any other message, and a newer one replaces the old one for everyone.
-- A **friend** is a public key you added by hand. On a relay set to **Everyone on this relay**, every member is on your Friends tab without adding them. Either way you see them under the name they publish in their profile, or under a name you give them yourself, which only you see and which takes its place. A person with neither shows as **Unnamed**. You see the picture they publish, unless you switch it off on their card. You only read activity from people you follow — your friends, and everyone on a relay set to Everyone on this relay — and only from the relays you configured; anything else that arrives is discarded.
+- A **friend** is a public key you added by hand. On a relay set to **Everyone on this relay**, every member is on your Friends tab without adding them. Either way you see them under the name they publish in their profile, or under a name you give them yourself, which only you see and which takes its place. A person with neither shows as **Unnamed**. You see the picture they publish, unless you switch it off on their page. You only read activity from people you follow — your friends, and everyone on a relay set to Everyone on this relay — and only from the relays you configured; anything else that arrives is discarded.
 - An **activity** is one signed message about one title. Three kinds:
   - A **review**: the title, your verdict if you give one — **Dislike**, **Like** or **Love** — and your words if you write any, up to 500 characters. Neither is required. Reviewing the same title again replaces your earlier message rather than adding a second one.
   - **Watched**: you finished a movie, or an episode of a series. On a series the message names the episode, and finishing the next one replaces it — your friends see the latest episode you finished, not every one. Sent only while **Share what you watch** is on.
@@ -65,9 +65,9 @@ A row shows:
 
 | Part | Content |
 |---|---|
-| First | Who — **You**, the friend's name (yours for them, else the one they publish), or **Unnamed** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not, or *wants to watch* (*want to watch* on your own row). |
+| First | Who — **You**, the friend's name (yours for them, else the one they publish), or **Unnamed** — and what they did: *reviewed*, with a thumbs down, a thumbs up or a heart after it when the review gives a verdict and nothing when it does not — in outline, silver or gold by how many people gave that verdict ([below](#where-a-friends-activity-shows)) — or *wants to watch* (*want to watch* on your own row). |
 | Second | The title and its year, beside the poster. |
-| Third | The words, on a review that has any. Long reviews are cut at four lines; the title view has the whole text. |
+| Third | The words, on a review that has any, in full. |
 | Right edge | How long ago. |
 
 Hover a row for its toolbar:
