@@ -158,6 +158,16 @@ Automatic updates wait for playback to end, so this only happens with a manual *
 
 During an update the database is migrated a few seconds before the new version starts serving. In that window the version going out cannot save position, so a film playing through a manual **Update now** loses at most the last few seconds of position; everything saved before the update is kept.
 
+## Playback on a TV
+
+### A subtitle track is listed as "Not on this TV"
+
+The TV app's player outputs video straight to the panel for native resolution and HDR, so it draws no subtitles itself; the page over the video draws text subtitles (SRT, ASS) from the track's text. Image subtitles — PGS/SUP from Blu-ray, VobSub from DVD — are pictures, not text, and cannot be shown on the TV. The track is listed disabled, and a file whose only subtitles are images says so in the menu. Play it on this computer, where mpv renders every format, or add a text track beside it.
+
+### No surround sound from the TV app
+
+The TV app decodes audio to PCM and hands it to the TV, which plays it through its speakers or passes PCM on to whatever is connected. Bitstream passthrough of DTS or Dolby to a receiver is not offered.
+
 ## Acquisition (Prowlarr / Download client) not working
 
 - **No download features on the Incoming page** (no release search, no plans, no grab buttons — the page only shows the release forecast) — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.

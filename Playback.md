@@ -99,6 +99,12 @@ The highlights:
 | `f` | Toggle fullscreen |
 | `ESC` / `q` / `Q` | Quit. Position is saved either way. |
 
+## On a paired TV
+
+A TV paired under **Settings → Players** ([how to pair](Settings-Reference#players)) runs the Media Centaur TV app instead of a browser: the app shows the same pages, driven by the TV's remote, and plays files with its own built-in player at the panel's native resolution and HDR. Pressing **Play** on the TV starts the title on that TV; pressing it in a browser on this computer starts mpv here, as always. Resume, the next episode, progress and the finish prompt work the same on both, recorded under the [profile](Profiles) picked on the TV.
+
+While a file plays on the TV, the page stays over the video and is the player's display. Any key shows the title and a seek bar with chapter marks, which fade after four seconds. The **Skip Intro** and **Next Episode** buttons and the countdown appear as on the desktop, and **OK** on the remote presses them. **Menu** opens Audio and Subtitles. Text subtitles (SRT, ASS) show on the TV; image subtitles (PGS, DVD) cannot be drawn by the TV's player and are listed as *Not on this TV*. The desktop's Sound column (night mode, dialogue boost) is not on the TV yet. The remote's keys: [Keyboard & Gamepad → On a paired TV](Keyboard-and-Gamepad#on-a-paired-tv-during-playback).
+
 ## After mpv closes
 
 When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** always resumes at the next unfinished episode, so quitting mid-credits or mid-episode loses nothing.

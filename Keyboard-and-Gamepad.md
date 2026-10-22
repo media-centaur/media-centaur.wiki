@@ -157,6 +157,22 @@ During a credits chapter (titled `Credits`, `End Credits`, `Outro`, etc.), a *Ne
 | `<` / `>` | Previous / next playlist item |
 | `s` / `S` | Screenshot (with subs) / (video only) |
 
+## On a paired TV (during playback)
+
+The TV app's player draws nothing of its own; the page over the video is the display, and the remote's keys drive it. The mpv bindings above do not apply on the TV, and neither does `~/.config/mpv/`.
+
+| Key | Action |
+|---|---|
+| `OK` | Press the Skip Intro / Next Episode button while one shows; otherwise play / pause |
+| `LEFT` / `RIGHT` | Seek −10s / +10s |
+| `UP` / `DOWN` | Seek +60s / −60s |
+| `Rewind` / `Fast forward` | Seek −30s / +30s |
+| `Play/Pause` | Play / pause |
+| `Menu` | Audio & subtitles: **Up/Down** to choose, **Left/Right** to switch columns, **OK** applies, **Back** closes |
+| `Back` | Close the menu if it is open; otherwise stop playback and return to the page. Position is saved as you watch |
+
+Any key shows the title and the seek bar; they fade after four seconds. Volume is the TV's own.
+
 ## Gamepad specifics
 
 The UI accepts any XInput-compatible gamepad that the browser exposes via the Gamepad API. First button press activates gamepad mode; the on-screen focus indicator adjusts its styling accordingly.
