@@ -58,6 +58,19 @@ Zones are the major regions of a page (sidebar, toolbar, grid, detail). Use thes
 
 `Enter` / A on a card opens its detail view; press Play (`p` / Menu) from the grid or detail view to start playback directly.
 
+### During playback on a TV
+
+These act while a file plays on a [paired TV](Playback#on-a-paired-tv), where the page over the video is the player's display. The defaults are the keys a TV remote sends; if your remote has no Menu key, open Settings → Controls on the TV and bind **Audio & subtitles** to a key it does have. No gamepad buttons are bound by default.
+
+| Keyboard | Gamepad | Action |
+|---|---|---|
+| `Play/Pause` | — | Pause or resume the playing video. Outside playback, the same key is Play |
+| `Fast forward` | — | Skip 30 seconds ahead |
+| `Rewind` | — | Skip 30 seconds back |
+| `Menu` | — | Audio & subtitles — open the track menu; press again to close it |
+
+A key the TV's own system takes before the app — Sony's Info key during playback, for one — cannot be bound.
+
 The focus context is aware of which page you're on — the input system's nav graph routes the key/button to the right behaviour for that screen.
 
 ### Library toolbar
@@ -159,16 +172,16 @@ During a credits chapter (titled `Credits`, `End Credits`, `Outro`, etc.), a *Ne
 
 ## On a paired TV (during playback)
 
-The TV app's player draws nothing of its own; the page over the video is the display, and the remote's keys drive it. The mpv bindings above do not apply on the TV, and neither does `~/.config/mpv/`.
+The TV app's player draws nothing of its own; the page over the video is the display, and the remote's keys drive it. The mpv bindings above do not apply on the TV, and neither does `~/.config/mpv/`. The navigation keys keep their bindings and take playback meanings; the four playback keys are their own bindings (see [During playback on a TV](#during-playback-on-a-tv) above) and can be changed at Settings → Controls on the TV.
 
-| Key | Action |
+| Key (default) | Action |
 |---|---|
-| `OK` | Press the Skip Intro / Next Episode button while one shows; otherwise play / pause |
-| `LEFT` / `RIGHT` | Seek −10s / +10s |
-| `UP` / `DOWN` | Seek +60s / −60s |
+| `OK` (Select) | Press the Skip Intro / Next Episode button while one shows; otherwise play / pause |
+| `LEFT` / `RIGHT` (Move left / right) | Seek −10s / +10s |
+| `UP` / `DOWN` (Move up / down) | Seek +60s / −60s |
 | `Rewind` / `Fast forward` | Seek −30s / +30s |
 | `Play/Pause` | Play / pause |
-| `Menu` | Audio & subtitles: **Up/Down** to choose, **Left/Right** to switch columns, **OK** applies, **Back** closes |
+| `Menu` (Audio & subtitles) | Open the track menu: **Up/Down** to choose, **Left/Right** to switch columns, **OK** applies, **Back** or **Menu** closes |
 | `Back` | Close the menu if it is open; otherwise stop playback and return to the page. Position is saved as you watch |
 
 Any key shows the title and the seek bar; they fade after four seconds. Volume is the TV's own.
