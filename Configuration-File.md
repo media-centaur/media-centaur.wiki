@@ -18,6 +18,7 @@ A complete template ships with the release at `~/.local/lib/media-centaur/curren
 |---|---|---|---|
 | `database_path` | string | `~/.local/share/media-centaur/media-centaur.db` | SQLite file |
 | `port` | integer | `2160` | TCP port the HTTP server listens on |
+| `bind` | string | `"127.0.0.1"` | Address the HTTP server listens on. The default is reachable from this computer only. `"0.0.0.0"` lets devices on your network reach it; only devices paired in Settings → Players are admitted (see [Settings Reference](Settings-Reference#players)). |
 | `media_dirs` | array | — | **First-boot seed only** for your media directories. Imported into the database the first time the app starts with no media directories set, then managed in Settings → Library. |
 
 Everything else — excluded directories, data directory, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, release-tracking intervals, update behaviour, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
@@ -32,6 +33,10 @@ database_path = "~/.local/share/media-centaur/media-centaur.db"
 
 # TCP port the web interface listens on.
 port = 2160
+
+# Address the web interface listens on. "0.0.0.0" opens it to paired
+# devices on your network; the default keeps it to this computer.
+bind = "127.0.0.1"
 
 # Optional: seed your media directories on first boot. After the first
 # start these are managed in Settings → Library and edits here are ignored.
@@ -51,7 +56,7 @@ Media directories were previously called *watch directories*. As of v1.8.0 the o
 
 ## Applying changes
 
-Changes to `database_path` or `port` require a restart:
+Changes to `database_path`, `port` or `bind` require a restart:
 
 ```sh
 systemctl --user restart media-centaur.service

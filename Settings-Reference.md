@@ -66,6 +66,17 @@ Who watches on this install. One card per profile:
 
 Remap every keyboard and gamepad binding. Each row shows the action's Key and Pad as keycaps — press a keycap, then the key or gamepad button to put there; the X beside a keycap unbinds it. Choose **Xbox** or **PlayStation** glyph style on the Bindings card. Reset per category on each card, or **Reset all** on the Bindings card, which arms on the first press and resets on the second. New bindings take effect immediately without reload. See [Keyboard & Gamepad](Keyboard-and-Gamepad).
 
+### Players
+
+The TVs and other devices on your network that are paired with this install. A device that is not paired reaches nothing but the pairing page; this computer's own browser needs no pairing.
+
+Before a device can reach the install at all, set `bind = "0.0.0.0"` in the [configuration file](Configuration-File) and restart the service. The Pair card says so while the install still listens on `127.0.0.1`.
+
+- **Pair a player** — **Start pairing** shows a six-digit code and the addresses a device can reach this computer at (`http://<address>:<port>`). On the device, open that address, enter a name for it and the code, and press **Pair**. The code works for five minutes and closes after five wrong attempts; **Cancel** closes it at once. A paired device's card appears as soon as it pairs.
+- **Remove player** — click, then click again to confirm. The device is cut off on its next request and has to pair again.
+
+One card per paired player shows its name and when it paired.
+
 ### Library
 
 [![Library settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-library.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-library.png)
