@@ -72,7 +72,7 @@ The TVs and other devices on your network that are paired with this install. A d
 
 Before a device can reach the install at all, set `bind = "0.0.0.0"` in the [configuration file](Configuration-File) and restart the service. The Pair card says so while the install still listens on `127.0.0.1`.
 
-- **Pair a player** — **Start pairing** shows a six-digit code and the addresses a device can reach this computer at (`http://<address>:<port>`). On the device, open that address, enter a name for it and the code, and press **Pair**. The code works for five minutes and closes after five wrong attempts; **Cancel** closes it at once. A paired device's card appears as soon as it pairs.
+- **Pair a player** — **Start pairing** shows a six-digit code and the addresses a device can reach this computer at (`http://<address>:<port>`). On an Android TV, install the [TV app](Android-TV-App) first; it asks for the address and then shows the pairing page. There, enter a name for the device and the code, and press **Pair**. The code works for five minutes and closes after five wrong attempts; **Cancel** closes it at once. A paired device's card appears as soon as it pairs.
 - **Remove player** — click, then click again to confirm. The device is cut off on its next request and has to pair again.
 
 One card per paired player shows its name and when it paired.

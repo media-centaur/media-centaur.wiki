@@ -13,6 +13,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Android TV App](Android-TV-App)
 - [macOS (experimental)](macOS)
 - [First Run](First-Run)
 - [Adding Your Library](Adding-Your-Library)

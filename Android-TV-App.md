@@ -1,0 +1,45 @@
+# Android TV App
+
+The Media Centaur TV app shows your install's own pages on an Android TV, driven by the remote, and plays the library's files with a built-in player at the panel's native resolution and HDR. Pair it once; after that it works as the computer does — resume, the next episode, progress and the finish prompt, under the [profile](Profiles) picked on the TV. How playback behaves on the TV: [Playback → On a paired TV](Playback#on-a-paired-tv). The remote's keys: [Keyboard & Gamepad](Keyboard-and-Gamepad#on-a-paired-tv-during-playback).
+
+## Requirements
+
+| | |
+|---|---|
+| TV | Android TV or Google TV, Android 8.0 or newer. Tested on a Sony Bravia (Google TV, Android 12). |
+| Media Centaur | An install with **Settings → Players**, listening on the network: `bind = "0.0.0.0"` in the [configuration file](Configuration-File), then restart the service. The Pair card says so while the install still listens on `127.0.0.1` only. |
+| Network | The TV and the computer on the same network. Files stream over it at their original bitrate; a 4K release needs a link that carries it (wired or a strong WiFi). |
+
+## Install
+
+The app is not on the Play Store yet. Download `media-centaur-tv-<version>-release.apk` from the [latest release](https://github.com/media-centaur/media-centaur-android/releases/latest) and install it on the TV in one of two ways.
+
+**From a computer with `adb`** (Android's platform tools):
+
+1. On the TV: Settings → System → About → press **Build** seven times to turn on Developer options, then Settings → System → Developer options → **ADB debugging** on. Note the TV's IP address under Settings → Network & Internet.
+2. On the computer:
+
+   ```sh
+   adb connect <tv-ip>:5555        # accept the prompt on the TV
+   adb install media-centaur-tv-<version>-release.apk
+   ```
+
+**From a USB stick:**
+
+1. Copy the APK to a USB stick and plug it into the TV.
+2. Open the stick with a file manager app from the Play Store (the TV has none built in). The first time, the TV asks to allow that app to install unknown apps: Settings → Apps → Security & restrictions → **Unknown sources**.
+3. Open the APK and choose **Install**.
+
+The app appears on the TV's home screen as **Media Centaur**.
+
+## First run
+
+1. Open the app. It asks for the **address of the computer running Media Centaur**: the address shown on the Pair card, `<ip>:<port>` (`192.168.1.5:2160`, say). Press **Connect**.
+2. On the computer, open **Settings → Players** and press **Start pairing**. A six-digit code shows; it works for five minutes.
+3. On the TV, enter a name for it and the code, and press **Pair**.
+
+The TV then shows the profile picker, and the install's pages after it. A paired TV stays paired until it is removed under Settings → Players; removing it sends the TV back to the pairing page.
+
+## Updates
+
+The app does not update itself. Install the new release's APK the same way; it replaces the installed app and keeps the pairing. The install's own updates (Settings → **Update now**) do not touch the TV.
