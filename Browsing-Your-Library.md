@@ -54,7 +54,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 The sidebar groups Watch surfaces (Home, Library, [Watchlist](Watchlist), Incoming) at the top and System surfaces (Status, Review, Settings) below in a smaller, dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
-The sidebar rests as an icon-only rail and expands to show labels while your pointer is over it — or, with the keyboard or a controller, while the highlight is inside it. The **Collapse** control at the bottom pins it as a rail instead: it never expands, and pointing at an icon (or highlighting it) shows its label in a small tooltip next to it. **Expand** switches back. The control is a menu item like the rest — walk down to it and press Select (`Enter` / A) to toggle. The choice persists across restarts.
+The sidebar is an icon-only rail. Pointing at an icon — or highlighting it with the keyboard or a controller — shows its name in a small label next to it. The person icon in the System group is the profile switcher; its label names the active profile.
 
 ## Entry pages
 
