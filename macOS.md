@@ -1,9 +1,9 @@
 # macOS (Apple Silicon) — Experimental
 
 Media Centaur now ships a macOS build for **Apple Silicon (arm64)**. It is
-**experimental**: the build, installer, and in-app updater all exist and pass
-CI on a macOS runner, but **we don't own a Mac**, so nothing here has been
-verified on real hardware. You may be the first person to run a given part of
+**experimental**: **we don't own a Mac**. Install, update, start and uninstall
+are tested on GitHub's Apple Silicon machines, but playback and everyday use
+on real hardware are not. You may be the first person to run a given part of
 it.
 
 **Linux x86_64 remains the primary, fully-supported platform.** If you want
@@ -55,8 +55,10 @@ folder and runs as your user, and the installer stops if it is run as root.
 When it finishes, open **http://localhost:2160**.
 
 Updates afterward use the same path as Linux: **Settings → System → Update
-now**. From version 1.60.0 or earlier, update once from the terminal instead,
-because those versions can't start the in-app update on macOS:
+now**. Before 1.60.3, an update on a Mac reported the new version but kept
+running the old one; updating once to 1.60.3 or later fixes that. From version
+1.60.0 or earlier, update from the terminal instead, because those versions
+can't start the in-app update on macOS:
 
 ```sh
 ~/.local/lib/media-centaur/current/bin/media-centaur-install --update
@@ -99,11 +101,11 @@ runner with warnings-as-errors:
 
 Honest gaps — this is why it's labelled experimental:
 
-- **No real-hardware testing.** Install and self-update have only been
-  exercised in CI and by Linux developers reading the code. Behaviour on an
-  actual Mac is unverified. **This is the big one** — the most useful thing you
-  can report is simply *whether install → first run → playback → update works
-  end to end.*
+- **No real-hardware testing.** Install, update, start and uninstall run on
+  GitHub's Apple Silicon machines, which have no screen, media or mpv.
+  Playback and everyday use on an actual Mac are unverified. **This is the big
+  one** — the most useful thing you can report is simply *whether install →
+  first run → playback → update works end to end.*
 - **Intel Macs are not built.** Only Apple Silicon (`arm64`). The installer
   refuses to run on Intel rather than install a broken build.
 - **Not code-signed or notarized.** Distribution polish is out of scope for
