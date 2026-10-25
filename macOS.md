@@ -62,11 +62,12 @@ because those versions can't start the in-app update on macOS:
 ~/.local/lib/media-centaur/current/bin/media-centaur-install --update
 ```
 
-## Install stopped at "Bootstrap failed: 5: Input/output error"
+## Install or update stopped at "Bootstrap failed: 5: Input/output error"
 
 Installers before 1.60.1 disabled the launchd agent and then failed to load
-it. The app is installed, but it isn't running. Install again with the
-current installer, without `sudo`:
+it. On 1.60.1, installing again over a running app, or **Settings → System →
+Update now**, failed the same way. Either way the app is installed, but it
+isn't running. Install again with the current installer, without `sudo`:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh
