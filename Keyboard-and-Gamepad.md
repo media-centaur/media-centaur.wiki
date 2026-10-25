@@ -178,13 +178,15 @@ The TV app's player draws nothing of its own; the page over the video is the dis
 |---|---|
 | `OK` (Select) | Press the Skip Intro / Next Episode button while one shows; otherwise play / pause |
 | `LEFT` / `RIGHT` (Move left / right) | Seek −10s / +10s |
-| `UP` / `DOWN` (Move up / down) | Seek +60s / −60s |
+| `UP` / `DOWN` (Move up / down) | Seek +60s / −60s. While paused, `DOWN` moves to the **Audio & subtitles** button under the seek bar (`OK` opens the track menu, `UP` comes back) |
 | `Rewind` / `Fast forward` | Seek −30s / +30s |
 | `Play/Pause` | Play / pause |
-| `Menu` (Audio & subtitles) | Open the track menu: **Up/Down** to choose, **Left/Right** to switch columns, **OK** applies, **Back** or **Menu** closes |
+| `Menu` (Audio & subtitles) | Open the track menu (a remote without a Menu key: pause, then `DOWN` and `OK`): **Up/Down** to choose, **Left/Right** to switch columns, **OK** applies, **Back** or **Menu** closes |
 | `Back` | Close the menu if it is open; otherwise stop playback and return to the page. Position is saved as you watch |
 
 Any key shows the title and the seek bar; they fade after four seconds. Volume is the TV's own.
+
+Outside playback, `Back` from the main menu (or from the pairing page) leaves the app, as on any Android TV app.
 
 ## Gamepad specifics
 
