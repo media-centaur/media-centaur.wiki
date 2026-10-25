@@ -49,10 +49,35 @@ It will:
 4. Install a **launchd** user agent (the macOS analog of the Linux systemd
    unit) and start it.
 
+Run it as yourself, without `sudo`. Media Centaur installs into your home
+folder and runs as your user, and the installer stops if it is run as root.
+
 When it finishes, open **http://localhost:2160**.
 
 Updates afterward use the same path as Linux: **Settings → System → Update
-now** (the in-app updater works on both platforms).
+now**. From version 1.60.0 or earlier, update once from the terminal instead,
+because those versions can't start the in-app update on macOS:
+
+```sh
+~/.local/lib/media-centaur/current/bin/media-centaur-install --update
+```
+
+## Install stopped at "Bootstrap failed: 5: Input/output error"
+
+Installers before 1.60.1 disabled the launchd agent and then failed to load
+it. The app is installed, but it isn't running. Install again with the
+current installer, without `sudo`:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/media-centaur/media-centaur/main/installer/install.sh | sh
+```
+
+If you ran an earlier install with `sudo`, part of the install is owned by
+root and the new install can't replace it. Give it back to your user first:
+
+```sh
+sudo chown -R "$(id -un):staff" ~/.local/lib/media-centaur
+```
 
 ## What works
 
