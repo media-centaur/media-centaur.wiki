@@ -20,6 +20,7 @@ A complete template ships with the release at `~/.local/lib/media-centaur/curren
 | `port` | integer | `2160` | TCP port the HTTP server listens on |
 | `bind` | string | `"127.0.0.1"` | Address the HTTP server listens on. The default is reachable from this computer only. `"0.0.0.0"` lets devices on your network reach it; only devices paired in Settings → Players are admitted (see [Settings Reference](Settings-Reference#players)). |
 | `media_dirs` | array | — | **First-boot seed only** for your media directories. Imported into the database the first time the app starts with no media directories set, then managed in Settings → Library. |
+| `background_services` | boolean | `true` | Whether this instance does anything on its own: watching your media directories, importing, fetching artwork, grabbing releases, talking to relays, checking for updates. `false` starts an instance that only serves pages — for a second copy you point at a copy of your database, never for your real install. |
 
 Everything else — excluded directories, data directory, TMDB API key, Prowlarr URL + key, download client settings, MPV path, extras dirs, file absence TTL, auto-approve threshold, release-tracking intervals, update behaviour, and so on — is stored in the Settings database and edited through the Settings UI. Changes apply immediately; no restart required.
 
