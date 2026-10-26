@@ -19,6 +19,8 @@ Press Escape while a keycap says *press…* to cancel. The X beside a keycap unb
 
 With a keyboard or gamepad: Down walks the rows, Right steps into a row's keycaps, Select on a keycap starts listening, and Select on the row itself rebinds its key.
 
+On a paired TV the Controls page shows the Key slot alone: the TV app is driven by the remote and has no gamepad support, so gamepad buttons are bound from the computer.
+
 Gamepad glyphs (A/B/X/Y vs ✕/○/□/△) are display-only — toggle between Xbox and PlayStation style at the top of the Controls page.
 
 ## Universal remotes count as keyboards
