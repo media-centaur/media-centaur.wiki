@@ -40,9 +40,9 @@ Think of Home as the Netflix-style front door, and the other Watch pages as the 
 The sidebar splits links into two groups:
 
 - **Watch** — Home, Library, Watchlist, Incoming (the surfaces for using your library)
-- **System** — Status, Review, Settings (the operator surfaces, smaller and dimmer)
+- **System** — your profile (with more than one), Status, Review, Settings (the operator surfaces, dimmer and pinned to the bottom of the rail)
 
-This visual split makes it clear which side of the app you're on at a glance.
+This visual split makes it clear which side of the app you're on at a glance. The entry for the page you are on is washed in its colour. A small blue count on an entry means items are waiting for you there; the red dot on **Status** alone means something is wrong right now.
 
 ## Old URLs
 
