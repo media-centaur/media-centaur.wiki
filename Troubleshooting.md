@@ -146,7 +146,7 @@ If you still see the failure on a machine where a desktop session is clearly run
 
 - Progress only saves during *continuous* watching. Jumps larger than 3 seconds reset the "actively watching" timer; you need 20 continuous seconds before saves begin.
 - Quitting with `q` skips the save (that's the point of `q` vs `Q`). Use `Q` or `Esc` to quit-and-save.
-- Completion is locked at 90% of duration; once complete, it never regresses.
+- Completion happens at the closing credits (see [Playback](Playback)); once complete, it never regresses.
 
 ### A film that was playing during *Update now* is not tracked afterwards
 

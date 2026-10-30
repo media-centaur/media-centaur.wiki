@@ -37,7 +37,7 @@ Progress belongs to the [profile](Profiles) that pressed **Play**: resume points
 - On pause, stop, or end-of-file.
 - Not during seeks — jumps larger than 3 seconds reset the "actively watching" timer.
 
-An item is marked **complete** when you reach its closing credits — if the file has a chapter marking them — or otherwise at 90% of its length. The credits shortcut means a movie with a long credit roll counts as finished the moment the story ends, instead of waiting for the credits to play out. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
+An item is marked **complete** when you reach its closing credits. If the file has a chapter marking them, that chapter is used. Otherwise the credits are assumed to take the last 10% of the file, but no more than 8 minutes for a movie or 3 minutes for an episode, so a long film is not marked finished before its last scene. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
 
 ## Next episode
 
@@ -109,7 +109,7 @@ While a file plays on the TV, the page stays over the video and is the player's 
 
 When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** always resumes at the next unfinished episode, so quitting mid-credits or mid-episode loses nothing.
 
-If you finished a movie (it reached the end credits, or 90% of its length) before closing mpv, the movie's page opens with a row above its buttons: **Review** to share what you thought with friends, **Delete this file** to clear it off disk (press twice to confirm), and **Done** to dismiss the row. For a movie in a collection, the collection opens on that movie, and Delete removes only that movie's files.
+If you finished a movie (you reached its end credits) before closing mpv, the movie's page opens with a row above its buttons: **Review** to share what you thought with friends, **Delete this file** to clear it off disk (press twice to confirm), and **Done** to dismiss the row. For a movie in a collection, the collection opens on that movie, and Delete removes only that movie's files.
 
 The same happens when you finish a show — when the episode you finished is the latest one TMDB lists as aired, not just the last one you have downloaded. If the show has ended, the row offers **Review**, **Delete all files** and **Done**. If it's still airing, the row says you're caught up and offers **Review**, **Track release dates** (so the next episode shows on your watchlist) and **Done**; nothing is offered for deletion. Finishing an earlier episode shows nothing.
 
