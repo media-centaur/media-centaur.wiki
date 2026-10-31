@@ -58,6 +58,7 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 |---|---|---|
 | **Social** | on | Friends' reviews, watched titles and listings over Nostr relays, and the [Social](Social) page. Off, the Social section, the Social page, the **Review** control on movie and series pages, and the relay connections are all off. |
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
+| **Discovery** | off | Movies that recently became available to stream, rent or buy, from TMDB. **In development**: the page is empty while it is being built. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
 
 A row marked **In development** is a feature that is still being built; it is off by default and switching it on is how you try it.
