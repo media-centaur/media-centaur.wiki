@@ -2,7 +2,7 @@
 
 Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), the first tab of Incoming.
 
-The Social page sits in the sidebar's Watch group for everyone, but nothing is shared or received until you join a relay: the Feed says so until then and offers **Join a relay**. To take the page out of the sidebar instead, switch off **Show Social in the sidebar** under [Settings → Social](Settings-Reference#social); the pages stay reachable at `/social` and `/social/friends` either way.
+Social is a feature that is on by default: the page sits in the sidebar's Watch group, but nothing is shared or received until you join a relay — the Feed says so until then and offers **Join a relay**. To switch the whole feature off, turn off **Social** under [Settings → Feature flags](Settings-Reference#feature-flags): the page, the Social settings section, the **Review** control on title pages and the relay connections all go off together, and `/social` says so with **Turn on Social**.
 
 ## How it works
 

@@ -2,7 +2,7 @@
 
 A launcher for programs that live outside your media library — Steam games, emulators, anything you can start with a shell command. Click a card (or press Select on a gamepad) and the program starts; Media Centaur doesn't track or manage it after that.
 
-The page lives at `/apps`. To put it in the sidebar, turn on **Settings → Preferences → Apps** (off by default).
+The launcher is a feature that is off by default: turn on **Apps** under [Settings → Feature flags](Settings-Reference#feature-flags) and the page appears in the sidebar at `/apps`. Off, the page says so and offers **Turn on Apps**.
 
 ## Adding a Steam game
 

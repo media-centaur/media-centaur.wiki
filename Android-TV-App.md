@@ -7,7 +7,7 @@ The Media Centaur TV app shows your install's own pages on an Android TV, driven
 | | |
 |---|---|
 | TV | Android TV or Google TV, Android 8.0 or newer. Tested on a Sony Bravia (Google TV, Android 12). |
-| Media Centaur | An install with **Settings → Players**, listening on the network: `bind = "0.0.0.0"` in the [configuration file](Configuration-File), then restart the service. The Pair card says so while the install still listens on `127.0.0.1` only. |
+| Media Centaur | An install with the **Remote players** feature on (the default; [Settings → Feature flags](Settings-Reference#feature-flags)) and **Settings → Players**, listening on the network: `bind = "0.0.0.0"` in the [configuration file](Configuration-File), then restart the service. The Pair card says so while the install still listens on `127.0.0.1` only. |
 | Network | The TV and the computer on the same network. Files stream over it at their original bitrate; a 4K release needs a link that carries it (wired or a strong WiFi). |
 
 ## Install
@@ -38,7 +38,7 @@ The app appears on the TV's home screen as **Media Centaur**.
 2. On the computer, open **Settings → Players** and press **Start pairing**. A six-digit code shows; it works for five minutes.
 3. On the TV, enter a name for it and the code, and press **Pair**.
 
-The TV then shows the profile picker, and the install's pages after it. A paired TV stays paired until it is removed under Settings → Players; removing it sends the TV back to the pairing page.
+The TV then shows the profile picker, and the install's pages after it. A paired TV stays paired until it is removed under Settings → Players; removing it sends the TV back to the pairing page. Switching the **Remote players** feature off does the same for every TV at once: the pairing page then says the feature is off, and the TVs are admitted again when it is switched back on.
 
 ## Updates
 
