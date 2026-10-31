@@ -50,7 +50,7 @@ To ask sooner, open the title and press **Refresh from TMDB** — on the **Manag
 
 Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
-To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Discovery page, or from a friend's recommendation.
+To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Social page, or from a friend's recommendation.
 
 To stop, turn the switch off, or remove the title from your list with the bookmark. Either deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
