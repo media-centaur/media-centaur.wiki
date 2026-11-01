@@ -23,6 +23,8 @@ The search box at the top of the page has two modes:
 
 The mode switch is the hint line under the box — the inactive mode's name is the link. Whenever the box has text in it, an ✕ at its right edge clears the search — box, results, and all — and refocuses the input for the next one.
 
+The same media search sits at the top of the **Discovery** page while that feature is on (Settings → Feature Flags): the box over the page's hero, no hint line, and a query takes over the page until you clear it. It is the same search with the same results; Discovery is where it will live once the feature is finished.
+
 ## Download plans
 
 A plan is Media Centaur's proposal for how to get a title: which episodes (or which movie), and which release for each. For a TV season that means the planner weighs individual episodes against season packs. A pack only wins when you want **most of what it contains** — the **Pack threshold** setting (default 75%, see [Settings Reference](Settings-Reference#prowlarr--download-clients)). Want a whole season and an acceptable season pack covers it in one grab; want one episode of a 24-episode season and you get just that episode, never the whole season. Within a span the pack does win, consolidation holds: an acceptable pack is never split into single-episode grabs just to upgrade one episode's quality — higher-quality alternatives stay one click away in the swap picker.
