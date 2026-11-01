@@ -11,7 +11,7 @@ Most of Media Centaur is configured inside the app on the **Settings** page. Cha
 The Settings page is organised into four groups in the sidebar:
 
 - **Operational** — System (version, updates, database, service control), Services.
-- **General** — Preferences, Feature flags, Profiles, Controls, Players.
+- **General** — Preferences, Feature Flags, Profiles, Controls, Players.
 - **Media** — Library, TMDB, Acquisition, Media Import, Playback, Language.
 - **Infrastructure** — Maintenance, Danger Zone.
 
@@ -50,7 +50,7 @@ Each toggle takes effect immediately and persists across restarts.
 - **Letterboxd links** (default on) — movie pages carry a small Letterboxd button beside the Manage cog, opening the film's Letterboxd page in a new tab — log a diary entry or read ratings there. Movies only; Letterboxd doesn't cover TV. No Letterboxd account or API key is involved — it's a plain link.
 - **Interface scale** — adjust the interface size in 5% steps, from 70% to 200%. The interface already sizes itself to your screen automatically, so every screen starts at 100% ("as designed") regardless of resolution — this setting multiplies on top, for sitting further away, fitting more on screen, or personal taste. **Reset** returns to 100%. Browser zoom still works independently. The change applies instantly, no restart.
 
-### Feature flags
+### Feature Flags
 
 Optional parts of the app, one switch each. A feature that is off has no sidebar entry, no Settings section (its address shows the feature is off, with **Turn on**), no controls on other pages, and runs nothing — its background processes stop when you switch it off and start again when you switch it on, with no restart.
 
@@ -80,7 +80,7 @@ Remap every keyboard and gamepad binding. Each row shows the action's Key and Pa
 
 ### Players
 
-Shown while the **Remote players** feature is on ([Feature flags](#feature-flags)). The TVs and other devices on your network that are paired with this install. A device that is not paired reaches nothing but the pairing page; this computer's own browser needs no pairing.
+Shown while the **Remote players** feature is on ([Feature Flags](#feature-flags)). The TVs and other devices on your network that are paired with this install. A device that is not paired reaches nothing but the pairing page; this computer's own browser needs no pairing.
 
 Before a device can reach the install at all, set `bind = "0.0.0.0"` in the [configuration file](Configuration-File) and restart the service. The Pair card says so while the install still listens on `127.0.0.1`.
 
@@ -121,7 +121,7 @@ A passing test is required before TMDB-dependent features appear (Rematch, Revie
 
 ### Social
 
-Shown while the **Social** feature is on ([Feature flags](#feature-flags)). Your social profile, identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Social → Friends**.
+Shown while the **Social** feature is on ([Feature Flags](#feature-flags)). Your social profile, identity, relays and sharing choices for the friends network — see [Social](Social) for the whole feature. The friends themselves are managed on **Social → Friends**.
 
 - **Social profile** — the name your friends see you under, up to 50 characters, the colour of your circle, and the picture beside it, in two columns: **Picture** on the left, **Name** and **Colour** on the right, **Save** below them. Before you have an identity the button reads **Create social profile**, and pressing it creates your identity too; until then this is the only card in the section. Afterwards the button reads **Save**, and a saved profile replaces the old one on your relays. A name is required here; a friend who never saves one shows as **Unnamed** to you.
   - **Colour** — the colour of the circle friends see you in. Eight colours to pick from, or drag the slider under them to any other; a new profile starts on one of the eight at random. Friends can choose another colour for you on your card, for themselves only.
