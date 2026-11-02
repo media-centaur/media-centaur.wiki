@@ -1,17 +1,17 @@
 # Download Clients
 
-Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on the Incoming page (`/incoming`), Media Centaur needs a direct driver for that client. Two drivers exist, one per protocol slot:
+Media Centaur talks to your download client via Prowlarr for the *grab* step — this works with any client Prowlarr supports. For the live queue view and in-app cancel button on the Downloads page (`/downloads`), Media Centaur needs a direct driver for that client. Two drivers exist, one per protocol slot:
 
 - **Torrent client:** qBittorrent
 - **Usenet client:** SABnzbd
 
-You can configure one client per protocol, and both at once. Prowlarr routes each grab to the right client by the indexer's protocol — torrent indexers to qBittorrent, usenet indexers to SABnzbd — and Media Centaur shows both queues merged in Incoming's **In flight** section.
+You can configure one client per protocol, and both at once. Prowlarr routes each grab to the right client by the indexer's protocol — torrent indexers to qBittorrent, usenet indexers to SABnzbd — and Media Centaur shows both queues merged in Downloads' **In flight** section.
 
 **Using any other client still works end-to-end.** Grabs go through Prowlarr, files land in your media directory, and the library ingests them. The only thing missing is the live queue view.
 
 [![Download client settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
-Once Prowlarr and your download client are configured, the **Incoming** page's release search gives you brace-expansion syntax (`Title S01E{01-10}` fans out into ten parallel searches) and — for supported clients — a live queue of active grabs.
+Once Prowlarr and your download client are configured, the **Downloads** page's release search gives you brace-expansion syntax (`Title S01E{01-10}` fans out into ten parallel searches) and — for supported clients — a live queue of active grabs.
 
 Searches surface results grouped by query — each expansion runs in parallel — with per-result indexer, size, seeder/leecher counts, and one-click selection before grabbing.
 
@@ -87,7 +87,7 @@ If you don't have qBittorrent installed yet, the fastest path is the dedicated [
 
 ## Configuring the in-app queue view
 
-If you want Incoming's live queue and in-app cancel, give Media Centaur direct credentials in **Settings → Acquisition**. There is one subform per protocol slot; fill in the clients you use.
+If you want Downloads' live queue and in-app cancel, give Media Centaur direct credentials in **Settings → Acquisition**. There is one subform per protocol slot; fill in the clients you use.
 
 **Torrent Client**
 
@@ -103,7 +103,7 @@ If you want Incoming's live queue and in-app cancel, give Media Centaur direct c
 
 Press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
 
-Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Incoming's download features appear once Prowlarr plus at least one client have passing tests.
+Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Downloads' features appear once Prowlarr plus at least one client have passing tests.
 
 SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release — SABnzbd's exact message (e.g. "Repair failed, not enough repair blocks") is shown on the pursuit and kept on its timeline, and the pursuit detail offers an **Open SABnzbd** link to the client's own job log. See [Troubleshooting → SABnzbd says "Repair failed, not enough blocks"](Troubleshooting#sabnzbd-says-repair-failed-not-enough-blocks).
 

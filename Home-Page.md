@@ -13,7 +13,7 @@ Top to bottom:
 3. **Recently Added** — newest titles in your library, as posters. *See all →* goes to [Library](Browsing-Your-Library).
 
 With a mouse, hover Continue Watching or Recently Added to show an arrow at each end; a press slides the row along by a screenful, and an arrow disappears once that end is reached. Shift+wheel and a trackpad swipe slide a row too.
-4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live acquisition badge: **Completed** (in library), **Downloading**, **Watching** (aired — release tracking grabs it when a release appears), or **Searching**. Episodes read **Tonight** on their air date; movies read **Today**. A movie's theatrical date is labeled **In theaters** — that date is informational only, and downloading starts when a home release arrives. *See all →* goes to [Incoming](Release-Tracking).
+4. **Coming Up** — a digest of tracked releases landing soon. Each card shows when, what, and a live acquisition badge: **Completed** (in library), **Downloading**, **Watching** (aired — release tracking grabs it when a release appears), or **Searching**. Episodes read **Tonight** on their air date; movies read **Today**. A movie's theatrical date is labeled **In theaters** — that date is informational only, and downloading starts when a home release arrives. *See all →* goes to [Discovery](Discovery), where your watchlist is drawn by release stage. A card whose title is not in your library opens the title's page in place.
 
 Each row hides itself when there's nothing to show. When the whole page is empty it names the reason, because the three are not the same and take different actions:
 
@@ -23,23 +23,23 @@ Each row hides itself when there's nothing to show. When the whole page is empty
 
 ## How it relates to other pages
 
-Home is the **only assembled** surface in the app. Every other page does one thing well:
+Home is one of the app's two **assembled** pages. A title's life in Media Centaur has three stages — *choose*, *get*, *watch* — and each has a page: [Discovery](Discovery) is where you choose what you do not own yet, [Downloads](Searching-and-Downloading) is where it is fetched, and Home is where you watch what you own. The other pages each do one thing well:
 
 | Page | Does |
 |---|---|
 | [Library](Browsing-Your-Library) | Catalog browse (filters, sort, type tabs) |
-| [Watchlist](Watchlist) | Titles saved for later — download, track, or open them when you're ready |
-| [Incoming](Release-Tracking) | Everything arriving: search to add or plan, tracked releases coming up, live downloads, what recently landed |
+| [Discovery](Discovery) | New releases, friends' reviews and your [Watchlist](Watchlist) by release stage, with title search — built like Home |
+| [Downloads](Searching-and-Downloading) | Release search, download plans, live downloads, what recently landed |
 | [Watch History](Watch-History) | Stats + heatmap + activity log |
 | Status, Review, Settings | Operator surfaces |
 
-Think of Home as the Netflix-style front door, and the other Watch pages as the focused tools you reach for when you know what you want to do.
+Think of Home as the Netflix-style front door, Discovery as the same front door for what you do not have yet, and the other Watch pages as the focused tools you reach for when you know what you want to do.
 
 ## Sidebar grouping
 
 The sidebar splits links into two groups:
 
-- **Watch** — Home, Library, Watchlist, Incoming (the surfaces for using your library)
+- **Watch** — Home, Library, Discovery, Downloads, Social, Apps (the surfaces for using your library)
 - **System** — your profile (with more than one), Status, Review, Settings (the operator surfaces, dimmer and pinned to the bottom of the rail)
 
 This visual split makes it clear which side of the app you're on at a glance. The entry for the page you are on is washed in its colour. A small blue count on an entry means items are waiting for you there; the red dot on **Status** alone means something is wrong right now.
@@ -52,10 +52,8 @@ Bookmarks pointing at old URLs still work — they redirect:
 |---|---|
 | `/?zone=continue` | `/` (Home) |
 | `/?zone=library` | `/library` |
-| `/?zone=upcoming` | `/incoming` |
-| `/upcoming`, `/download` | `/incoming` |
 
-As of v1.8.0, `/upcoming` and `/download` no longer redirect and return not found. Update any bookmark to `/incoming`.
+As of v1.8.0, `/upcoming` and `/download` no longer redirect and return not found. As of v2.4.0, neither does `/incoming` — the page is [Downloads](Searching-and-Downloading) at `/downloads`, and the watchlist it carried is on [Discovery](Discovery); `/?zone=upcoming` no longer redirects either. Update bookmarks to the new pages.
 
 ## Related
 

@@ -64,13 +64,13 @@ See [Prowlarr Integration](Prowlarr-Integration).
 
 ## Where did the Upcoming and Downloads pages go?
 
-They merged. As of v0.103.0, everything arriving in your collection lives on one page — **Incoming** (`/incoming`): a search box to add or plan titles, with three tabs below it — **Watchlist** (every title you listed, a tracked one with its next release), **Activity** (live downloads and draft plans), and **History** (everything that finished). Old `/upcoming` and `/download` links and bookmarks redirect automatically.
+They merged into one page, **Incoming**, in v0.103.0 — and in v2.4.0 that page split again, by stage. **[Discovery](Discovery)** (`/discovery`) is where you choose what you do not own yet: title search, new releases, your friends' reviews and your watchlist by release stage. **[Downloads](Searching-and-Downloading)** (`/downloads`) is where what you chose is fetched: release search, with **Activity** (live downloads and draft plans) and **History** (everything that finished) below it. `/incoming` is gone and does not redirect; the older `/upcoming` and `/download` addresses stopped redirecting in v1.8.0.
 
-The page is always in the sidebar. Without Prowlarr it's a release forecast — search for a title and track it — and the download features appear once Prowlarr and a download client pass their connection tests. See [Release Tracking](Release-Tracking) and [Searching & Downloading](Searching-and-Downloading).
+Both pages are always in the sidebar. Discovery needs a TMDB key; Downloads' features appear once Prowlarr and a download client pass their connection tests, and until then the page says so. See [Release Tracking](Release-Tracking) and [Searching & Downloading](Searching-and-Downloading).
 
 ## Can I link straight to a title?
 
-Yes. Social and Incoming carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
+Yes. Discovery, Downloads and Social carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
 
 ## Why does a plan's swap picker sometimes start empty?
 

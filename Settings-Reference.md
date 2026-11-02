@@ -36,7 +36,7 @@ Every card's controls save the moment you change them. The Health check card has
 - **File watching** — enable / disable detection of new files across all media directories.
 - **Media import** — enable / disable identifying new files and adding them to the library.
 - **Artwork downloads** — enable / disable the background artwork downloader.
-- **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Incoming page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
+- **Auto-grab** — pause / resume all automated acquisition work. When paused, release tracking stops planning and grabbing, and in-flight searches stop retrying; manual grabs from the Downloads page keep working. Useful for running a passive dev/test instance alongside your real one without competing for searches. (This is the global pause switch — for per-behaviour control see the **Default mode** under Acquisition below.)
 
 Each toggle takes effect immediately and persists across restarts.
 
@@ -58,7 +58,6 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 |---|---|---|
 | **Social** | on | Friends' reviews, watched titles and listings over Nostr relays, and the [Social](Social) page. Off, the Social section, the Social page, the **Review** control on movie and series pages, and the relay connections are all off. |
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
-| **Discovery** | off | Movies that recently became available to stream, rent or buy, from TMDB. **In development**: today the page opens on the media search box over a hero for the most notable new release, with Add to watchlist, Download and More info, over four shelves — Out Now (your watchlist's titles that can be watched at home), New Releases (US digital releases of the last two weeks, refreshed daily and when you switch the feature on), Reviewed by Friends, and your Watchlist by stage (In Theaters, Coming Up). Each poster opens the title detail. The rest of the page is being built. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
 
 A row marked **In development** is a feature that is still being built; it is off by default and switching it on is how you try it.
@@ -161,7 +160,7 @@ Inside the form: **Cancel** (or Escape) closes it unchanged; **Save** stores the
 |---|---|
 | **Prowlarr** | **Address** (e.g. `http://localhost:9696`); **API key** (Prowlarr → Settings → General → Security → API Key). |
 
-The Incoming page's download features and Release Tracking's grab buttons stay hidden until Prowlarr's test passes.
+The Downloads page's features and Release Tracking's grab buttons stay hidden until Prowlarr's test passes.
 
 **Download clients**
 
@@ -173,16 +172,16 @@ The Incoming page's download features and Release Tracking's grab buttons stay h
 | **Usenet client** (SABnzbd) | **Client**; **Address** (e.g. `http://localhost:8085`); **API key** (SABnzbd → Config → General → API Key). |
 
 - **Detect from Prowlarr** (on the card, available once Prowlarr is stored) reads Prowlarr's configured download clients and puts each on its slot's row as *Detected from Prowlarr, not saved*. Prowlarr never returns credentials: press **Review**, enter the password or API key, check the address (Prowlarr often reports a Docker-internal hostname such as `qbittorrent:8080` that only resolves inside the container network), then **Save and test**.
-- One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Incoming page shows both clients' queues merged. Incoming's download features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
+- One client per protocol: Prowlarr routes each grab by the indexer's protocol, and the Downloads page shows both clients' queues merged. Downloads' features appear once Prowlarr plus at least one client have passing tests; the page itself is always in the sidebar.
 - The address on the row opens the client's own web UI, where per-job details Media Centaur doesn't mirror live (such as the full log of a failed SABnzbd repair).
 
 **Download button** (its control appears once Prowlarr's test passes; until then the card says so)
 
-What the **Download** button does on a title you don't own yet — on the Social page's title view and on Incoming. The button performs the chosen mode; its menu carries the other one.
+What the **Download** button does on a title you don't own yet — on Discovery, on the Social page's title view and on Downloads. The button performs the chosen mode; its menu carries the other one.
 
 | Setting | Options | Default |
 |---|---|---|
-| **Default action on a title you don't own yet** | *Manually select release* — the search runs and its plan opens on Incoming, where you swap releases, exclude episodes, and approve. *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Incoming. Also decides whether **Auto-grab** on a watchlist title asks first — see [Watchlist → Tracking](Watchlist#tracking). | Manually select release |
+| **Default action on a title you don't own yet** | *Manually select release* — the search runs and its plan opens on Downloads, where you swap releases, exclude episodes, and approve. *Auto-select best release* — a clean plan (every episode found at your quality preference) starts downloading without asking; anything that needs a decision parks on Downloads. Also decides whether **Auto-grab** on a watchlist title asks first — see [Watchlist → Tracking](Watchlist#tracking). | Manually select release |
 
 **Auto-acquisition** (its rows appear once Prowlarr's test passes; until then the card says so)
 

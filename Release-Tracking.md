@@ -15,30 +15,25 @@ That cuts both ways:
 
 ## Where it appears
 
-A tracked title's row on the **Watchlist** tab of the [Incoming](Searching-and-Downloading) page (`/incoming`, in the sidebar's Watch group) carries its next release still to come at the right: a date that gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. Rows are ordered nearest first, and the list has no cap.
+A tracked title is on your [Watchlist](Watchlist), so it sits on [Discovery](Discovery) by release stage: on the **Out Now** shelf once it can be watched at home, under **In Theaters** with its opening date, under **Coming Up** with its release month. Home's **Coming Up** marquee shows the tracked releases landing in the next three months — tonight's episode, this week's movie — with a live status badge. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — have no next release; their tile carries **Tracking** or **Auto-grab** as the marker.
 
-Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — have no next release. Their rows follow the dated ones, with **Tracking** or **Auto-grab** as the marker.
+The release itself is on the title's page: open the title from any tile or card and its release dates sit beside the two switches — the date, which gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. The page has its own URL (`/discovery?title=…`), so refresh and back/forward keep it open or closed as you left it.
 
-A release that has already come out and is still missing stays on the row for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a series with **Auto-grab** on wants every episode it is missing. If you do not want those searched for, open the row and turn Auto-grab off; the release leaves the row when the searching stops. A release you have reads **Landed** for a week when nothing later is scheduled; otherwise the row moves on to the next one.
-
-Home's **Coming up** shelf shows the same tracked releases for the next three months.
+A release that has already come out and is still missing stays in the dates for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a series with **Auto-grab** on wants every episode it is missing. If you do not want those searched for, open the title and turn Auto-grab off; the release leaves the dates when the searching stops. A release you have reads **Landed** for a week when nothing later is scheduled.
 
 The status pills:
 
 | Pill | Meaning |
 |---|---|
 | **Landed** | You already have it |
-| **In pursuit** | Released and being grabbed now — the download is on the Activity tab |
+| **In pursuit** | Released and being grabbed now — the download is on Downloads' Activity tab |
 | **Will grab** | A future release that will be grabbed automatically the moment it appears — shown only when a grab will genuinely fire |
 | **Searching** | A release whose date has passed that you still don't have — indexers are being re-checked for it now |
 | **Tracked** | Dated, but won't auto-grab (Auto-grab is off for it, your Download button default asks first, or Prowlarr isn't configured) |
 | **In theaters** | A movie's theatrical date, shown for anticipation; Media Centaur doesn't grab theatrical releases — it waits for the digital one |
 
-Click any row to open the title — its release dates beside the two switches. It has its own URL (`/incoming?title=…`), so refresh and back/forward keep it open or closed as you left it.
-
 A movie with both a digital and a physical date grabs **once**. In the timeline the earliest date shows **Will grab**; the later one reads **Grabs if still missing** — it only comes into play if the earlier grab turned up nothing by the time it arrives.
 
-Older bookmarks pointing at `/?zone=upcoming` redirect to `/incoming`. A bookmark to `/upcoming` no longer does as of v1.8.0 — point it at `/incoming`.
 
 ## When Media Centaur asks TMDB
 
@@ -50,7 +45,7 @@ To ask sooner, open the title and press **Refresh from TMDB** — on the **Manag
 
 Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
-To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from the Incoming search box, from the Social page, or from a friend's recommendation.
+To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from Discovery's search box or shelves, from the Social page, or from a friend's recommendation.
 
 To stop, turn the switch off, or remove the title from your list with the bookmark. Either deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
@@ -60,21 +55,21 @@ When Prowlarr + a download client are configured and tested green, release track
 
 A plan is made only for a title with **Auto-grab** on. What happens to it is your Download button default under **Settings → Acquisition** — the same choice a manual download uses:
 
-- **Auto-select best release** — the plan is approved and grabbed automatically. Every grab shows up on the Incoming page with full provenance, so you can always see what was decided and why.
-- **Manually select release** (the default) — the plan parks as a ready draft on the Incoming page; you review and approve (or steer, or discard) it yourself. Parked drafts never expire.
+- **Auto-select best release** — the plan is approved and grabbed automatically. Every grab shows up on the Downloads page with full provenance, so you can always see what was decided and why.
+- **Manually select release** (the default) — the plan parks as a ready draft on the Downloads page; you review and approve (or steer, or discard) it yourself. Parked drafts never expire.
 
-A title with **Track release dates** on and **Auto-grab** off is never planned; its next release only shows on its watchlist row. Searching from the Incoming page still works.
+A title with **Track release dates** on and **Auto-grab** off is never planned; its next release only shows on its page and on Home's Coming Up. Searching for releases on the Downloads page still works.
 
 Quality is governed by the Auto-acquisition settings, **Highest resolution** and **Within a resolution**. The best release available at the time is taken right away and nothing found at the maximum falls back to 1080p; there is no waiting period for 4K, so an episode grabbed at 1080p is not replaced when a 4K release appears later. A title can also carry its own acceptance below 1080p: pressing **Take lower quality for this show** on a plan board stores it here, and from then on this title's searches accept the best release that exists, except a cam, telesync, telecine, screener or workprint, which is never grabbed automatically. **Undo** on the board clears it; once the board is gone, open the title from the watchlist and press **Reset** on the acceptance row under *Automation*.
 
 ### The waiting state
 
-An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the row's pill switches to **In pursuit**; the download itself is on the Activity tab. Giving up is your call, never a timeout.
+An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the title's pill switches to **In pursuit**; the download itself is on Downloads' Activity tab. Giving up is your call, never a timeout.
 
 ### Manual control
 
 - **The switches** set a single title without leaving the page (the Auto-grab row says nothing will download while Prowlarr isn't configured, since there is nothing to grab).
-- **Cancelling** a tracking-born download (in Incoming's In flight section) tells release tracking to stop wanting those episodes — they won't be re-grabbed on the next pass. (You can still get them later via a manual search.)
+- **Cancelling** a tracking-born download (in Downloads' In flight section) tells release tracking to stop wanting those episodes — they won't be re-grabbed on the next pass. (You can still get them later via a manual search.)
 - **Turning Auto-grab off, or removing the title from your list,** stops still-searching downloads for it on the next sweep; anything actively downloading is left for you to cancel in In flight.
 
 If Prowlarr is not configured (or its connection test hasn't passed), tracking is informational only — no plans, no grabs, nothing lost: wants accumulate and the first healthy pass plans the backlog.
@@ -88,6 +83,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 ## Related
 
 - **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking.
-- **[Searching & Downloading](Searching-and-Downloading)** — plans, pursuits, and the rest of the Incoming page.
+- **[Discovery](Discovery)** — where your watchlist is drawn by release stage.
+- **[Searching & Downloading](Searching-and-Downloading)** — plans, pursuits, and the rest of the Downloads page.
 - **[Prowlarr Integration](Prowlarr-Integration)** — required for automatic downloads.
 - **[Settings Reference](Settings-Reference)** — auto-acquisition quality settings.

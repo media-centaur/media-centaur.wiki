@@ -31,7 +31,7 @@ The collection tile is a Library-grid concept. On the [Home page](Home-Page), Co
 In an earlier version, `/` did three jobs at once — Continue Watching, Browse, Upcoming. Each now has its own home:
 
 - **Continue Watching** moved to the [Home page](Home-Page) (`/`) as the first row.
-- **Upcoming** became the tracking side of the [Incoming](Release-Tracking) page (`/incoming`).
+- **Upcoming** became the tracking side of the Incoming page, and since v2.4.0 tracked releases show on [Discovery](Discovery)'s watchlist shelves and Home's Coming Up; downloads are on [Downloads](Searching-and-Downloading) (`/downloads`).
 - **Library** stayed as the catalog browser, now at `/library`.
 
 Old `/?zone=continue`, `/?zone=upcoming`, and `/?zone=library` URLs redirect automatically.
@@ -52,7 +52,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Sidebar grouping
 
-The sidebar groups Watch surfaces (Home, Library, [Watchlist](Watchlist), Incoming) at the top and System surfaces (your profile, Status, Review, Settings) at the bottom of the rail in a dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
+The sidebar groups Watch surfaces (Home, Library, [Discovery](Discovery), [Downloads](Searching-and-Downloading), Social, Apps) at the top and System surfaces (your profile, Status, Review, Settings) at the bottom of the rail in a dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 The sidebar is an icon-only rail. Pointing at an icon — or highlighting it with the keyboard or a controller — shows its name in a small label next to it. The person icon in the System group is the profile switcher; its label names the active profile. The entry for the page you are on is washed in its colour, and a small blue count on an entry means items are waiting for you there.
 

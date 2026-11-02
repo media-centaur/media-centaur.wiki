@@ -1,6 +1,6 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), the first tab of Incoming.
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), drawn on [Discovery](Discovery).
 
 Social is a feature that is on by default: the page sits in the sidebar's Watch group, but nothing is shared or received until you join a relay — the Feed says so until then and offers **Join a relay**. To switch the whole feature off, turn off **Social** under [Settings → Feature Flags](Settings-Reference#feature-flags): the page, the Social settings section, the **Review** control on title pages and the relay connections all go off together, and `/social` says so with **Turn on Social**.
 
@@ -113,7 +113,7 @@ What your friends did with a title shows as glyphs, in this order:
 
 Each glyph is drawn by how many of the people you know did that thing with the title: in outline for one person, in silver for two, in gold for three or more. You count too — you and one friend liking a title makes the thumbs up silver. A glyph appears only when at least one friend did it; what you did alone is already shown by the title's own controls.
 
-- **Watchlist rows and Incoming search results** show the glyphs at the right of the row. Hover one for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Cleo wants to watch this*).
+- **Discovery's tiles** carry the glyphs in a small pill, and **its search results** show them at the right of the row. Hover one for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Cleo wants to watch this*).
 - **The title's view** shows them in a dark capsule at the top right of the picture. Press it to see who: every review — the person, their verdict, how long ago and their words — then a line for each thing done without words (*Nick, Sam and you watched this*). Press it again, click elsewhere or press Back to close it.
 - **A title opened from a review** — from the Feed or a friend's card — shows that review above the synopsis, under the reviewer's name.
 
@@ -166,6 +166,6 @@ Common failures — a relay stuck on **Rejected** or **Not connected**, a friend
 
 ## Related
 
-- **[Watchlist](Watchlist)** — where saved titles land: the first tab of Incoming.
+- **[Watchlist](Watchlist)** — where saved titles land: on Discovery, by release stage.
 - **[Settings Reference](Settings-Reference#preferences)** — the Social preference.
 - **[FAQ](FAQ#who-can-see-my-activity)** — who can read what you send.

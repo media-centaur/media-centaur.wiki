@@ -108,9 +108,9 @@ Coming back down to the list returns you to where you left off, not to the top.
 
 A plan board has three parts stacked top to bottom: the status line and verdict with their buttons, the episode grid, and the releases with the footer (Discard, Approve plan). **Up**/**Down** move between the parts; inside the grid the arrows move between episodes in every direction, and the line under the grid names the episode under the cursor and its best release. A movie plan has no grid. `Esc` / B closes the board from anywhere — while it is still searching, **Stop searching** in the footer is what stops it.
 
-### On the Watchlist rows
+### On Discovery and Downloads
 
-On Incoming's Watchlist tab, **Up**/**Down** walk the rows; **Enter** / A opens the title. **Up** from the first row reaches the tabs, and **Up** again the search box. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs. The Feed's scope pill is mouse-only for now. On a person's page, **Up**/**Down** walk the rows the same way; **Down** past the last row enters **Your view of** them, where **Up**/**Down** move between its controls and **Up** from the top returns to the rows.
+On Discovery, **Up**/**Down** move between the search box, the hero and the shelves; **Left**/**Right** walk a shelf, scrolling it as you go; **Enter** / A opens the title under the cursor, and on the hero its buttons. While a search owns the page, **Down** from the box reaches the chips, then the result rows. On Downloads, **Up**/**Down** move between the search box, the tabs and the active tab's rows; **Left**/**Right** switch tabs on the tab row; **Enter** / A opens a draft plan or a pursuit. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs. The Feed's scope pill is mouse-only for now. On a person's page, **Up**/**Down** walk the rows the same way; **Down** past the last row enters **Your view of** them, where **Up**/**Down** move between its controls and **Up** from the top returns to the rows.
 
 ### In the title view from a row
 

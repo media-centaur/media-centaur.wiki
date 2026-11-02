@@ -22,6 +22,7 @@
 
 - [Home Page](Home-Page)
 - [Browsing Your Library](Browsing-Your-Library)
+- [Discovery](Discovery)
 - [Watchlist](Watchlist)
 - [Social](Social)
 - [Social Protocol](Social-Protocol)
