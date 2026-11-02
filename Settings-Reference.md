@@ -58,6 +58,7 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 |---|---|---|
 | **Social** | on | Friends' reviews, watched titles and listings over Nostr relays, and the [Social](Social) page. Off, the Social section, the Social page, the **Review** control on movie and series pages, and the relay connections are all off. |
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
+| **Discovery** | on | New digital releases, your friends' reviews and your watchlist on one page, with title search — the [Discovery](Discovery) page. Off, the page and its sidebar entry are gone, Home's Coming Up no longer links to it, and the daily New Releases refresh does not run; your watchlist is still kept and the bookmark on every title's page still works. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
 
 A row marked **In development** is a feature that is still being built; it is off by default and switching it on is how you try it.
