@@ -31,7 +31,7 @@ A shelf hides itself when it has nothing to show. When nothing at all can be sho
 
 ## Related
 
-- **[Watchlist](Watchlist)** — the list the Out Now and Watchlist shelves draw.
+- **[Watchlist](Watchlist)** — the list the Out Now and Watchlist shelves draw; its own page (`/watchlist`) is where you manage it.
 - **[Searching & Downloading](Searching-and-Downloading)** — the Downloads page, where a chosen title is fetched.
 - **[Release Tracking](Release-Tracking)** — the release stages behind Out Now, In Theaters and Coming Up.
 - **[Social](Social)** — the reviews behind Reviewed by Friends.

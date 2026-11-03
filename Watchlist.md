@@ -1,6 +1,6 @@
 # Watchlist
 
-The **Watchlist** holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking). It is drawn on [Discovery](Discovery) (`/discovery`) by release stage — the **Out Now** shelf for what can be watched at home now, and the **Watchlist** row at the foot of the page for what is still **In Theaters** or **Coming Up**. A movie leaves the list on its own when it arrives in your library; turn off **Take arrived movies off your watchlist** in [Settings → Library](Settings-Reference#library) to keep it there.
+The **Watchlist** holds the titles you want to watch, whether or not your library already has them, and it is where you arm [Release Tracking](Release-Tracking). It shows in two places. [Discovery](Discovery) (`/discovery`) draws it by release stage, for choosing what to get — the **Out Now** shelf for what can be watched at home now, and the **Watchlist** row at the foot of the page for what is still **In Theaters** or **Coming Up**. The **Watchlist** page (`/watchlist`, the bookmark in the sidebar) lists every title on it by what you asked Media Centaur to do about it, for managing the list — see [The Watchlist page](#the-watchlist-page). A movie leaves the list on its own when it arrives in your library; turn off **Take arrived movies off your watchlist** in [Settings → Library](Settings-Reference#library) to keep it there.
 
 You put titles on the list and you take them off; nothing else does. Adding one costs nothing — no search, no download, no release calendar. Arming is a second, deliberate act.
 
@@ -18,6 +18,28 @@ The bookmark takes a title off your list at any point — one click. That also s
 A saved title keeps its name, year, poster and synopsis from the moment you saved it, so the list renders even when TMDB is unreachable.
 
 Titles you already own can stay on the list — owning something is not the same as having watched it — and any row can be removed at any time. Nothing is removed for you.
+
+## The Watchlist page
+
+Every title on your list, in four groups by what you asked for: **Auto-grab**, **Tracking**, **On your list**, and **Ignored** — the titles you dismissed from the Feed and Discovery, which appear nowhere else. Titles your library already has are on it too, marked **In library**. The page is there whether or not Discovery is switched on.
+
+One row per title: poster, name and year, the quiet markers for its state (**In library**, **Planning**, **Downloading**, **Needs review**), the note a friend's listing came with, a glyph for each thing a friend did with it, and what Media Centaur knows about its releases:
+
+| The row says | When |
+|---|---|
+| **3 episodes out · Latest Mar 27** | A tracked series has aired episodes you do not have |
+| **Next episode · Nov 11** | Nothing outstanding; TMDB has dated the next one |
+| **Between seasons** / **Ended** / **Nothing scheduled** | Nothing outstanding and nothing dated; TMDB's word for the series |
+| **Out now · Oct 16** | A movie with a digital or disc release behind it, or a listed series that has aired |
+| **In theaters · Oct 16** | A movie in cinemas |
+| **Coming up · Dec** | A release still ahead |
+| **No release date** | TMDB has no usable date |
+
+Within a group, rows with episodes out come first, then what is out now, then the nearest date ahead, then the rest by name. **All**, **Movies** and **Series** narrow the list by type; the box beside them searches it by name (`Backspace` / Y clears it).
+
+The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
+
+With nothing on the list the page says so and points at Discovery (or at the library while Discovery is off).
 
 ## On Discovery
 
@@ -74,7 +96,7 @@ If the plan finds nothing at all — most often a movie still in theaters, which
 
 ## Related
 
-- **[Discovery](Discovery)** — the page that draws the list, by release stage.
+- **[Discovery](Discovery)** — the page that draws the list by release stage, for choosing.
 - **[Release Tracking](Release-Tracking)** — the next release and automatic grabs.
 - **[Social](Social)** — the Social page's Feed and Friends tabs.
 - **[Searching & Downloading](Searching-and-Downloading)** — the Downloads page: release search, download plans.
