@@ -19,7 +19,7 @@ A tracked title is on your [Watchlist](Watchlist), so it sits on [Discovery](Dis
 
 The release itself is on the title's page: open the title from any tile or card and its release dates sit beside the two switches — the date, which gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. The page has its own URL (`/discovery?title=…`), so refresh and back/forward keep it open or closed as you left it.
 
-A release that has already come out and is still missing stays in the dates for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. That includes old gaps in a series you own: a series with **Auto-grab** on wants every episode it is missing. If you do not want those searched for, open the title and turn Auto-grab off; the release leaves the dates when the searching stops. A release you have reads **Landed** for a week when nothing later is scheduled.
+A release that has already come out and is still missing stays in the dates for as long as Media Centaur is searching for it — the date reads as how long ago it came out ("5 days ago", "May 1998") and the pill reads **Searching**. A series with **Auto-grab** on wants every episode after the point you are caught up to that your library does not have (see [Where you are in a series](Watchlist#where-you-are-in-a-series)); episodes up to that point are yours already as far as tracking is concerned, and the **Download** button is how you ask for them. If you do not want the later ones searched for either, open the title and turn Auto-grab off; the release leaves the dates when the searching stops. A release you have reads **Landed** for a week when nothing later is scheduled.
 
 The status pills:
 
@@ -45,7 +45,7 @@ To ask sooner, open the title and press **Refresh from TMDB** — on the **Manag
 
 Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
-To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from Discovery's search box or shelves, from the Social page, or from a friend's recommendation.
+To track anything — a show you own, an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from Discovery's search box or shelves, from the Social page, or from a friend's recommendation. Turning tracking on for a series takes you as caught up as of now — the latest aired episode becomes your caught-up point, and only what airs after it counts as new; move the point on the title's page if that is not where you are.
 
 To stop, turn the switch off, or remove the title from your list with the bookmark. Either deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 

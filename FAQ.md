@@ -68,6 +68,10 @@ They merged into one page, **Incoming**, in v0.103.0 — and in v2.4.0 that page
 
 Both pages are always in the sidebar. Discovery needs a TMDB key; Downloads' features appear once Prowlarr and a download client pass their connection tests, and until then the page says so. See [Release Tracking](Release-Tracking) and [Searching & Downloading](Searching-and-Downloading).
 
+## Why isn't my tracked show on Out Now when episodes have aired?
+
+Because you are caught up to them, as far as Media Centaur knows. Turning tracking on for a series takes you as caught up as of that moment: the latest episode TMDB had aired becomes your caught-up point, and episodes up to it are treated as seen — not counted as out, not searched for by Auto-grab. A show is on Out Now when an episode after the point has aired and your library does not have it. If you have not seen the earlier episodes, open the title and move **Caught up through** back to the last one you did see, or use the **Download** button for them. See [Where you are in a series](Watchlist#where-you-are-in-a-series).
+
 ## Can I link straight to a title?
 
 Yes. Discovery, Downloads and Social carry the open title in the address as `?title=movie-<id>` or `?title=tv_series-<id>`, with TMDB's id — the film at `themoviedb.org/movie/10331` is `movie-10331`. Such a link opens the title's page on any Media Centaur that has a TMDB API key, whether or not the title is on a list or in that library; from there the bookmark, Download and Review work as usual. Without a TMDB key, only titles already on your lists open, and the page says so.
