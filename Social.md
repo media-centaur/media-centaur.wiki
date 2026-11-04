@@ -30,7 +30,9 @@ Ask your friends to add your npub the same way, on the same relay. Nothing arriv
 
 ## Reviewing a title
 
-Open the movie or series and press **Review** (the pencil). Every title opens the same view — from the Library, search results, the Feed or your watchlist — and **Review** sits beside the bookmark on the row that carries Play for a title you own, or Download for one you don't. Either way the dialog shows the title, three choices for your verdict — **Dislike**, **Like**, **Love** — a box for your words, and the relay state — *Connected to 2 of 3 relays*, or *No relay configured — it will send when you add one*. Press a choice to pick it; press it again to clear it. None is chosen to begin with, and nothing is required: **Send** works with a verdict, words, both, or neither. Press **Cancel** to back out. A review with no relay connected is stored and published when one connects.
+Open the movie or series and press **Review** (the pencil). Every title opens the same view — from the Library, search results, the Feed or your watchlist — and **Review** sits beside the bookmark on the row that carries Play for a title you own, or Download for one you don't. The dialog shows the title and the sentence you are about to make, *You ___ this*: press **Dislike**, **Like** or **Love** to fill it in, press the same one again to clear it. Add words in the box if you want; nothing is required, and **Share** works with a verdict, words, both or neither. The line at the bottom says who will see it — your friends by name when a relay is connected, or that it will go out once one connects. Press **Cancel** to back out.
+
+Once you have reviewed a title, the detail shows your review under its description and the pencil reads **Edit your review**: the dialog opens with your verdict and words in place, **Save** replaces what your friends see, and **Remove review** withdraws it.
 
 Reviewing the same title again replaces your earlier review, words included, for everyone.
 
