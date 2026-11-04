@@ -49,7 +49,6 @@
 ### Reference
 
 - [Settings Reference](Settings-Reference)
-- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 

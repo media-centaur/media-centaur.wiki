@@ -25,7 +25,7 @@ A manual app without a banner shows a monogram tile.
 
 ## Editing and removing
 
-In **Manage** mode, clicking a card opens it for editing (name and command, and for a manual app its banner: **Choose image** replaces it, **Remove** then **Save** goes back to the monogram), and each card carries a remove button. A Steam game's banner always follows its store page, so its edit form has no banner. Removing an app deletes its entry and cached artwork; the program itself is untouched.
+In **Manage** mode, clicking a card opens it for editing (name and command, and for a manual app its banner: **Choose image** replaces it, **Remove** then **Save** goes back to the monogram), and the edit dialog carries **Remove**: press it twice to remove the app (the first press asks for the second). A Steam game's banner always follows its store page, so its edit form has no banner. Removing an app deletes its entry and cached artwork; the program itself is untouched.
 
 ## How launching works
 

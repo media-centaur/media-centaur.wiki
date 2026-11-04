@@ -70,7 +70,7 @@ Who watches on this install. One card per profile:
 - **Picture** — **Add picture** (or **Change picture**) opens the picture field: choose a JPEG, PNG or WebP, drag the square to choose what shows, **Save picture**. **Remove** clears it on the next save.
 - **Name** — up to 50 characters; saves when you leave the field or press Enter.
 - **Colour** — the circle's colour, from the swatches or the ring.
-- **Remove profile** — click, then click again to confirm. The profile's progress, history and remembered tracks go with it; the library and the watchlist stay. The last profile can't be removed.
+- **Remove profile** — press, then press again to confirm. The profile's progress, history and remembered tracks go with it; the library and the watchlist stay. The last profile can't be removed.
 
 **Add profile** adds another person, up to eight. With more than one profile the app asks **Who's watching?** when it opens, and the active profile's name heads the sidebar's **System** group; press it to switch. Each profile keeps its own progress, resume points, Continue Watching, history and remembered tracks; everything else is shared. See [Profiles](Profiles).
 
@@ -85,7 +85,7 @@ Shown while the **Remote players** feature is on ([Feature Flags](#feature-flags
 Before a device can reach the install at all, set `bind = "0.0.0.0"` in the [configuration file](Configuration-File) and restart the service. The Pair card says so while the install still listens on `127.0.0.1`.
 
 - **Pair a player** — **Start pairing** shows a six-digit code and the addresses a device can reach this computer at (`http://<address>:<port>`). On an Android TV, install the [TV app](Android-TV-App) first; it asks for the address and then shows the pairing page. There, enter a name for the device and the code, and press **Pair**. The code works for five minutes and closes after five wrong attempts; **Cancel** closes it at once. A paired device's card appears as soon as it pairs.
-- **Remove player** — click, then click again to confirm. The device is cut off on its next request and has to pair again.
+- **Remove player** — press, then press again to confirm. The device is cut off on its next request and has to pair again.
 
 One card per paired player shows its name and when it paired.
 
@@ -100,7 +100,7 @@ Neither kind of ignore rule will accept a folder you have already imported title
 | Card | Control | Notes |
 |---|---|---|
 | **Data directory** | **Location** (text, commits on Enter or when you leave the field) | Where Media Centaur keeps app-managed files that are not part of your library: artwork for tracked-but-not-owned titles, cached TMDB and app art, and the width derivatives the pages serve. Defaults to the folder the database lives in. Changing it does not move existing files. |
-| **Media directories** | **Add** / edit / remove rows; **Scan now** | Directories Media Centaur monitors for video files, each with an optional display name and images directory (artwork cache location), edited in a dialog. Removing a directory takes two presses of its trash button: the first turns it into *Click again to remove*, the second removes it, and anything else you do in between cancels. Scan now forces a full re-scan of every directory — useful after bulk file moves. |
+| **Media directories** | **Add** / edit / remove rows; **Scan now** | Directories Media Centaur monitors for video files, each with an optional display name and images directory (artwork cache location), edited in a dialog. Removing a directory takes two presses of its trash button: the first turns it into *Press again to remove*, the second removes it, and anything else you do in between cancels. Scan now forces a full re-scan of every directory — useful after bulk file moves. |
 | **Ignore rules** | **By path** — a list: type an absolute path and press **Add**; **Remove** on a row | A path and everything under it, never scanned. Checked as you type: must be absolute, must exist, must sit inside one of your media directories, not already listed. |
 | | **By folder name** — same list idiom | A folder name ignored wherever it appears in your media. Matched without regard to case. `Sample` and `Samples` are there by default — an encode sample is padding, and scanning one only produces a Review Queue entry with nothing to match. |
 | **Watchlist** | **Take arrived movies off your watchlist** (toggle, default on) | A movie on your [watchlist](Watchlist) leaves it when its file first arrives in the library. A second copy, a bonus feature or a drive coming back online is not an arrival, and a movie you list after it arrived stays listed. If you share your watchlist, the *wants to watch* your friends see is withdrawn with it. Series stay on the list. |
@@ -242,7 +242,7 @@ Recoverable repair actions for the library's metadata and cached artwork — eve
 - **Re-fetch backdrops** — re-downloads every backdrop at the current [Artwork resolution](#media-import) and clears the old cached copies to reclaim disk space. Use it after changing the resolution to bring your existing artwork in line with the new setting (changing the setting also triggers this automatically). Only backdrops are re-fetched — posters and thumbnails are left as they are.
 - **Re-derive bonus-feature names** — re-reads each bonus feature's name from its file path, healing names left blank or wrong by an earlier naming bug. A badge shows how many names are currently blank. It re-reads from disk only — no internet access — and is safe to run anytime; it also picks up naming improvements shipped in an update. This same repair runs automatically in the background each time the app starts, so in most cases you never need the button.
 
-- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The first press turns the button into *Click again to refresh all artwork*; the second press runs it, and anything else you do in between cancels. To refresh just one title instead, use **Refresh artwork** in that title's Manage view; **Refresh from TMDB** beside it asks TMDB about the title's dates and details again (see [Browsing Your Library](Browsing-Your-Library)).
+- **Refresh image cache** — deletes all cached artwork and re-downloads from TMDB. May take a while on large libraries. The first press turns the button into *Press again to refresh all artwork*; the second press runs it, and anything else you do in between cancels. To refresh just one title instead, use **Refresh artwork** in that title's Manage view; **Refresh from TMDB** beside it asks TMDB about the title's dates and details again (see [Browsing Your Library](Browsing-Your-Library)).
 
 A title's TMDB facts — episode lists, air dates, names, status and the rest — are not repaired here. They follow TMDB on their own: the app checks each title while its release dates are still unsettled and re-applies whatever changed, and **Refresh from TMDB** in a title's Manage view asks right now (see [Browsing Your Library](Browsing-Your-Library)). Cast and crew are fetched once, when a title is imported.
 

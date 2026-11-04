@@ -27,7 +27,7 @@ Gamepad glyphs (A/B/X/Y vs ✕/○/□/△) are display-only — toggle between 
 
 Most universal remotes can send keyboard events to the PC, either natively over Bluetooth (e.g. a Harmony paired as a Bluetooth keyboard) or via a receiver like [Flirc USB](https://flirc.tv/), which translates IR button presses into standard keystrokes. Anything that arrives as a keyboard event — from a $15 Flirc dongle to a $200 Harmony setup — drives Media Centaur exactly the same way as a keyboard plugged into the USB port.
 
-In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Esc, Backspace, `p`, `[`, `]`, `` ` ``, etc.), and never touch the machine running Media Centaur.
+In practice, this means you can sit on the couch with whatever remote you already own, program your preferred buttons to the keys below (arrow keys, Enter, Esc, Backspace, `p`, `[`, `]`), and never touch the machine running Media Centaur.
 
 ## In the browser UI
 
@@ -40,25 +40,33 @@ All bindings shown here are **defaults**. Every one of them can be remapped at *
 | Arrow keys | D-pad / Left stick | Move focus |
 | `Enter` | A (button 0) | Select — confirm or activate the focused item |
 | `Esc` | B (button 1) | Back — close the open dialog, or jump to the main menu; press it in the menu to return to where you were |
-| `Backspace` | Y (button 3) | Clear — clear the current search or filter |
+| `Backspace` | Y (button 3) | Clear — clear the page's search or filter: Library's filter, the search box on Discovery, Downloads (then its History search) and the Watchlist |
 | `Tab` / `Shift+Tab` | — | Walk focus through the page (web default) |
 
-### Zones
+### Tabs
 
-Zones are the major regions of a page (sidebar, toolbar, grid, detail). Use these to jump between regions instead of arrow-key-walking through every item.
+On a page with tabs — Downloads, Review and Episode mapping, Social — these switch to the previous or next tab from anywhere on the page, without walking up to the tab row. They do nothing while a dialog is open.
 
 | Keyboard | Gamepad | Action |
 |---|---|---|
-| `[` | LB / L1 (button 4) | Previous zone |
-| `]` | RB / R1 (button 5) | Next zone |
+| `[` | LB / L1 (button 4) | Previous tab |
+| `]` | RB / R1 (button 5) | Next tab |
+
+### In a text field
+
+Arrow keys still move between fields while one is focused. Typing, `Enter` or `Backspace` starts editing; while editing every key types. `Enter` or `Esc` stops editing and keeps the text; a second `Esc` clears it, and `Esc` on an empty field goes back as usual.
+
+### The button legend
+
+With a gamepad, a legend at the bottom of the screen shows what each button does where the cursor is: **B** reads Menu, Back, Close or Exit; **Y** Clear appears where a search or filter can be cleared; **Start** Play on a playable card; **LB/RB** Tabs on a page with tabs. PlayStation controllers show their own symbols.
 
 ### Playback
 
 | Keyboard | Gamepad | Action |
 |---|---|---|
-| `p` | Start / Menu (button 9) | Play the focused item |
+| `p` | Start / Menu (button 9) | Play the focused card |
 
-`Enter` / A on a card opens its detail view; press Play (`p` / Menu) from the grid or detail view to start playback directly.
+`Enter` / A on a card opens its detail view; `p` / Start on a card (the Library grid, Home's shelves, Discovery) starts playback directly. Inside a detail view, press `Enter` / A on Play.
 
 ### During playback on a TV
 
@@ -77,11 +85,11 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ### Library toolbar
 
-**Enter** / A on **Sort** opens its menu; **Down** enters it, **Up** returns to the toolbar, `Esc` / B closes it and returns to Sort.
+**Enter** / A on **Sort** opens its menu with the cursor in it, on the current order; **Up** past the top or `Esc` / B closes it and returns to Sort.
 
 ### In a title's detail view
 
-A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, extras for anything. The Cast button swaps the body for the cast grid. A movie collection adds a poster strip between the two: **Down** from the buttons lands on the poster of the film currently showing, **Left**/**Right** move along the strip, and **A**/**Enter** switches the page to that film. For a title you don't own, **Download** stands where Play does; its chevron and a series' scope select open a short list under the row — **Down** enters it, **Up** or **Esc**/B leaves it and closes it — and the body is the release dates card once the title is on your list.
+A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, extras for anything. The Cast button swaps the body for the cast grid. A movie collection adds a poster strip between the two: **Down** from the buttons lands on the poster of the film currently showing, **Left**/**Right** move along the strip, and **A**/**Enter** switches the page to that film. For a title you don't own, **Download** stands where Play does; its chevron and a series' scope select open a short list under the row with the cursor in it — **Up** past its top or **Esc**/B closes it — and the body is the release dates card once the title is on your list.
 
 | Keyboard | Gamepad | Where | Action |
 |---|---|---|---|
@@ -110,11 +118,11 @@ A plan board has three parts stacked top to bottom: the status line and verdict 
 
 ### On Discovery, the Watchlist and Downloads
 
-On Discovery, **Up**/**Down** move between the search box, the hero and the shelves; **Left**/**Right** walk a shelf, scrolling it as you go; **Enter** / A opens the title under the cursor, and on the hero its buttons. While a search owns the page, **Down** from the box reaches the chips, then the result rows. On the Watchlist page, **Up**/**Down** walk the rows across the groups; **Enter** / A opens the title, and **Right** steps onto the row's control (Auto-grab, Tracking, On your list, Ignored), where **Enter** / A opens its choices, **Up**/**Down** move between them and `Esc` / B closes them back onto the row. **Up** from the first row reaches the type filter and the search box; `Backspace` / Y clears the search. On Downloads, **Up**/**Down** move between the search box, the tabs and the active tab's rows; **Left**/**Right** switch tabs on the tab row; **Enter** / A opens a draft plan or a pursuit. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs. The Feed's scope pill is mouse-only for now. On a person's page, **Up**/**Down** walk the rows the same way; **Down** past the last row enters **Your view of** them, where **Up**/**Down** move between its controls and **Up** from the top returns to the rows.
+On Discovery, **Up**/**Down** move between the search box, the hero and the shelves; **Left**/**Right** walk a shelf, scrolling it as you go; **Enter** / A opens the title under the cursor, and on the hero its buttons. While a search owns the page, **Down** from the box reaches the chips, then the result rows. On the Watchlist page, **Up**/**Down** walk the rows across the groups; **Enter** / A opens the title, and **Right** steps onto the row's control (Auto-grab, Tracking, On your list, Ignored), where **Enter** / A opens its choices with the cursor on the current one, **Up**/**Down** move between them and `Esc` / B closes them back onto the row. **Up** from the first row reaches the type filter and the search box; `Backspace` / Y clears the search. On Downloads, **Up**/**Down** move between the search box, the tabs and the active tab's rows; **Left**/**Right** switch tabs on the tab row; **Enter** / A opens a draft plan or a pursuit. On Social's Feed, **Up**/**Down** walk the rows; **Enter** / A opens the title, and **Right** steps onto the row's List, Download and Ignore. **Up** from the first row reaches the tabs, and **Right** from the tabs reaches the Feed's scope pill (Everyone, Friends, You). After an **Ignore**, **Right** from the rows reaches the **Undo** notice while it shows. On the Friends tab, **Down** past the cards reaches the hidden people, then the form to add a friend. On a person's page, **Up**/**Down** walk the rows the same way; **Right** from the rows (or **Down** past the last) enters **Your view of** them, where **Up**/**Down** move between its controls, **Right** walks the colour swatches, and **Left** returns to the rows.
 
 ### In the title view from a row
 
-Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. **Enter** / A on the chevron beside **Download** opens its menu (the other planning mode); on a series **Enter** / A on the scope select beside it (**Season 1**) opens the scope menu. **Down** enters an open menu, **Up** returns to the row, and `Esc` / B closes the menu and puts the cursor back on the row; a second `Esc` / B closes the view. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Up**/**Down** move between **Track release dates** and **Auto-grab**; **Enter** / A flips the switch. The release dates beside them are a readout, not a stop. `Esc` / B closes the view and puts the cursor back on the row you opened. **Enter** / A on **Review** opens the review dialog on its verdicts; **Down** walks from them to the text box and on to Cancel and Share; **Enter** / A in the box starts typing and `Esc` / B stops; `Esc` / B anywhere else closes the dialog back onto the view, with your words kept until you Cancel.
+Opening a row on the Watchlist tab, or a title on a Friends card, lands on its first action — for a title you don't own, on the chevron beside **Download**, so a stray press opens a menu rather than starting a download. **Left**/**Right** move along the row of actions — Download, the bookmark, Review, and the quiet Delete at the end. **Enter** / A on the chevron beside **Download** opens its menu (the other planning mode); on a series **Enter** / A on the scope select beside it (**Season 1**) opens the scope menu. The cursor moves into a menu when it opens; **Up** past its top or `Esc` / B closes the menu and puts the cursor back on the row; a second `Esc` / B closes the view. The tracking block below the row is its own region once the title is on your list: **Down** from the actions reaches it, and **Up**/**Down** move between **Track release dates** and **Auto-grab**; **Enter** / A flips the switch. The release dates beside them are a readout, not a stop. `Esc` / B closes the view and puts the cursor back on the row you opened. **Enter** / A on **Review** opens the review dialog on its verdicts; **Down** walks from them to the text box and on to Cancel and Share; **Enter** / A in the box starts typing and `Esc` / B stops; `Esc` / B anywhere else closes the dialog back onto the view, with your words kept until you Cancel.
 
 ## In mpv (during playback)
 
@@ -188,7 +196,7 @@ The TV app's player draws nothing of its own; the page over the video is the dis
 
 Any key shows the title and the seek bar; they fade after four seconds. Volume is the TV's own.
 
-Outside playback, `Back` from the main menu (or from the pairing page) leaves the app, as on any Android TV app.
+Outside playback, `Back` from the main menu — or on a page without one: the pairing page, the profile picker before a profile is chosen — leaves the app, as on any Android TV app.
 
 ## Gamepad specifics
 
@@ -212,4 +220,3 @@ Restart Firefox afterwards. Press a button on the controller once the page is op
 ## Related
 
 - [Playback](Playback) — how resume and next-episode work.
-- [Keyboard Shortcuts](Keyboard-Shortcuts) — quick cheat sheet.

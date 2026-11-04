@@ -6,22 +6,22 @@ The Watch History page (`/history`) is a chronological record of everything the 
 
 ## What you'll see
 
-- **Stats bar** — totals for the selected period: hours watched, items finished, sessions started.
-- **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover (or focus with the keyboard) any cell to see that day's totals.
-- **Filter pills** — narrow the list by event type (started / completed / etc.) or by date.
+- **Stats bar** — **Watches** (how many times you finished something), **Hours Watched**, and your **Current Streak** of consecutive viewing days.
+- **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover a cell to see that day's totals; click one to show only that day (the date chip that appears clears it).
+- **Type** — All, Movies, Episodes and the other kinds narrow the list and the heatmap.
 - **Search** — free-text filter across titles in the visible window.
-- **Event list** — every event in reverse-chronological order. Each row links back to the entry it concerns and includes a per-event remove button when focused.
+- **Event list** — every event in reverse-chronological order, each with its own **Remove**.
 
 Before your first finished watch none of the above appears — a stats bar of zeroes, a blank heatmap and filters for nothing say less than the message explaining what the page collects. They arrive with your first watch. Filtering everything out is different: the filters stay, since they're what you adjust to get rows back, alongside a single **Clear filters**.
 - **Re-watch badge** — a small `Nx` badge (e.g. `3×`) appears next to titles you've completed two or more times. The count is the total across history, so you can spot the things you keep coming back to.
 
 ## Keyboard and gamepad navigation
 
-Every control on the page — filter pills, search input, date badge, event list, pagination — responds to arrow keys and the gamepad d-pad. The per-event remove button reveals itself when its row takes focus, so you can prune a mis-recorded watch without reaching for a mouse.
+**Up**/**Down** walk the rows, and **Up** from the first row reaches the type filter and the search box. **Right** on a row steps onto its **Remove**; **Left** comes back. `Backspace` / Y clears the search, the type and the day. Picking a day on the heatmap is pointer-only. `Esc` / B goes to the main menu, where Status is marked, since the page is reached from Status.
 
 ## Pruning history
 
-To remove a single event (e.g. a bumped Play that you didn't actually watch), focus its row and press Enter / A on the remove button. The first press arms it — the label changes to confirm — and the second press removes the row. Moving away stands it down. There is no undo once it goes; watching the title again records a new event.
+To remove a single event (e.g. a bumped Play that you didn't actually watch), press **Remove** on its row (with a keyboard or gamepad, **Right** from the row reaches it, then Enter / A). The first press arms it — the label changes to confirm — and the second press removes the row. Moving away stands it down. There is no undo once it goes; watching the title again records a new event.
 
 When there is no history yet the page says so and offers **Browse the library**.
 
