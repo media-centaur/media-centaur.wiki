@@ -89,7 +89,7 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 ### In the Review Queue
 
-**Up**/**Down** walk the list — the header, each divider and each file. **Enter** / A ticks the row under the cursor; on a divider it ticks every file under it. Once something is ticked, **Down** past the last row or **Right** from any row reaches the action bar: its search results first, the search box and buttons above them. **Enter** / A on a result matches every ticked file to it. `Esc` / B in the bar returns to the list; from the list it goes to the main menu. **Up** from the top of the list reaches **Waiting** / **Importing** / **Dismissed** and the filter.
+**Up**/**Down** walk the list — the header, each divider and each file. **Enter** / A ticks the row under the cursor; on a divider it ticks every file under it. Once something is ticked, **Down** past the last row or **Right** from any row reaches the action bar: its search results first, the search box and buttons above them. **Enter** / A on a result matches every ticked file to it. `Esc` / B in the bar returns to the list — from the search box too, keeping the search — and **Left** from the results does the same; from the list `Esc` / B goes to the main menu. **Up** from the top of the list reaches **Waiting** / **Importing** / **Dismissed** and the filter.
 
 ### In a title's detail view
 
