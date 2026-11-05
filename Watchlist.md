@@ -92,13 +92,22 @@ The primary action matches the title's state:
 
 A title that isn't out yet, or has no indexer to search, offers no primary action — turn on **Auto-grab** instead and it arrives on its own, or **Track release dates** to follow its next release.
 
-For a series, **Download** covers **Season 1** unless the select beside it says **All seasons** — every aired episode not already in your library — or **Choose episodes**, which opens the episode picker on Downloads so you tick exactly what you want; its own **Download** button then does what this one would have. None of them says anything about episodes still to come: new episodes are the switches' business, and a download never changes them.
+For a series, the select beside **Download** chooses what it covers:
+
+| Choice | Downloads |
+|---|---|
+| **First missing season** (default) | The aired episodes you don't have of the earliest season you're missing. |
+| **All seasons** | Every aired episode not already in your library. |
+| **Latest season** | The aired episodes you don't have of the newest season that has started airing. Offered when the series has more than one season. |
+| **Choose episodes** | Opens the episode picker on Downloads so you tick exactly what you want; its own **Download** button then does what this one would have. |
+
+None of them covers episodes still to come. For a series that isn't on your watchlist and still has episodes to come, the switch **Grab new episodes as they air** sits beside the select: with it on, **Download** also puts the series on **Auto-grab**, caught up to the latest aired episode, so each new episode is downloaded when it airs. It turns on when you choose **Latest season** and off for the other choices; you can flip it either way before pressing **Download**. Once a series is on your watchlist, its tracking switches below take this role and the row shows no switch.
 
 Adding and removing from your list is the bookmark — it puts a title on your list, and takes it off along with anything Media Centaur was doing about it. Reviewing a title for your friends happens on its page — see [Social](Social#reviewing-a-title).
 
 ## What happens after Download
 
-**Download** performs your default planning mode. With *Manually select release* (the default) the view closes and you land on the plan's board on Downloads, where you watch the search, swap releases, exclude episodes, and approve. With *Auto-select best release* the view closes, a search starts in the background, the sidebar's **Downloads** entry opens on Activity until you pick another tab there, and a clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking; anything that needs a decision parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the tile reads **Needs review**, and the **Downloads** entry in the sidebar shows how many are waiting. The chevron beside **Download** offers the other mode for this one download. On a series, the select beside the button chooses **Season 1**, **All seasons** or **Choose episodes**; the picker that last one opens carries the same split button, its main segment performing the mode you pressed Download with and its chevron offering the other. The shelves update on their own as the search runs and when the file lands. Set the default under Settings → Acquisition → Download button.
+**Download** performs your default planning mode. With *Manually select release* (the default) the view closes and you land on the plan's board on Downloads, where you watch the search, swap releases, exclude episodes, and approve. With *Auto-select best release* the view closes, a search starts in the background, the sidebar's **Downloads** entry opens on Activity until you pick another tab there, and a clean result — every wanted episode, or the movie, found at your quality preference — starts the download without asking; anything that needs a decision parks as a draft on [Downloads](Searching-and-Downloading#download-plans), the tile reads **Needs review**, and the **Downloads** entry in the sidebar shows how many are waiting. The chevron beside **Download** offers the other mode for this one download. On a series, the select beside the button chooses **First missing season**, **All seasons**, **Latest season** or **Choose episodes**; the picker that last one opens carries the same split button, its main segment performing the mode you pressed Download with and its chevron offering the other. The shelves update on their own as the search runs and when the file lands. Set the default under Settings → Acquisition → Download button.
 
 If the plan finds nothing at all — most often a movie still in theaters, which the board's verdict says outright with the dates TMDB knows — the board's footer offers **Add to watchlist**, and **Track release dates** from there follows the release date.
 
