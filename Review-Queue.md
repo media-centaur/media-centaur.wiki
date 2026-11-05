@@ -65,7 +65,7 @@ A file that matched automatically but couldn't be added lands in the queue the s
 
 ## When new files are added
 
-If you add a new file to a watched directory and the parser matches it well, or you have matched its name before, it skips the queue entirely and goes straight to the library. If the parser is unsure, it lands in the queue.
+If you add a new file to a watched directory and the parser matches it well, or you have matched its name before, it skips the queue entirely and goes straight to the library. A file Media Centaur downloaded itself also skips the queue when TMDB can't place it by its release name: it already knows which title it asked for. If the parser is unsure, it lands in the queue.
 
 Files already waiting are looked at again whenever Media Centaur starts and when you press **Rescan unlinked files** in Settings, so a file that an update now recognises leaves the queue on its own.
 
