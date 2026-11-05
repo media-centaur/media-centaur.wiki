@@ -50,7 +50,7 @@ Within a group, rows with episodes out come first, then what is out now, then th
 
 **Caught up** on a row means you have seen every episode that has aired: the row stops counting them, nothing is searched for them, and the show is off the Out Now shelf until a new episode airs. To set the point to an earlier episode, open the title — see [Where you are in a series](#where-you-are-in-a-series).
 
-The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A row under **Series you've watched** reads **Not listed** and offers **On your list**, **Tracking** and **Auto-grab**; picking one adds the series to your list, caught up to the latest aired episode if you follow it. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
+The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A row under **Series you've watched** reads **Not listed** and offers **On your list**, **Tracking** and **Auto-grab**; picking one adds the series to your list, caught up to the last episode you finished if you track it. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
 
 With nothing on the list the page says so and points at Discovery (or at the library while Discovery is off).
 
@@ -60,9 +60,9 @@ Your list is split by where each title is in its release:
 
 | Shelf | What's on it |
 |---|---|
-| **Out Now** | Listed titles that can be watched at home now — a movie with a digital or disc release; a tracked series with an aired episode after the point you are caught up to that your library does not have; a series on your list but not tracked once its first episode has aired. The first shelf on the page, because these are the ones you can act on |
+| **Out Now** | Listed titles that can be watched at home now — a movie with a digital or disc release; a tracked series with an aired episode after the point you are caught up to that your library does not have, its tile naming the season (**Season 2**, or **Seasons 1–2** across seasons); a series on your list but not tracked, once its first episode has aired and while your library has none of it. The first shelf on the page, because these are the ones you can act on |
 | **Watchlist** · In Theaters | Listed movies still in cinemas; the tile carries the opening date |
-| **Watchlist** · Coming Up | Listed titles with no home release yet; the tile carries the release month |
+| **Watchlist** · Coming Up | Listed titles with no home release yet; the tile carries the release month. A tracked series with nothing out and its next episode dated shows **Season N** and the air date |
 
 Each poster shows a quiet marker at its foot — the library or acquisition state (**In library**, **Planning**, **Downloading**, **Needs review**) or **Tracking** / **Auto-grab** when a switch is on — and a small pill with a glyph for each thing a friend did with it (see [Social](Social#where-a-friends-activity-shows)). Hover a poster for its toolbar: the bookmark, **Download** and **Ignore**. A title stays on these shelves until it is in your library or off your list; a tracked title's exact next release and its status are on the title's page, in the release dates beside the two switches — see [Release Tracking](Release-Tracking#where-it-appears).
 
@@ -83,7 +83,16 @@ Once a title is on your list, its view shows two switches below the details.
 
 ### Where you are in a series
 
-Tracking a series is about what comes next, so turning **Track release dates** on takes you as caught up as of that moment: the latest episode TMDB has aired becomes your **caught-up point**. Episodes up to and including it are treated as seen — they are not counted as out, not searched for by Auto-grab, and do not put the show on Out Now. Episodes that air after it are. The earlier episodes are a job for the **Download** button on the title's page, which plans them like any other download.
+Your **caught-up point** is the last episode you have seen. Episodes up to and including it are treated as seen — they are not counted as out, not searched for by Auto-grab, and do not put the show on Out Now. Episodes that air after it are, unless your library already has them.
+
+Where the point starts when you track a series (**Track release dates**, **Auto-grab**, the switch beside **Download**, or a row's control on this page):
+
+| You have | The point starts at |
+|---|---|
+| Watched episodes of it in Media Centaur (your profile) | The last episode you finished |
+| Watched nothing of it here | The latest episode TMDB has aired — caught up as of now; the earlier episodes are a job for the **Download** button |
+
+The point is set once, when tracking starts; turning Auto-grab on for a series you already track keeps it.
 
 The point is shown on the title's page, under the two switches, as **Caught up through** with a season and an episode. Change either to move it: back to an earlier episode if you have not seen the later ones (they become out again, and Auto-grab wants them), or press **Caught up** to jump to the latest aired episode. The row on this page carries the same **Caught up** button while episodes are out. For a series in your library the point and your files work together: an episode counts as had when either says so.
 
