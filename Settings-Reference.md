@@ -204,6 +204,7 @@ Three cards; every control saves the moment you change it. Ignored folder names 
 | Card | Control | Notes |
 |---|---|---|
 | **Extras folder names** | A list: type a name and press **Add**; **Remove** on a row | Folder names found within your media treated as bonus-feature containers (`Extras`, `Featurettes`, `Special Features`, …). Files inside link to the parent movie as extras. Names you add or remove apply at every stage of the import, not just when a file is first identified. |
+| **Remembered matches** | A list, each with **Forget** | Titles you picked by hand in the [Review Queue](Review-Queue#remembered-matches), kept for the name the files were read as. New files read the same way go straight to the library. **Forget** one and its next file is searched on TMDB again. Rematching a title forgets the ones for its files' names. |
 | **Matching** | **Auto-approve threshold** (stepper, 0.50–1.00 by 0.05, default 0.85) | A TMDB match scoring at least this confidence goes to the library on its own; lower-scoring matches wait in the [Review Queue](Review-Queue). Lower = more permissive. |
 | | **Artwork resolution** (*4K* / *1080p*, default 4K) | The size background artwork (backdrops) is downloaded at: 4K (3840×2160) for the sharpest full-screen art on high-resolution displays, 1080p (1920×1080) for smaller downloads. Applies to newly downloaded artwork; existing artwork keeps its size until refreshed (Maintenance → Re-fetch backdrops). Posters and thumbnails always use a display-appropriate size. |
 

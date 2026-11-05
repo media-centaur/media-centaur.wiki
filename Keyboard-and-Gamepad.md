@@ -87,6 +87,10 @@ The focus context is aware of which page you're on — the input system's nav gr
 
 **Enter** / A on **Sort** opens its menu with the cursor in it, on the current order; **Up** past the top or `Esc` / B closes it and returns to Sort.
 
+### In the Review Queue
+
+**Up**/**Down** walk the list — the header, each divider and each file. **Enter** / A ticks the row under the cursor; on a divider it ticks every file under it. Once something is ticked, **Down** past the last row or **Right** from any row reaches the action bar: its search results first, the search box and buttons above them. **Enter** / A on a result matches every ticked file to it. `Esc` / B in the bar returns to the list; from the list it goes to the main menu. **Up** from the top of the list reaches **Waiting** / **Importing** / **Dismissed** and the filter.
+
 ### In a title's detail view
 
 A detail view has two parts: the row of buttons (Play, Cast, Manage) and the body below it — seasons and episodes for a series, extras for anything. The Cast button swaps the body for the cast grid. A movie collection adds a poster strip between the two: **Down** from the buttons lands on the poster of the film currently showing, **Left**/**Right** move along the strip, and **A**/**Enter** switches the page to that film. For a title you don't own, **Download** stands where Play does; its chevron and a series' scope select open a short list under the row with the cursor in it — **Up** past its top or **Esc**/B closes it — and the body is the release dates card once the title is on your list.

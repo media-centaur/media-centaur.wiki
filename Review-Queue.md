@@ -22,41 +22,52 @@ Rather than pollute your library with wrong guesses, low-confidence matches (con
 
 Open **Review** in the sidebar — the entry only appears when files are waiting, with a count of how many. (No Review entry means nothing needs you.) At the top of the page, tabs switch between the two review surfaces: **Identity** (this queue) and **[Episode mapping](Episode-Mapping)**.
 
-Files in the same folder under your media directory are one item — a season of a show, say. You'll see each item with:
+The queue is one list of files, sorted by the title each file was read as, then by season and episode. A divider line marks where that title changes, whatever folder the files came from — six episodes downloaded into six separate folders sit together under one divider. Each row shows:
 
-- The filename as detected.
-- The parser's best guess at title, year, type, season, episode.
-- TMDB's top candidates with their confidence scores.
-- Thumbnails so you can eye-check each candidate.
+- The title and year the file was read as, and its season and episode.
+- The file name (hover for the full path).
+- TMDB's best guess, when it has one.
+- Why it waits: **No TMDB results**, **Unsure** with the confidence score, **Tied match**, or **Not added**.
 
-For each item you can:
+Above the list, **Waiting**, **Importing** and **Dismissed** switch what the list shows, and the filter narrows it to files whose title or file name contains what you type.
 
-- **Confirm** — accept the top candidate. The file joins your library with that identity.
-- **Pick a different candidate** — if one of the lower candidates is correct.
-- **Search TMDB directly** — if none of the offered candidates match, search by title / year yourself.
-- **Mark as unidentifiable** (**Dismiss**) — if the file isn't in TMDB (a home video, a locally-sourced commentary track, etc.). The file stays on disk and Media Centaur skips it on every scan, before reading its name or asking TMDB. Dismissed files are listed under **Dismissed** below the queue; **Restore** puts one back in the queue with the match it had. If a whole folder of files is not library content, an [ignore rule](Settings-Reference) is the better tool.
-- **Delete the file** — remove a pending file, or its whole folder, from disk when it's junk you don't want in your library. Media Centaur names exactly what it will remove — the folder by name, or the number of files — and asks you to click once more to confirm, so a delete is never a blind guess.
+### Matching files
+
+Tick the files you want to decide together: click a row, click a divider to tick every file under it, or click the tick in the column header to tick everything the list shows. Ticking anything opens the action bar under the list.
+
+- **Pick the title** — the bar searches TMDB with the title of the first ticked file and shows the results straight away. Change the words, or switch between **TV** and **Movie**, to search again. Click a result and every ticked file joins your library as that title.
+- **Accept best guess** — when every ticked file already has a best guess, accept each under its own guess in one press.
+- **Dismiss** — the files aren't in TMDB (a home video, a locally-sourced commentary track). They stay on disk and Media Centaur skips them on every scan, before reading their names or asking TMDB. They're listed under **Dismissed**, where **Restore** puts them back. If a whole folder of files is not library content, an [ignore rule](Settings-Reference) is the better tool.
+- **Delete** — remove the ticked files from disk when they're junk. Each file's own download folder goes with it when nothing else in your library lives there. Media Centaur names how many files and folders it will remove and asks you to press once more to confirm.
+
+If the parser read one show two ways — say `Sample Show Signed` and `Sample Show Signed (2005)` — type part of the name in the filter, tick the header, and match them all at once.
+
+### Remembered matches
+
+When you pick a title for files by hand, Media Centaur remembers it for the name those files were read as. The next file read the same way — next week's episode, say — goes straight to the library without waiting here. The name includes the year when it has one, so a remake with the same title is still asked about.
+
+The remembered matches are listed in **Settings → Media Import → Remembered matches**, each with **Forget**. Rematching a title from its page forgets the remembered matches for its files' names, so the files are asked about again.
 
 The queue only decides **which title** a file is. A TV file whose name doesn't say which episode it is — a yearly special, a file named for its season only — is confirmed here as the series, then waits in [Episode mapping](Episode-Mapping) for its episode.
 
-If the files of one item carry different matches, **Approve All** is hidden and the item says so: search TMDB and pick the title once, and it applies to every file in the item.
-
 ## After confirming
 
-A confirmed file stays in the queue, marked **Importing**, while Media Centaur fetches its metadata and artwork and adds it to the library. It leaves the queue once it is in the library, usually within seconds. If Media Centaur stops or restarts mid-import, the import resumes by itself, within a few minutes or when the app starts again; you don't confirm it twice.
+A matched file moves to the **Importing** view while Media Centaur fetches its metadata and artwork and adds it to the library. It leaves the queue once it is in the library, usually within seconds. If Media Centaur stops or restarts mid-import, the import resumes by itself, within a few minutes or when the app starts again; you don't confirm it twice.
 
-If it can't be added, it comes back marked **Not added**, with the reason and what to do about it. The match you chose is kept.
+If it can't be added, it comes back to **Waiting** marked **Not added**, with the reason when you hover it. The match you chose is kept, so ticking it and pressing **Accept best guess** is the retry.
 
 | Reason shown | What to do |
 |---|---|
-| There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then confirm again. |
-| Adding it to the library failed / Importing it failed | Confirm again. If it keeps failing, **Status** shows the error. |
+| There isn't enough disk space to import it | Free space on the drive that holds your media directory's artwork, then accept it again. |
+| Adding it to the library failed / Importing it failed | Accept it again. If it keeps failing, **Status** shows the error. |
 
-A file that matched automatically but couldn't be added lands in the queue the same way, with its reason and the match it was imported under, instead of disappearing. Confirming it is the retry.
+A file that matched automatically but couldn't be added lands in the queue the same way, with its reason and the match it was imported under, instead of disappearing. Accepting it is the retry.
 
 ## When new files are added
 
-If you add a new file to a watched directory and the parser matches it well, it skips the queue entirely and goes straight to the library. If the parser is unsure, it lands in the queue.
+If you add a new file to a watched directory and the parser matches it well, or you have matched its name before, it skips the queue entirely and goes straight to the library. If the parser is unsure, it lands in the queue.
+
+Files already waiting are looked at again whenever Media Centaur starts and when you press **Rescan unlinked files** in Settings, so a file that an update now recognises leaves the queue on its own.
 
 The queue also fills up when you tweak the confidence threshold downward, or when TMDB returns low-ranked candidates for edge-case titles.
 
