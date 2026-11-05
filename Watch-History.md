@@ -7,7 +7,7 @@ The Watch History page (`/history`) is a chronological record of everything the 
 ## What you'll see
 
 - **Stats bar** — **Watches** (how many times you finished something), **Hours Watched**, and your **Current Streak** of consecutive viewing days.
-- **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover a cell to see that day's totals; click one to show only that day (the date chip that appears clears it).
+- **Heatmap** — a GitHub-style calendar showing your daily viewing density at a glance. Hover a cell to see that day's totals.
 - **Type** — All, Movies, Episodes and the other kinds narrow the list and the heatmap.
 - **Search** — free-text filter across titles in the visible window.
 - **Event list** — every event in reverse-chronological order, each with its own **Remove**.
@@ -17,7 +17,7 @@ Before your first finished watch none of the above appears — a stats bar of ze
 
 ## Keyboard and gamepad navigation
 
-**Up**/**Down** walk the rows, and **Up** from the first row reaches the type filter and the search box. **Right** on a row steps onto its **Remove**; **Left** comes back. `Backspace` / Y clears the search, the type and the day. Picking a day on the heatmap is pointer-only. `Esc` / B goes to the main menu, where Status is marked, since the page is reached from Status.
+**Up**/**Down** walk the rows, and **Up** from the first row reaches the type filter and the search box. **Right** on a row steps onto its **Remove**; **Left** comes back. `Backspace` / Y clears the search and the type. `Esc` / B goes to the main menu, where Status is marked, since the page is reached from Status.
 
 ## Pruning history
 

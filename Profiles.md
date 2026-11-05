@@ -22,7 +22,7 @@ With two or more profiles the app opens on **Who's watching?**: one circle per p
 
 To add a person here, press **Add profile**, the dashed circle at the end of the row, type a name and press **Add** (or Enter); **Cancel** or Escape closes it. Up to eight profiles. A new profile starts on a colour of its own, the first of the eight that nobody has, so the circles differ from the start; change it under [Settings → Profiles](Settings-Reference#profiles).
 
-When you open **Who's watching?** from the sidebar to switch, the profile you are already using has a ring around its circle.
+When you open **Who's watching?** from the sidebar to switch, the profile you are already using has a ring around its circle, and with a remote or gamepad the cursor starts on it.
 
 With the keyboard or gamepad, the arrows move between the circles and Enter or A picks.
 
