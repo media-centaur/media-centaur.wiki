@@ -26,7 +26,7 @@ The status pills:
 | Pill | Meaning |
 |---|---|
 | **Landed** | You already have it |
-| **In pursuit** | Released and being grabbed now — the download is on Downloads' Activity tab |
+| **Grabbing** | Released and being downloaded now — the download is on Downloads' Activity tab |
 | **Will grab** | A future release that will be grabbed automatically the moment it appears — shown only when a grab will genuinely fire |
 | **Searching** | A release whose date has passed that you still don't have — indexers are being re-checked for it now |
 | **Tracked** | Dated, but won't auto-grab (Auto-grab is off for it, your Download button default asks first, or Prowlarr isn't configured) |
@@ -64,7 +64,7 @@ Quality is governed by the Auto-acquisition settings, **Highest resolution** and
 
 ### The waiting state
 
-An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a pursuit is underway the title's pill switches to **In pursuit**; the download itself is on Downloads' Activity tab. Giving up is your call, never a timeout.
+An episode that has aired but isn't on your indexers yet stays wanted — release tracking re-checks indexers on a decaying schedule (frequently for the first couple of days, then less often, forever) and starts the download within minutes of a release appearing. Once a download is underway the title's pill switches to **Grabbing**; the download itself is on Downloads' Activity tab. Giving up is your call, never a timeout.
 
 ### Manual control
 
@@ -84,6 +84,6 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 
 - **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking.
 - **[Discovery](Discovery)** — where your watchlist is drawn by release stage.
-- **[Searching & Downloading](Searching-and-Downloading)** — plans, pursuits, and the rest of the Downloads page.
+- **[Searching & Downloading](Searching-and-Downloading)** — plans, downloads, and the rest of the Downloads page.
 - **[Prowlarr Integration](Prowlarr-Integration)** — required for automatic downloads.
 - **[Settings Reference](Settings-Reference)** — auto-acquisition quality settings.

@@ -141,36 +141,36 @@ Saving any field in a section clears the stored test result, so you have to re-t
 
 ## How a grab completes
 
-Every grab is tracked as a **pursuit** on the **Downloads** page, and Media
+Every grab is tracked as a **download** on the **Downloads** page, and Media
 Centaur follows it through the same lifecycle whether it was an automatic
 grab or one you searched for and picked yourself:
 
-1. **Searching** — looking for an acceptable release (automatic pursuits only).
+1. **Searching** — looking for an acceptable release (automatic downloads only).
 2. **Grabbing** — a release has been chosen (by you, by an approved plan, or by the
    search) and is being sent to Prowlarr. Usually seconds; it waits here while Prowlarr
    or your download client is unreachable, and continues on its own when they return.
-   If Prowlarr refuses the release, the pursuit searches for another one.
+   If Prowlarr refuses the release, the download searches for another one.
 3. **Grabbed** — Prowlarr has handed the release to your download client and is waiting
    for it to appear in the client's queue. Usually seconds.
 4. **Downloading** — the release is downloading in your download client.
 5. **Downloaded** — Media Centaur watched the download at your client and has seen it
    leave, so the file is finished.
 6. **In review** — the file is waiting for your approval in the [Review Queue](Review-Queue).
-7. **Landed** — the file is in your library. The pursuit completes and clears from **Active Pursuits**.
+7. **Landed** — the file is in your library. The download is done and clears from **In flight**.
 
 A manual grab clears itself once its file lands in your library — you no
 longer have to cancel it by hand.
 
 Prowlarr reports whether it managed to *hand over* a release, not whether the download
-started, which is why **Grabbed** and **Downloading** are separate stages. A pursuit that
+started, which is why **Grabbed** and **Downloading** are separate stages. A download that
 stays **Grabbed** for half an hour becomes **Not at your client**: the hand-off was accepted
 and the download never appeared, so a different release is the recovery.
 
-If a pursuit downloaded but never reached your library, it sits on
+If a download finished at the client but never reached your library, it sits on
 **Downloaded — Finished at your download client. Importing, or already in your library.** instead of completing. The usual cause is a
 duplicate: you grabbed a different release of something already in your
-library, so the import had nothing new to add. Use **Change target** to try
-a different release, or **Cancel** to drop the pursuit.
+library, so the import had nothing new to add. Use **Pick a different release** to try
+another, or **Cancel download** to drop it.
 
 ## Graceful degradation
 

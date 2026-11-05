@@ -110,7 +110,7 @@ In short, a "complete" first-run pack won't make the show look finished while a 
 
 ## Why did a button change its label instead of doing what it says?
 
-Actions with a lasting effect — Dismiss all on Episode mapping, Dismiss on Review (a dismissed file can be restored from the **Dismissed** list), Reset all in Settings › Controls, removing a Watch History row, Cancel pursuit — ask twice in place. The first press arms the button and changes its label to say so; the second press fires. Clicking or moving anywhere else stands it down. There is no separate confirmation dialog.
+Actions with a lasting effect — Dismiss all on Episode mapping, Dismiss on Review (a dismissed file can be restored from the **Dismissed** list), Reset all in Settings › Controls, removing a Watch History row, Cancel download — ask twice in place. The first press arms the button and changes its label to say so; the second press fires. Clicking or moving anywhere else stands it down. There is no separate confirmation dialog.
 
 ## Why does Continue Watching still show a movie when its drive is unplugged?
 
