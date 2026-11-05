@@ -21,7 +21,18 @@ Titles you already own can stay on the list — owning something is not the same
 
 ## The Watchlist page
 
-Every title on your list, in four groups by what you asked for: **Auto-grab**, **Tracking**, **On your list**, and **Ignored** — the titles you dismissed from the Feed and Discovery, which appear nowhere else. The Ignored group is folded shut when you open the page; press its heading to see the rows (a search opens it on its own while it matches), and they are not counted in the page's total. Titles your library already has are on it too, marked **In library**. The page is there whether or not Discovery is switched on.
+Every title on your list, grouped by what you asked for and what is happening with it:
+
+| Group | Holds |
+|---|---|
+| **Auto-grab** | Titles downloaded as soon as they come out. |
+| **Tracking** | Titles whose release dates you follow. |
+| **On your list** | Titles you listed without following their releases. |
+| **Between seasons** | Followed series (Tracking or Auto-grab) with nothing dated that TMDB says will return. A series moves back to its group once a new episode is dated. |
+| **Ignored** | Titles you dismissed from the Feed and Discovery, which appear nowhere else. |
+| **Series you've watched** | Series in your library that you've finished at least one episode of, that aren't on your list and that TMDB doesn't mark Ended or Canceled. |
+
+**Between seasons**, **Ignored** and **Series you've watched** are folded shut when you open the page; press a heading to see its rows (a search opens them on its own while it matches). Ignored rows and Series you've watched are not counted in the page's total. Titles your library already has are on the list too, marked **In library**. The page is there whether or not Discovery is switched on.
 
 One row per title: poster, name and year, the quiet markers for its state (**In library**, **Planning**, **Downloading**, **Needs review**), the note a friend's listing came with, a glyph for each thing a friend did with it, and what Media Centaur knows about its releases:
 
@@ -39,7 +50,7 @@ Within a group, rows with episodes out come first, then what is out now, then th
 
 **Caught up** on a row means you have seen every episode that has aired: the row stops counting them, nothing is searched for them, and the show is off the Out Now shelf until a new episode airs. To set the point to an earlier episode, open the title — see [Where you are in a series](#where-you-are-in-a-series).
 
-The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
+The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A row under **Series you've watched** reads **Not listed** and offers **On your list**, **Tracking** and **Auto-grab**; picking one adds the series to your list, caught up to the latest aired episode if you follow it. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
 
 With nothing on the list the page says so and points at Discovery (or at the library while Discovery is off).
 
