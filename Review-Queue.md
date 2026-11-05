@@ -27,7 +27,7 @@ The queue is one list of files, sorted by the title each file was read as, then 
 - The title and year the file was read as, and its season and episode.
 - The file name (hover for the full path).
 - TMDB's best guess, when it has one.
-- Why it waits: **No TMDB results**, **Unsure** with the confidence score, **Tied match**, or **Not added**.
+- Why it waits: **No TMDB results**, **Unsure** with the confidence score, **Tied match**, **Grab wanted** with the title a download asked for, or **Not added**.
 
 Above the list, **Waiting**, **Importing** and **Dismissed** switch what the list shows, and the filter narrows it to files whose title or file name contains what you type.
 
@@ -65,7 +65,7 @@ A file that matched automatically but couldn't be added lands in the queue the s
 
 ## When new files are added
 
-If you add a new file to a watched directory and the parser matches it well, or you have matched its name before, it skips the queue entirely and goes straight to the library. A file Media Centaur downloaded itself also skips the queue when TMDB can't place it by its release name: it already knows which title it asked for. If the parser is unsure, it lands in the queue.
+If you add a new file to a watched directory and the parser matches it well, or you have matched its name before, it skips the queue entirely and goes straight to the library. A file Media Centaur downloaded itself also skips the queue when TMDB can't place it by its release name: it already knows which title it asked for. If the parser is unsure, it lands in the queue. So does a file Media Centaur downloaded whose name confidently matches a different title from the one it asked for: the row reads **Grab wanted** and the title the download was for, so you can pick between them.
 
 Files already waiting are looked at again whenever Media Centaur starts and when you press **Rescan unlinked files** in Settings, so a file that an update now recognises leaves the queue on its own.
 
