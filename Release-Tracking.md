@@ -70,6 +70,7 @@ An episode that has aired but isn't on your indexers yet stays wanted — releas
 
 - **The switches** set a single title without leaving the page (the Auto-grab row says nothing will download while Prowlarr isn't configured, since there is nothing to grab).
 - **Cancelling** a tracking-born download (in Downloads' In flight section) tells release tracking to stop wanting those episodes — they won't be re-grabbed on the next pass. (You can still get them later via a manual search.)
+- **Turning Auto-grab on** plans the title's missing aired episodes about 20 seconds later. If you switch it back off before then, nothing is searched for.
 - **Turning Auto-grab off, or removing the title from your list,** stops still-searching downloads for it on the next sweep; anything actively downloading is left for you to cancel in In flight.
 
 If Prowlarr is not configured (or its connection test hasn't passed), tracking is informational only — no plans, no grabs, nothing lost: wants accumulate and the first healthy pass plans the backlog.
