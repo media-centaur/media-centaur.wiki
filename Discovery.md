@@ -17,7 +17,7 @@ Top to bottom:
 5. **Reviewed by Friends** — titles your friends reviewed, newest first, each with the review's glyph (see [Social](Social)). Absent while the Social feature is off.
 6. **Watchlist** — the rest of your list by release stage: **In Theaters** (the opening date on the tile) and **Coming Up** (the release month; for a tracked series, the season and the next episode's air date). A listed title that is also tracked appears on Home's Coming Up marquee too, which answers *when*; this row answers *what*.
 
-Each poster opens the title. Hover a poster for its toolbar — the bookmark, **Download** and **Ignore** — the same three verbs as a Feed row's. A marker at the poster's foot states the library or acquisition state (**In library**, **Downloading**, **Needs review**) or the tracking rung, and a small pill carries your friends' glyphs.
+Each poster opens the title. Hover a poster for its toolbar — the bookmark, **Download** and **Ignore** — the same three verbs as a Feed row's. A marker at the poster's foot states the library or acquisition state (**In library**, **Downloading**, **Needs review**) or the tracking rung (a series you follow reads **Tracking** or **Auto-grab** even when your library has it), and a small pill carries your friends' glyphs.
 
 A shelf hides itself when it has nothing to show. When nothing at all can be shown the page says why: no TMDB key, TMDB unreachable, or the first refresh of New Releases still on its way.
 
