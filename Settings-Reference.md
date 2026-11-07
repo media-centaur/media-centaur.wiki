@@ -70,9 +70,9 @@ Who watches on this install. One card per profile:
 - **Picture** — **Add picture** (or **Change picture**) opens the picture field: choose a JPEG, PNG or WebP, drag the square to choose what shows, **Save picture**. **Remove** clears it on the next save.
 - **Name** — up to 50 characters; saves when you leave the field or press Enter.
 - **Colour** — the circle's colour, from the swatches or the ring.
-- **Remove profile** — press, then press again to confirm. The profile's progress, history and remembered tracks go with it; the library and the watchlist stay. The last profile can't be removed.
+- **Remove profile** — press, then press again to confirm. The profile's progress, history and remembered settings go with it; the library and the watchlist stay. The last profile can't be removed.
 
-**Add profile** adds another person, up to eight. With more than one profile each browser asks **Who's watching?** the first time it opens the app and remembers the answer, and the active profile's name heads the sidebar's **System** group; press it to switch. Each profile keeps its own progress, resume points, Continue Watching, history and remembered tracks; everything else is shared. See [Profiles](Profiles).
+**Add profile** adds another person, up to eight. With more than one profile each browser asks **Who's watching?** the first time it opens the app and remembers the answer, and the active profile's name heads the sidebar's **System** group; press it to switch. Each profile keeps its own progress, resume points, Continue Watching, history and remembered settings; everything else is shared. See [Profiles](Profiles).
 
 ### Controls
 

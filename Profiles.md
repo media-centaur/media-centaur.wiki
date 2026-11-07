@@ -28,7 +28,7 @@ With the keyboard or gamepad, the arrows move between the circles and Enter or A
 
 ## Switching
 
-With more than one profile the sidebar's **System** group starts with the active profile's name, behind a person icon in the profile's colour. Press it and **Who's watching?** opens as a page, with the sidebar still there: pick someone else, or go anywhere else in the sidebar to stay who you are. The entry wears the profile's colour throughout: the icon, the wash while the page is open, and the ring when the keyboard or a controller is on it. Moving onto it with the keyboard or a controller opens the page like any other entry; you stay who you are until you pick a profile. Everything that opens after a pick is the new profile's: Continue Watching, the point **Play** resumes from, the History page, remembered tracks.
+With more than one profile the sidebar's **System** group starts with the active profile's name, behind a person icon in the profile's colour. Press it and **Who's watching?** opens as a page, with the sidebar still there: pick someone else, or go anywhere else in the sidebar to stay who you are. The entry wears the profile's colour throughout: the icon, the wash while the page is open, and the ring when the keyboard or a controller is on it. Moving onto it with the keyboard or a controller opens the page like any other entry; you stay who you are until you pick a profile. Everything that opens after a pick is the new profile's: Continue Watching, the point **Play** resumes from, the History page, remembered settings.
 
 A switch does not touch what is already playing. A film started by one profile keeps recording under that profile until mpv closes, whoever is active in the browser by then.
 
@@ -36,7 +36,7 @@ A switch does not touch what is already playing. A film started by one profile k
 
 Add, rename, picture, colour and remove are under [Settings → Profiles](Settings-Reference#profiles).
 
-Removing a profile removes its watching with it: progress, history and remembered tracks. The library, your files and the watchlist are untouched. The last profile can't be removed. A browser that was using the removed profile goes back to **Who's watching?**.
+Removing a profile removes its watching with it: progress, history and remembered settings. The library, your files and the watchlist are untouched. The last profile can't be removed. A browser that was using the removed profile goes back to **Who's watching?**.
 
 ## What's per profile and what's shared
 
