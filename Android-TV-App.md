@@ -53,7 +53,7 @@ Starting a title turns the phone to landscape for the length of the viewing; it 
 | **←** at the top left | Leaves the viewing (the same as the phone's own Back) |
 | The button in the middle | Pauses or plays |
 | **10** on either side of it | Ten seconds back or forward |
-| The progress bar | Jumps to that point |
+| The progress bar | A tap jumps to that point; press and drag to scrub, with the time over the thumb, and the film seeks when you let go |
 | **Audio, subtitles & picture** (while paused) | Opens the player's menu |
 | Outside the menu | Closes it |
 
