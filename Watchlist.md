@@ -70,7 +70,7 @@ Every poster opens the title. The shelves show the state; every verb lives in th
 
 ## Tracking
 
-Once a title is on your list, its view shows two switches below the details.
+Once a title you don't have is on your list, its view shows two switches below the details. A title in your library shows none on its page — that page is for watching it; its tracking is set from its row on this page (the control at the row's right), and a series you own is listed under **Series you've watched** before it is on your list.
 
 | Switch | What it does |
 |---|---|
@@ -78,7 +78,7 @@ Once a title is on your list, its view shows two switches below the details.
 | **Auto-grab** | When a release drops, Media Centaur plans it. Whether the plan downloads without asking or waits for your approval on Downloads is your Download button default under **Settings → Acquisition** — the same choice a manual download uses. Turning Auto-grab on keeps Track release dates on |
 
 - **Nothing sets this but you.** Adding a series to your library does not start tracking it, and neither does downloading one — not from this view, not from the episode picker, not from a plan's missing episodes. Only these switches do, and they appear once the title is on your list.
-- **A movie already in your library is complete** and shows no switches.
+- **A movie already in your library is complete:** nothing left to track.
 - **Deleting a series from your library does not change its switches.** Losing the files says nothing about whether you still want new episodes. Remove it from your list when you are done with it.
 
 ### Where you are in a series
@@ -94,7 +94,7 @@ Where the point starts when you track a series (**Track release dates**, **Auto-
 
 The point is set once, when tracking starts; turning Auto-grab on for a series you already track keeps it.
 
-The point is shown on the title's page, under the two switches, as **Caught up through** with a season and an episode. Change either to move it: back to an earlier episode if you have not seen the later ones (they become out again, and Auto-grab wants them), or press **Caught up** to jump to the latest aired episode. The row on this page carries the same **Caught up** button while episodes are out. For a series in your library the point and your files work together: an episode counts as had when either says so.
+For a series you don't have, the point is shown on the title's page, under the two switches, as **Caught up through** with a season and an episode. Change either to move it: back to an earlier episode if you have not seen the later ones (they become out again, and Auto-grab wants them), or press **Caught up** to jump to the latest aired episode. The row on this page carries the same **Caught up** button while episodes are out. For a series in your library the row is the control — its page shows no tracking card — and the point and your files work together: an episode counts as had when either says so.
 
 With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to act on; the switch still records what you want, and the first healthy pass plans the backlog.
 

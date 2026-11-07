@@ -70,7 +70,7 @@ Both pages are always in the sidebar. Discovery needs a TMDB key; Downloads' fea
 
 ## Why isn't my tracked show on Out Now when episodes have aired?
 
-Because you are caught up to them, as far as Media Centaur knows. Turning tracking on for a series starts your caught-up point at the last episode you finished in Media Centaur, or, if you have watched none of it here, at the latest episode TMDB had aired; episodes up to the point are treated as seen — not counted as out, not searched for by Auto-grab. A show is on Out Now when an episode after the point has aired and your library does not have it. If you have not seen the earlier episodes, open the title and move **Caught up through** back to the last one you did see, or use the **Download** button for them. See [Where you are in a series](Watchlist#where-you-are-in-a-series).
+Because you are caught up to them, as far as Media Centaur knows. Turning tracking on for a series starts your caught-up point at the last episode you finished in Media Centaur, or, if you have watched none of it here, at the latest episode TMDB had aired; episodes up to the point are treated as seen — not counted as out, not searched for by Auto-grab. A show is on Out Now when an episode after the point has aired and your library does not have it. If you have not seen the earlier episodes: for a series you don't have, open the title and move **Caught up through** back to the last one you did see, or use the **Download** button for them; for a series in your library, the episodes you lack are gaps in its season list — click one, or **Download more of this show**. See [Where you are in a series](Watchlist#where-you-are-in-a-series).
 
 ## Can I link straight to a title?
 
