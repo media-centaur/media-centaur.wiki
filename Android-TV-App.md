@@ -44,16 +44,20 @@ The TV then shows the profile picker, and the install's pages after it. A paired
 
 The same APK installs on an Android phone (Android 8.0 or newer) on the same network, from version 0.2.0. Download the APK on the phone from the [latest release](https://github.com/media-centaur/media-centaur-android/releases/latest), open it and choose **Install**; the first time, the phone asks to allow your browser to install unknown apps. Then pair it as in [First run](#first-run). Each paired phone or TV is its own player under **Settings → Players**.
 
-On a phone the app runs full screen, in landscape, with the status and navigation bars hidden (swipe from an edge to show them for a moment), and the screen stays on while the app is open. During playback:
+On a phone the app runs full screen with the status and navigation bars hidden (swipe from an edge to show them for a moment), and the screen stays on while the app is open. You browse holding the phone upright: the pages lay out for its width, and the main navigation is a bar along the bottom — **Home**, **Library**, **Discovery**, **Social** and, with more than one profile, the profile switcher. The watchlist is reached through *See all* on Discovery's Watchlist shelf and Home's Coming Up. Review, Downloads, Apps, Status and Settings are not on the phone; use them on the computer or the TV. Every button and row is sized for a finger.
+
+Starting a title turns the phone to landscape for the length of the viewing; it turns back when the viewing ends. A tap on the picture shows the controls:
 
 | Touch | Does |
 |---|---|
-| Tap the picture | Shows or hides the controls |
-| Tap the progress bar | Jumps to that point |
-| Tap the button in the middle | Pauses or plays |
-| Tap outside the player's menu | Closes the menu |
+| **←** at the top left | Leaves the viewing (the same as the phone's own Back) |
+| The button in the middle | Pauses or plays |
+| **10** on either side of it | Ten seconds back or forward |
+| The progress bar | Jumps to that point |
+| **Audio, subtitles & picture** (while paused) | Opens the player's menu |
+| Outside the menu | Closes it |
 
-A TV shows none of these touch controls.
+A TV shows none of these touch controls; a tablet browses as you hold it.
 
 ## Updates
 
