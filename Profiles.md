@@ -18,7 +18,7 @@ A new install, and one upgraded from a version before profiles, has one profile,
 
 ## Who's watching?
 
-With two or more profiles the app opens on **Who's watching?**: one circle per profile, showing its picture or the first letter of its name. Pick one and the page you were headed for opens as that person. The choice lasts until the browser closes; the next time the browser opens, the app asks again. It never asks mid-session.
+With two or more profiles the app opens on **Who's watching?**: one circle per profile, showing its picture or the first letter of its name. Pick one and the page you were headed for opens as that person. That browser remembers the choice, through restarts of the browser and the computer, until someone picks another profile from the sidebar. A browser opening Media Centaur for the first time asks, and so does one that hasn't opened it for over a year.
 
 To add a person here, press **Add profile**, the dashed circle at the end of the row, type a name and press **Add** (or Enter); **Cancel** or Escape closes it. Up to eight profiles. A new profile starts on a colour of its own, the first of the eight that nobody has, so the circles differ from the start; change it under [Settings → Profiles](Settings-Reference#profiles).
 
