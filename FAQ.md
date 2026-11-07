@@ -14,7 +14,7 @@ If you want to watch your library from a hotel room, use Jellyfin or Plex. If yo
 
 ## Why no streaming?
 
-**Not a goal.** No web player for remote clients, no Chromecast / AirPlay / DLNA, no mobile app. Media Centaur plays locally on the machine it runs on. If you want a streaming server, Jellyfin and Plex exist and do it well.
+**Not a goal.** No web player for remote clients, no Chromecast / AirPlay / DLNA, no access from outside your home network. Media Centaur plays on the machine it runs on, or on an [Android TV or phone](Android-TV-App) paired with it on the same network, which plays the original file as it is. If you want a streaming server, Jellyfin and Plex exist and do it well.
 
 ## Why no transcoding?
 

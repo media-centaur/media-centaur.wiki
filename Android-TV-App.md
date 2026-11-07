@@ -40,6 +40,21 @@ The app appears on the TV's home screen as **Media Centaur**.
 
 The TV then shows the profile picker, and the install's pages after it. A paired TV stays paired until it is removed under Settings → Players; removing it sends the TV back to the pairing page. Switching the **Remote players** feature off does the same for every TV at once: the pairing page then says the feature is off, and the TVs are admitted again when it is switched back on.
 
+## On a phone
+
+The same APK installs on an Android phone (Android 8.0 or newer) on the same network, from version 0.2.0. Download the APK on the phone from the [latest release](https://github.com/media-centaur/media-centaur-android/releases/latest), open it and choose **Install**; the first time, the phone asks to allow your browser to install unknown apps. Then pair it as in [First run](#first-run). Each paired phone or TV is its own player under **Settings → Players**.
+
+On a phone the app runs full screen, in landscape, with the status and navigation bars hidden (swipe from an edge to show them for a moment), and the screen stays on while the app is open. During playback:
+
+| Touch | Does |
+|---|---|
+| Tap the picture | Shows or hides the controls |
+| Tap the progress bar | Jumps to that point |
+| Tap the button in the middle | Pauses or plays |
+| Tap outside the player's menu | Closes the menu |
+
+A TV shows none of these touch controls.
+
 ## Updates
 
 The app does not update itself. Install the new release's APK the same way; it replaces the installed app and keeps the pairing. The install's own updates (Settings → **Update now**) do not touch the TV.
