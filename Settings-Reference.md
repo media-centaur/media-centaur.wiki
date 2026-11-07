@@ -87,7 +87,12 @@ Before a device can reach the install at all, set `bind = "0.0.0.0"` in the [con
 - **Pair a player** — **Start pairing** shows a six-digit code and the addresses a device can reach this computer at (`http://<address>:<port>`). On an Android TV, install the [TV app](Android-TV-App) first; it asks for the address and then shows the pairing page. There, enter a name for the device and the code, and press **Pair**. The code works for five minutes and closes after five wrong attempts; **Cancel** closes it at once. A paired device's card appears as soon as it pairs.
 - **Remove player** — press, then press again to confirm. The device is cut off on its next request and has to pair again.
 
-One card per paired player shows its name and when it paired.
+One card per paired player:
+
+- **Name** — rename the device in place; it saves on Enter or when you leave the field. Status → Playback shows the new name too.
+- **What it is** — the device's model, Android version and TV app version, as the app reports them when it connects (from TV app 0.3.0), and the browser engine that shows its pages. A device paired from a plain browser rather than the app shows that browser and its platform instead, such as *Chrome 131 on Android 10*.
+- **Connection** — *Connected from* the device's network address while its app holds a connection to this computer, otherwise *Last seen* how long ago and from which address.
+- **Paired** — how long ago it paired.
 
 ### Library
 
