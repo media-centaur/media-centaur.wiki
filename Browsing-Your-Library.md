@@ -52,7 +52,7 @@ If you'd rather not see episode titles, descriptions, or thumbnails for unwatche
 
 ## Sidebar grouping
 
-The sidebar groups Watch surfaces (Home, Library, [Discovery](Discovery), [Downloads](Searching-and-Downloading), Social, Apps) at the top and System surfaces (your profile, Status, Review, Settings) at the bottom of the rail in a dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
+The sidebar groups Watch surfaces (Home, Library, [Discovery](Discovery), Watchlist, [Review](Review-Queue) while files wait on you, [Downloads](Searching-and-Downloading), Social, Apps) at the top and System surfaces (your profile, Status, Settings) at the bottom of the rail in a dimmer style. ([Watch History](Watch-History) has no sidebar entry — reach it from the Status page's Playback drill-in.) The split keeps the cinematic surfaces visually separate from the operator surfaces.
 
 The sidebar is an icon-only rail. Pointing at an icon — or highlighting it with the keyboard or a controller — shows its name in a small label next to it. The person icon in the System group is the profile switcher; its label names the active profile. The entry for the page you are on is washed in its colour, and a small blue count on an entry means items are waiting for you there.
 
