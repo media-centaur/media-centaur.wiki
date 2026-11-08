@@ -38,9 +38,9 @@ One row per title: poster, name and year, the quiet markers for its state (**In 
 
 | The row says | When |
 |---|---|
-| **3 episodes out · Latest Mar 27** | A tracked series has aired episodes after the point you are caught up to, and your library does not have them. **Caught up** beside it says you have seen them |
-| **Caught up through S01E28 · Next episode · Nov 11** | Nothing outstanding; where you stand in the series, and the next episode TMDB has dated |
-| **Caught up through S01E28 · Between seasons** / **Ended** / **Nothing scheduled** | Nothing outstanding and nothing dated; TMDB's word for the series |
+| **3 episodes out · Latest Mar 27** | A tracked series has aired episodes after the point you are caught up to, and your library does not have them. **Caught up** beside it says you have seen them; the line itself opens the [caught-up panel](#where-you-are-in-a-series) |
+| **Caught up through S01E28 · Next episode · Nov 11** | Nothing outstanding; where you stand in the series, and the next episode TMDB has dated. The line opens the caught-up panel |
+| **Caught up through S01E28 · Between seasons** / **Ended** / **Nothing scheduled** | Nothing outstanding and nothing dated; TMDB's word for the series. The line opens the caught-up panel |
 | **Out now · Oct 16** | A movie with a digital or disc release behind it, or a listed series that has aired |
 | **In theaters · Oct 16** | A movie in cinemas |
 | **Coming up · Dec** | A release still ahead |
@@ -48,7 +48,7 @@ One row per title: poster, name and year, the quiet markers for its state (**In 
 
 Within a group, rows with episodes out come first, then what is out now, then the nearest date ahead, then the rest by name. **All**, **Movies** and **Series** narrow the list by type; the box beside them searches it by name (`Backspace` / Y clears it).
 
-**Caught up** on a row means you have seen every episode that has aired: the row stops counting them, nothing is searched for them, and the show is off the Out Now shelf until a new episode airs. To set the point to an earlier episode, open the title — see [Where you are in a series](#where-you-are-in-a-series).
+**Caught up** on a row means you have seen every episode that has aired: the row stops counting them, nothing is searched for them, and the show is off the Out Now shelf until a new episode airs. To set the point to an earlier episode, or to none, press the row's state line — see [Where you are in a series](#where-you-are-in-a-series).
 
 The control at the row's right is what you asked for. Press it and pick **On your list**, **Tracking** or **Auto-grab** to change it, **Ignore** to dismiss the title, or **Remove** to take it off the list — the same change the switches on the title's page make, without opening the title. An Ignored row offers **On your list** and **Stop ignoring**. A row under **Series you've watched** reads **Not listed** and offers **On your list**, **Tracking** and **Auto-grab**; picking one adds the series to your list, caught up to the last episode you finished if you track it. A title your library has is never offered Ignore. Click anywhere else on the row to open the title.
 
@@ -94,7 +94,14 @@ Where the point starts when you track a series (**Track release dates**, **Auto-
 
 The point is set once, when tracking starts; turning Auto-grab on for a series you already track keeps it.
 
-For a series you don't have, the point is shown on the title's page, under the two switches, as **Caught up through** with a season and an episode. Change either to move it: back to an earlier episode if you have not seen the later ones (they become out again, and Auto-grab wants them), or press **Caught up** to jump to the latest aired episode. The row on this page carries the same **Caught up** button while episodes are out. For a series in your library the row is the control — its page shows no tracking card — and the point and your files work together: an episode counts as had when either says so.
+The row on this page is where the point moves. While episodes are out, **Caught up** beside the count jumps the point to the latest aired episode in one press. For any other move, press the state line — **Caught up through S02E05**, or the count — and the **caught-up panel** opens under it:
+
+- a season select, every season newest first with its year and length, so a show of forty seasons is no harder than one of two;
+- the chosen season's episodes as chips, each with its air date: blue ones you have seen or have, the solid one is the point, amber ones are out and not had, grey ones have not aired yet and cannot be chosen. A season Media Centaur has not read yet is fetched from TMDB when you choose it;
+- **Latest aired** and **Nothing yet**, for the two ends without hunting for a chip;
+- **Cancel** and **Set point**. A chip only selects — the chips recolour to show what the move will mean — and nothing changes until you press **Set point**. Moving the point back makes the episodes after it out again, and Auto-grab wants them; **Nothing yet** makes every aired episode out.
+
+With the keyboard or a remote, step right along the row to the line, press it, move through the panel, and go back to close it. For a series you don't have, the title's page also shows the point under the two switches, with a season and an episode select. For a series in your library the row is the only control — its page shows no tracking card — and the point and your files work together: an episode counts as had when either says so.
 
 With no [Prowlarr](Prowlarr-Integration) configured, Auto-grab has nothing to act on; the switch still records what you want, and the first healthy pass plans the backlog.
 
