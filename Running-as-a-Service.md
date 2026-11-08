@@ -115,8 +115,14 @@ Basic Caddy example:
 
 ```
 mediacentaur.lan {
-  reverse_proxy 127.0.0.1:2160
+  reverse_proxy 127.0.0.1:2160 {
+    header_up Host localhost
+  }
 }
 ```
+
+The proxy must send a local name as `Host`: `localhost`, `127.0.0.1`, or this computer's hostname. Anything else is refused with a 403, so a web page can't reach the app by pointing its own domain at this computer. nginx's `proxy_pass` already sends the upstream's address unless you set `proxy_set_header Host`.
+
+Everyone the proxy serves is treated as this computer, with no pairing, so the access control below is the only one they meet.
 
 There is **no built-in authentication**. If exposing beyond localhost, layer HTTP basic auth or a network-level control (VPN, LAN-only firewall rule) on top of the reverse proxy.
