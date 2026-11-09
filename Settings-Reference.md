@@ -60,8 +60,19 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
 | **Discovery** | on | New digital releases, your friends' reviews and your watchlist on one page, with title search — the [Discovery](Discovery) page. Off, the page and its sidebar entry are gone, and the daily New Releases refresh does not run; your watchlist is still kept and the bookmark on every title's page still works. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
+| **Local API** | off | A JSON API for scripts and agents on your network: search, download and follow progress. See [Local API](Local-API). Off, every `/api` path answers 404. |
 
 A row marked **In development** is a feature that is still being built; it is off by default and switching it on is how you try it.
+
+### Local API
+
+Appears while the **Local API** feature is on. See [Local API](Local-API) for how to use it.
+
+| Control | Effect |
+|---|---|
+| **Generate key** | Creates the key callers send as `Authorization: Bearer <key>`. It is shown once. |
+| **Replace key** | Press twice. Creates a new key; the old one stops working. |
+| **Address** | The addresses this install answers on, and the path of the API's OpenAPI document. |
 
 ### Profiles
 

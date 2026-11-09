@@ -49,6 +49,7 @@
 ### Reference
 
 - [Settings Reference](Settings-Reference)
+- [Local API](Local-API)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
