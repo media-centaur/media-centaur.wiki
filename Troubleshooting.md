@@ -46,6 +46,7 @@ Common causes:
 - **`Port already in use`** — another service is on the configured port (default 2160). Stop it, or change `port` in `~/.config/media-centaur/media-centaur.toml` and restart.
 - **`No such file or directory: ~/.config/media-centaur/media-centaur.toml`** — config wasn't seeded. Copy the default: `cp ~/.local/lib/media-centaur/current/share/defaults/media-centaur.toml ~/.config/media-centaur/media-centaur.toml`.
 - **`environment variable SECRET_KEY_BASE is missing`** — the app reads it from `~/.config/media-centaur/secrets.env`. If that file is gone, run the installer again, which creates it. Versions before 1.60.1 also show this error when started by hand with `bin/media_centaur start`, because only the service loaded the file.
+- **`could not lookup Ecto repo MediaCentaur.Repo because it was not started`** — v2.16.0 read a setting before its database was open and exited at every start. Re-run the installer (above); v2.16.1 fixes it.
 
 ## New files aren't being detected
 
