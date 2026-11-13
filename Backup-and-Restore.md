@@ -34,6 +34,21 @@ rsync -a --delete \
 
 (Adjust paths to match your setup.)
 
+## Snapshots taken before an update
+
+Before an update changes the database, Media Centaur copies it to a `snapshots/` directory beside the database file (by default `~/.local/share/media-centaur/snapshots/`). A snapshot is named for when it was taken and the version that was about to be installed, for example `media-centaur-20261113T101500Z-before-2.17.0.db`. An update that changes nothing in the database takes no snapshot. The newest 3 are kept.
+
+A snapshot is a complete database. To go back to one:
+
+1. Stop the service: `systemctl --user stop media-centaur.service`.
+2. Replace `media-centaur.db` with the snapshot, and delete `media-centaur.db-wal` and `media-centaur.db-shm` if they exist.
+3. Reinstall the version named after `before-` or an earlier one, since a newer version expects the changed database. See [Troubleshooting](Troubleshooting#reset-by-re-running-the-installer).
+4. Start the service.
+
+If a snapshot cannot be written, for example because the disk is full, the update stops before it changes anything and the installed version keeps running.
+
+Snapshots are not a backup: they sit on the same disk as the database and only exist after updates. They contain everything the database does, including your API keys, and are readable by your user only.
+
 ## Restoring
 
 On the new machine:
