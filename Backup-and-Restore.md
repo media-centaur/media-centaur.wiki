@@ -42,7 +42,9 @@ A snapshot is a complete database. To go back to one:
 
 1. Stop the service: `systemctl --user stop media-centaur.service`.
 2. Replace `media-centaur.db` with the snapshot, and delete `media-centaur.db-wal` and `media-centaur.db-shm` if they exist.
-3. Reinstall the version named after `before-` or an earlier one, since a newer version expects the changed database. See [Troubleshooting](Troubleshooting#reset-by-re-running-the-installer).
+3. Then either:
+   - stay on the installed version: re-run the installer with `--update --force` ([Troubleshooting](Troubleshooting#reset-by-re-running-the-installer)), which applies the update's database changes to the restored copy; or
+   - go back to the previous version: point `~/.local/lib/media-centaur/current` at the previous release's directory under `releases/`. The snapshot is the database that version last ran with.
 4. Start the service.
 
 If a snapshot cannot be written, for example because the disk is full, the update stops before it changes anything and the installed version keeps running.
