@@ -118,6 +118,26 @@ By design. Continue Watching is the list of "things you're in the middle of," no
 
 The Library page works the other way: it only shows titles whose files are currently present, because Library is a catalogue of what's playable.
 
+## Why is Play offering an episode I have already seen?
+
+Play continues from the last episode you played to its end. If you replayed an earlier episode in full, or you are rewatching the series, the next episode after that one is offered, watched or not. Play the episode you want from the episode list; Play continues from there once you finish it.
+
+## I finished a series and started it again. Why does it say I'm partway through?
+
+Starting a finished series again counts from its first episode. Once you finish an episode again, Play offers the one after it, the progress bars show how far you are this time, and the series is on Continue Watching until you finish its last episode. The watched marks from the first time stay.
+
+## Why didn't Play go back to the episode I skipped?
+
+Play only moves forward from the last episode you finished. A skipped episode stays unmarked in the episode list, and you can play it from there; the series is finished when you finish its last episode.
+
+## I started something and stopped straight away. Why is there no resume point?
+
+A position under 60 seconds does not count. Play still starts from the beginning, no progress bar is drawn, and the title is not added to Continue Watching.
+
+## Why does a watched episode show as in progress?
+
+You are at least a minute into playing it again. The watched mark is kept. Finish the episode, or press **Mark watched** on it to drop the replay position.
+
 ## Who can see my activity?
 
 Anyone who can read the relays you publish to. A review — and, if you turn those on, a watched or listing message — is a signed message pushed to the relays configured under **Settings → Social**; whoever can read a relay can read what you put on it. On a relay with a pubkey allowlist that is your group and nobody else. On a public relay it is everyone. Nothing leaves your machine until you add a relay, and nothing is sent to any server we operate — there isn't one. What any [profile](Profiles) on the install finishes goes out under the install's one identity; friends see one person. See [Social](Social).

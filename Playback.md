@@ -14,12 +14,43 @@ Media Centaur figures out *what* to play for you:
 
 | You press Play on | What plays |
 |---|---|
-| A movie | The movie itself, resuming where you left off |
-| A completed movie | The movie, restarting from 0 |
-| A TV series | The next episode you haven't finished |
-| A TV series where every episode is watched | Episode 1, Season 1 (restart) |
-| An individual episode | That episode, resuming where you left off |
-| A movie series | The next unwatched entry, or the first one if all are watched |
+| A movie | The movie from the start, or from where you stopped if you were at least a minute in |
+| A TV series you haven't started | The first episode |
+| A TV series you're partway through | The episode after the last one you finished, or the episode you stopped partway through if you stopped it more recently |
+| A TV series whose last episode you finished | The first episode; the button reads **Watch again** |
+| An individual episode | That episode, from where you stopped if you were at least a minute in |
+| A movie collection | Chosen the same way as a series' episode, over the collection's films in release order |
+
+## What Play continues from
+
+For a TV series or a movie collection, Media Centaur records the last episode or film you played to its end, for each [profile](Profiles). **Play** continues from the one after it.
+
+| Situation | What happens |
+|---|---|
+| Rewatching | Start a series again and finish an episode, and Play offers the next one, even though every episode is already marked watched. The series is back on Continue Watching until you finish its last episode. |
+| Replaying an earlier episode | Play an earlier episode to its end and Play continues from there. To return to where you were, play the episode you want from the episode list; Play follows it. |
+| Skipping an episode | Play does not go back for it. The series is finished when you finish its last episode; the skipped episode stays unmarked in the list. |
+| Stopping partway | An episode you stopped at least a minute into is offered first, at that point, when you stopped it after the last episode you finished. An older one starts at that point when Play reaches it. |
+| Stopping within the first minute | Nothing changes: not what Play offers, not the progress bars, not Continue Watching. |
+| Marking watched or unwatched by hand | The place Play continues from does not move. In a series where you have played no episode to its end, Play starts at the first episode not marked watched. |
+| Deleting episodes you finished | The place is kept. |
+
+The button says what it will do:
+
+| The button reads | When |
+|---|---|
+| **Play** | You haven't started the title |
+| **Play S2E4** (**Play Episode 4** in season 1) | The next episode starts from its beginning |
+| **Resume S2E4** | The next episode continues from where you stopped |
+| **Watch again** | You finished the last episode, or the movie |
+
+In a collection the button names the film.
+
+### Progress bars
+
+The bar on a Library card, on a Continue Watching card and along the artwork on a title's page show the same measure: how far you are through the episodes in your library, counting the part of the next episode you have watched. On a rewatch, with episode 1 of 3 finished, it reads 33% whatever is marked watched. Only episodes in your library are counted, so if you delete episodes as you finish them the bar stays near the start.
+
+A season's header on the series page counts watched marks instead, so on a rewatch a season can read fully watched while the bar shows how far you are this time.
 
 ## Language & subtitle preferences
 
@@ -37,11 +68,13 @@ Remembered settings show up in the show or movie's detail view: open **Manage** 
 
 Progress belongs to the [profile](Profiles) that pressed **Play**: resume points, completion and the Continue Watching row are that profile's, and another profile starts the same title from its own position. It is saved as you watch:
 
-- Every 60 seconds during continuous playback.
+- Every 10 seconds during continuous playback.
 - On pause, stop, or end-of-file.
 - Not during seeks — jumps larger than 3 seconds reset the "actively watching" timer.
 
-An item is marked **complete** when you reach its closing credits. If the file has a chapter marking them, that chapter is used. Otherwise the credits are assumed to take the last 10% of the file, but no more than 8 minutes for a movie or 3 minutes for an episode, so a long film is not marked finished before its last scene. Completion is monotonic — once complete, it stays complete (future partial re-watches don't regress the state).
+An item is marked **complete** when you reach its closing credits. If the file has a chapter marking them, that chapter is used. Otherwise the credits are assumed to take the last 10% of the file, but no more than 8 minutes for a movie or 3 minutes for an episode, so a long film is not marked finished before its last scene. Finishing marks the item watched, and the mark stays until you mark it unwatched; playing the item again does not clear it. Each finish adds an entry to [Watch History](Watch-History), so an item finished twice is listed twice.
+
+A watched item you are playing again shows as in progress, and its control reads **Mark watched**: press it to drop the replay position and keep the mark.
 
 ## Next episode
 
@@ -49,7 +82,7 @@ When a TV episode ends, the next one starts in the same player window — no rel
 
 In the last 20 seconds of an episode the button becomes a countdown — **"Next episode in Ns"** — whether or not the file has chapters, so auto-play never starts unannounced. Press **Enter** to play the next episode right away, or simply exit the player as usual if you're done watching. Pausing pauses the countdown.
 
-The chain stops on its own at the end of a season or series, and when the next episode isn't downloaded — playback never jumps over a missing episode. Turn auto-advance off in **Settings → Preferences → Auto-play next episode**; finishing an episode then still marks the next one as the resume target, so **Play** on the series card picks up where the chain left off.
+The chain stops on its own at the end of a season or series, and when the next episode isn't downloaded — playback never jumps over a missing episode. Turn auto-advance off in **Settings → Preferences → Auto-play next episode**; finishing an episode still moves **Play** on the series card to the next one.
 
 ## Offline storage
 
@@ -113,7 +146,7 @@ While a file plays on the TV, the page stays over the video and is the player's 
 
 ## After mpv closes
 
-When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** always resumes at the next unfinished episode, so quitting mid-credits or mid-episode loses nothing.
+When mpv exits (end of the queue or manual quit), Media Centaur saves the final position and returns you to the browser. The series card's **Play** continues after the last episode you finished, or resumes the one you stopped in, so quitting mid-credits or mid-episode loses nothing.
 
 If you finished a movie (you reached its end credits) before closing mpv, the movie's page opens with a row above its buttons: **Review** to share what you thought with friends, **Delete this file** to clear it off disk (press twice to confirm), and **Done** to dismiss the row. For a movie in a collection, the collection opens on that movie, and Delete removes only that movie's files.
 

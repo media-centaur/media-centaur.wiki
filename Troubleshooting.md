@@ -145,9 +145,10 @@ If you still see the failure on a machine where a desktop session is clearly run
 
 ## Playback: progress isn't saving
 
-- Progress only saves during *continuous* watching. Jumps larger than 3 seconds reset the "actively watching" timer; you need 20 continuous seconds before saves begin.
+- Progress only saves during *continuous* watching. Jumps larger than 3 seconds reset the "actively watching" timer; you need 10 continuous seconds before saves begin.
 - Quitting with `q` skips the save (that's the point of `q` vs `Q`). Use `Q` or `Esc` to quit-and-save.
-- Completion happens at the closing credits (see [Playback](Playback)); once complete, it never regresses.
+- Completion happens at the closing credits (see [Playback](Playback)); the watched mark then stays until you mark the item unwatched.
+- Stopping within the first minute changes nothing you can see: Play, the progress bars and Continue Watching ignore a position under 60 seconds.
 
 ### A film that was playing during *Update now* is not tracked afterwards
 
