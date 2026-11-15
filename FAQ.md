@@ -134,9 +134,9 @@ Play only moves forward from the last episode you finished. A skipped episode st
 
 A position under 60 seconds does not count. Play still starts from the beginning, no progress bar is drawn, and the title is not added to Continue Watching.
 
-## Why does a watched episode show as in progress?
+## Why does a watched episode show time remaining?
 
-You are at least a minute into playing it again. The watched mark is kept. Finish the episode, or press **Mark watched** on it to drop the replay position.
+You are at least a minute into playing it again. The watched mark is kept and its check stays on the row, beside the time remaining. The replay position goes away when you finish the episode or finish a later one; to drop it by hand, press **Mark unwatched** and then **Mark watched**.
 
 ## Who can see my activity?
 

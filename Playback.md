@@ -74,7 +74,7 @@ Progress belongs to the [profile](Profiles) that pressed **Play**: resume points
 
 An item is marked **complete** when you reach its closing credits. If the file has a chapter marking them, that chapter is used. Otherwise the credits are assumed to take the last 10% of the file, but no more than 8 minutes for a movie or 3 minutes for an episode, so a long film is not marked finished before its last scene. Finishing marks the item watched, and the mark stays until you mark it unwatched; playing the item again does not clear it. Each finish adds an entry to [Watch History](Watch-History), so an item finished twice is listed twice.
 
-A watched item you are playing again shows as in progress, and its control reads **Mark watched**: press it to drop the replay position and keep the mark.
+A watched item you are playing again keeps its check and also shows the time remaining; its control reads **Mark unwatched**, as for any watched item.
 
 ## Next episode
 
