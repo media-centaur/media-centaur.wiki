@@ -1,6 +1,6 @@
 # Searching & Downloading
 
-Downloading happens on the **Downloads** page (`/downloads`, in the sidebar's Watch group). Finding a *title* happens one page up, on [Search](Search): you choose there, and Downloads is where what you chose is fetched. The page is always in the sidebar; its features — release search, plans, grabs, the history — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then the page says so and offers the way to Settings → Acquisition. `/incoming`, the page's old address, is gone as of v2.4.0 and does not redirect.
+Downloading happens on the **Downloads** page (`/downloads`, in the sidebar's Watch group). Finding a *title* happens one page up, on [Search](Search): you choose there, and Downloads is where what you chose is fetched. The page is in the sidebar while the **Search and download** feature is on (the default; [Settings → Feature Flags](Settings-Reference#feature-flags)); its features — release search, plans, grabs, the history — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then the page says so and offers the way to Settings → Acquisition. `/incoming`, the page's old address, is gone as of v2.4.0 and does not redirect.
 
 Three tabs hold everything:
 

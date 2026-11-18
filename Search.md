@@ -4,7 +4,9 @@
 
 [Downloads](Searching-and-Downloading) is the page after this one: once you choose a title here, Downloads is where it is fetched.
 
-Search is a feature you can switch off under **Settings → Feature Flags** (it is on by default). Off, the page and its entry are gone and nothing of it runs in the background; your watchlist is kept, and the bookmark on every title's page still adds to it.
+Search is part of the **Search and download** feature, which you can switch off under **Settings → Feature Flags** (it is on by default). Off, this page, the Downloads page and their entries are gone and nothing of them runs in the background; your watchlist is kept, and the bookmark on every title's page still adds to it.
+
+The New Releases shelf and the large title at the top of the page are the **New releases** feature, a second switch in the same place. Off, nothing is fetched each day and the page is its search field and your other shelves; with nothing else to show it says so and points to Feature Flags.
 
 ## What's on it
 
