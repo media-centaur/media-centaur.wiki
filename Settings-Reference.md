@@ -59,17 +59,17 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 | **Social** | on | Friends' reviews, watched titles and listings over Nostr relays, and the [Social](Social) page. Off, the Social section, the Social page, the **Review** control on movie and series pages, and the relay connections are all off. |
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
 | **Downloads** | on | Enables the user interface for downloading: the [Downloads](Searching-and-Downloading) page, the **Download** button on a title, and **Auto-grab** on the titles you follow. Requires Prowlarr in Settings. Off, the page and its sidebar entry are gone, no title offers Download (on its own page, on [Search](Search) or in the Social feed) and Auto-grab is not offered, the Acquisition section and the Auto-grab service row are hidden, and nothing asks Prowlarr or a download client. Downloads already queued are kept and resume when you switch it back on. [Search](Search) and your watchlist are not part of it and keep working. |
+| **Local Downloads API** | off | A JSON API for scripts and agents on your network: search, download and follow progress. See [Local API](Local-API). Off, every `/api` path answers 404. Listed while **Downloads** is on, and off whenever that is off. |
 | **New releases on Search** | on | Regularly fetches new film releases for the [Search](Search) page's New Releases shelf. Off, nothing is fetched, and the Search page is its search field and your other shelves. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
-| **Local API** | off | A JSON API for scripts and agents on your network: search, download and follow progress. See [Local API](Local-API). Off, every `/api` path answers 404. Listed while **Downloads** is on, and off whenever that is off. |
 
 A feature that is part of another is listed only while that one is on, and turning it on from its own page turns the other on too.
 
 A row marked **In development** is a feature that is still being built; it is off by default and switching it on is how you try it.
 
-### Local API
+### Local Downloads API
 
-Appears while the **Local API** feature is on. See [Local API](Local-API) for how to use it.
+Appears while the **Local Downloads API** feature is on. See [Local API](Local-API) for how to use it.
 
 | Control | Effect |
 |---|---|
