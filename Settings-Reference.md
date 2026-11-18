@@ -58,7 +58,7 @@ Optional parts of the app, one switch each. A feature that is off has no sidebar
 |---|---|---|
 | **Social** | on | Friends' reviews, watched titles and listings over Nostr relays, and the [Social](Social) page. Off, the Social section, the Social page, the **Review** control on movie and series pages, and the relay connections are all off. |
 | **Remote players** | on | TVs and other devices on your network paired with this install, and the pages they play from. Off, the Players section is hidden and no device but this computer is admitted: a paired TV lands on a pairing page that says the feature is off. |
-| **Discovery** | on | New digital releases, your friends' reviews and your watchlist on one page, with title search — the [Discovery](Discovery) page. Off, the page and its sidebar entry are gone, and the daily New Releases refresh does not run; your watchlist is still kept and the bookmark on every title's page still works. |
+| **Search** | on | New digital releases, your friends' reviews and your watchlist on one page, with title search — the [Search](Search) page. Off, the page and its sidebar entry are gone, and the daily New Releases refresh does not run; your watchlist is still kept and the bookmark on every title's page still works. |
 | **Apps** | off | The [Apps](Apps) launcher for Steam games and other programs outside your library. |
 | **Local API** | off | A JSON API for scripts and agents on your network: search, download and follow progress. See [Local API](Local-API). Off, every `/api` path answers 404. |
 
@@ -194,7 +194,7 @@ The Downloads page's features and Release Tracking's grab buttons stay hidden un
 
 **Download button** (its control appears once Prowlarr's test passes; until then the card says so)
 
-What the **Download** button does on a title you don't own yet — on Discovery, on the Social page's title view and on Downloads. The button performs the chosen mode; its menu carries the other one.
+What the **Download** button does on a title you don't own yet — on Search, on the Social page's title view and on Downloads. The button performs the chosen mode; its menu carries the other one.
 
 | Setting | Options | Default |
 |---|---|---|

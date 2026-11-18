@@ -1,23 +1,26 @@
 # Searching & Downloading
 
-Searching for releases and downloading happens on the **Downloads** page (`/downloads`, in the sidebar's Watch group). Finding a *title* happens one page up, on [Discovery](Discovery): you choose there, and Downloads is where what you chose is fetched. The page is always in the sidebar; its features — release search, plans, grabs, the history — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then the page says so and offers the way to Settings → Acquisition. `/incoming`, the page's old address, is gone as of v2.4.0 and does not redirect.
+Downloading happens on the **Downloads** page (`/downloads`, in the sidebar's Watch group). Finding a *title* happens one page up, on [Search](Search): you choose there, and Downloads is where what you chose is fetched. The page is always in the sidebar; its features — release search, plans, grabs, the history — appear once [Prowlarr](Prowlarr-Integration) and a download client pass their connection tests. Until then the page says so and offers the way to Settings → Acquisition. `/incoming`, the page's old address, is gone as of v2.4.0 and does not redirect.
 
-The page opens with the release search box; below it, two tabs hold everything else:
+Three tabs hold everything:
 
 | Tab | What's there |
 |---|---|
 | Activity | What's moving now: draft plans awaiting your approval (durable across reloads), live downloads with where each one is, and jobs in your download client that nothing here started (**Other jobs**). The page opens here |
 | History | The archive of finished downloads, grouped under date headers (Today, Yesterday, This week, then by month) with Failed / Cancelled / Succeeded filters and a title search. It opens on the past week — or widens to the past month or quarter on its own when recent activity is sparse, so the first view is never near-empty — and **Show older** at the bottom walks further back. Filters and search always cover the whole archive, not just what's loaded |
+| Release search | A direct search of your indexers by release name — see [Release search](#release-search) below |
 
 Starting a download from anywhere points the sidebar's **Downloads** entry at Activity, where the download appears: right away if you are on the page, and the next time you open it from the sidebar otherwise, until you pick another tab there. A small warning glyph appears beside the tabs when something needs you: a drive running low on space, Prowlarr unreachable, or indexers sitting out after failed searches. Hover it for the details — per-drive usage bars, which indexer and when it retries. While everything is healthy the glyph is absent.
 
 The acquisition side revolves around three ideas: the **release search**, **download plans**, and **downloads**.
 
-## The search box
+## Release search
 
-The box at the top of the page is the release-name search, for when you know exactly what you're looking for: type a release name and press Enter to search your indexers directly; matching releases list below, grouped by query, pick one to grab it. It supports brace expansion — `Show S0{1,2}` runs both searches at once — and the line under the box shows the syntax and how many searches your query expands to. While a search owns the page the tabs and their content step aside; whenever the box has text in it, an ✕ at its right edge clears the search — box, results and all — and so does **Clear search** under the results.
+The **Release search** tab is the release-name search, for when you know exactly which file you are looking for. It is a direct file search: for a film or a show by name, the media search at the top of [Search](Search) is the better door in most cases, and a line under the box says so and links there.
 
-To find a *title* — a movie or a show by name, to download or to put on your watchlist — use the search at the top of [Discovery](Discovery).
+Type a release name and press Enter to search your indexers directly; matching releases list below, grouped by query, pick one to grab it. It supports brace expansion — `Show S0{1,2}` runs both searches at once — and the line under the box shows the syntax and how many searches your query expands to. Whenever the box has text in it, an ✕ at its right edge clears the search — box, results and all — and so does **Clear search** under the results. A search keeps its results while you look at another tab or another page. A download you start from a result appears on Activity.
+
+Opening Downloads from the sidebar returns you to Activity or History, whichever you last used, never to Release search.
 
 ## Download plans
 
@@ -47,7 +50,7 @@ The search itself starts at the **scope that fits what you asked for** — measu
 
 Each step only runs for episodes the steps before it left uncovered, and the search stops as soon as nothing is missing: one wanted episode whose single exists costs one indexer search. A ten-season show whose season packs are all available costs a couple of dozen, not hundreds. While the plan is being worked out, the board's **How we searched** block narrates exactly this beneath the lines: the latest search, which step is running, what each finished step changed, and which steps were skipped because everything was already covered. Once the plan is ready the step rows stay where they are — always shown, never folded away — and the verdict at the top carries the story. A search in progress can be stopped with one press of **Stop searching** (nothing has been grabbed, so there is nothing to confirm); it takes effect within one search, not at the end of the run.
 
-When you press **Download** on a title — on Discovery, in the Library, on a friend's row — the plan opens in a modal here:
+When you press **Download** on a title — on Search, in the Library, on a friend's row — the plan opens in a modal here:
 
 - The board is one list, top to bottom: first each release the planner chose, with the episodes it covers drawn as cells beneath its name; then whatever is not covered, each group on its own line with its decision at the line's end — episodes still being searched, episodes available only in lower quality, episodes not found (**Search again**), a pack offer (**Grab the pack**), episodes you dropped. Every episode appears exactly once, in the line that explains it. The verdict above the list says in one sentence where the plan stands, and the actions sit in a band at the foot of the window that stays put however long the list is.
 - You can steer before committing: swap a release for another, or exclude a release everywhere and let the planner re-solve.
@@ -63,7 +66,7 @@ A plan is a download and nothing more: it never changes a title's tracking. Epis
 
 Plans created by release tracking itself (when your Download button default is *Manually select release* — see [Release Tracking](Release-Tracking#automatic-downloads)) appear on this page as ready drafts awaiting your approval, with the same modal to steer them. A draft row opens with a click anywhere on it.
 
-Drafts also arrive from **Download** on a [Discovery](Discovery) tile or its hero, on a title's page from your [Watchlist](Watchlist#what-happens-after-download), and on the [Feed](Social#feed) and [Friends](Social#friends) tabs. Under the default planning mode (*Manually select release*) the plan's board opens right where you pressed **Download**, as soon as the search has started — the same board as here, and the draft is listed here too. Under *Auto-select best release* (Settings → Acquisition → Download button) a clean plan commits itself and parks here only when something needs your decision. The episode picker's **Download** is the same split button as the title's: its main segment performs the mode you pressed Download with (your default, unless you chose the other from the chevron), and its own chevron offers the other. Under manual selection it opens the plan's board; under auto-select it starts the search and lands you on Activity. **Clear selected** beside the presets empties the selection. Whenever a draft is waiting, the **Downloads** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
+Drafts also arrive from **Download** on a [Search](Search) tile or its hero, on a title's page from your [Watchlist](Watchlist#what-happens-after-download), and on the [Feed](Social#feed) and [Friends](Social#friends) tabs. Under the default planning mode (*Manually select release*) the plan's board opens right where you pressed **Download**, as soon as the search has started — the same board as here, and the draft is listed here too. Under *Auto-select best release* (Settings → Acquisition → Download button) a clean plan commits itself and parks here only when something needs your decision. The episode picker's **Download** is the same split button as the title's: its main segment performs the mode you pressed Download with (your default, unless you chose the other from the chevron), and its own chevron offers the other. Under manual selection it opens the plan's board; under auto-select it starts the search and lands you on Activity. **Clear selected** beside the presets empties the selection. Whenever a draft is waiting, the **Downloads** entry in the sidebar shows the count — the same pill the Review and Status entries use for things waiting on you. It stays until you approve or discard the draft.
 
 ## Downloads
 

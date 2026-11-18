@@ -1,6 +1,6 @@
 # Social
 
-Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), drawn on [Discovery](Discovery).
+Review a title for your friends, read what they review and want to watch, and — if you choose to share it — let them see what you finish watching and what you put on your watchlist. No account, no server run by us. **Social** is the whole of it: your identity, your relays, your friends, and the activity that travels between you. It lives on the **Social** page: the **Feed** (what you and your friends review and want to watch) and **Friends** (who you follow, and what each of them is watching and listing); your profile, identity, relays and sharing choices are under **Settings → Social**. What you saved is your [Watchlist](Watchlist), drawn on [Search](Search).
 
 Social is a feature that is on by default: the page sits in the sidebar's Watch group, but nothing is shared or received until you join a relay — the Feed says so until then and offers **Join a relay**. To switch the whole feature off, turn off **Social** under [Settings → Feature Flags](Settings-Reference#feature-flags): the page, the Social settings section, the **Review** control on title pages and the relay connections all go off together, and `/social` says so with **Turn on Social**.
 
@@ -78,7 +78,7 @@ Hover a row for its toolbar:
 |---|---|
 | **List** | Puts the title on your watchlist at **List**, keeping who it came from — the watchlist row shows what friends did with it, and the friend's words travel with it. Reads **Listed** while it is there; click again to take it off. Reads **Tracking** (not a control) once Track release dates or Auto-grab is on; the [switches](Watchlist#tracking) on the title's page change it from there. |
 | **Download** | The Download button — performs your default planning mode (Settings → Acquisition → Download button), the first missing season for a series; the title view's chevron offers the other mode and a scope select. Reads **Downloading**, **Planning** or **Needs review** while a plan is running, **In library** when you own the title. |
-| **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed and off Discovery's New Releases and Reviewed by Friends shelves whoever reviews or lists it next; it still shows on the Friends tab and in search results. Ignore is also offered on a Discovery tile's hover toolbar and, for a title you have not listed and do not own, on the title's page. Two ways back: **Stop ignoring** on the title's page, which forgets the title, or listing it again, which brings its rows back as well. |
+| **Ignore** | Removes every row for the title, whoever it came from, and offers **Undo** for a few seconds. An ignored title stays off the Feed and off Search's New Releases and Reviewed by Friends shelves whoever reviews or lists it next; it still shows on the Friends tab and in search results. Ignore is also offered on a Search tile's hover toolbar and, for a title you have not listed and do not own, on the title's page. Two ways back: **Stop ignoring** on the title's page, which forgets the title, or listing it again, which brings its rows back as well. |
 
 Your own rows carry **List** and **Download** only. To withdraw one of your own reviews or listings, open the row and use **Delete review** / **Delete listing** in the title view (see [Friends](#friends)); turning **Listed** off on your own listing withdraws it too.
 
@@ -115,7 +115,7 @@ What your friends did with a title shows as glyphs, in this order:
 
 Each glyph is drawn by how many of the people you know did that thing with the title: in outline for one person, in silver for two, in gold for three or more. You count too — you and one friend liking a title makes the thumbs up silver. A glyph appears only when at least one friend did it; what you did alone is already shown by the title's own controls.
 
-- **Discovery's tiles** carry the glyphs in a small pill, and **its search results** show them at the right of the row. Hover one for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Cleo wants to watch this*).
+- **Search's tiles** carry the glyphs in a small pill, and **its search results** show them at the right of the row. Hover one for the sentence (*Nick and Sam watched this*, *Nick dislikes this*, *Cleo wants to watch this*).
 - **The title's view** shows them in a dark capsule at the top right of the picture. Press it to see who: every review — the person, their verdict, how long ago and their words — then a line for each thing done without words (*Nick, Sam and you watched this*). Press it again, click elsewhere or press Back to close it.
 - **A title opened from a review** — from the Feed or a friend's card — shows that review above the synopsis, under the reviewer's name.
 
@@ -168,6 +168,6 @@ Common failures — a relay stuck on **Rejected** or **Not connected**, a friend
 
 ## Related
 
-- **[Watchlist](Watchlist)** — where saved titles land: on Discovery, by release stage.
+- **[Watchlist](Watchlist)** — where saved titles land: on Search, by release stage.
 - **[Settings Reference](Settings-Reference#preferences)** — the Social preference.
 - **[FAQ](FAQ#who-can-see-my-activity)** — who can read what you send.

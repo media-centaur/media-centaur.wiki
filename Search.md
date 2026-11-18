@@ -1,16 +1,16 @@
-# Discovery
+# Search
 
-**Discovery** (`/discovery`, in the sidebar's Watch group) is the page for titles you do not own yet. Home shows what you have; Discovery shows what is out there, built the same way — a search box, a hero and shelves of posters — so the two pages read as one app. Everything on it comes from TMDB, your friends and your [Watchlist](Watchlist); the page needs a [TMDB API key](TMDB-API-Key) and says so when there is none.
+**Search** (`/search`, the magnifying glass in the sidebar's Watch group) is where you find a film or a series by name, and the page for titles you do not own yet. It was called Discovery, at `/discovery`, in earlier versions. Home shows what you have; Search shows what is out there, built the same way — a search box, a hero and shelves of posters — so the two pages read as one app. Everything on it comes from TMDB, your friends and your [Watchlist](Watchlist); the page needs a [TMDB API key](TMDB-API-Key) and says so when there is none.
 
 [Downloads](Searching-and-Downloading) is the page after this one: once you choose a title here, Downloads is where it is fetched.
 
-Discovery is a feature you can switch off under **Settings → Feature Flags** (it is on by default). Off, the page and its entry are gone and nothing of it runs in the background; your watchlist is kept, and the bookmark on every title's page still adds to it.
+Search is a feature you can switch off under **Settings → Feature Flags** (it is on by default). Off, the page and its entry are gone and nothing of it runs in the background; your watchlist is kept, and the bookmark on every title's page still adds to it.
 
 ## What's on it
 
 Top to bottom:
 
-1. **Search** — *What do you want to watch?* Typing searches TMDB and the results replace the page until you clear the box (the ✕ in the box, or `Backspace` / Y). A result row shows the title and what you already know about it: **In library**, **On your list**, **Tracking** or **Auto-grab**. Clicking a row opens the title, where every act lives — **Play** for one your library has, **Download** for a released one you don't, the bookmark that puts it on your [Watchlist](Watchlist), and **Review**. Chips above the results narrow them to upcoming or released titles.
+1. **Media search** — *What do you want to watch?* Typing searches TMDB and the results replace the page until you clear the box (the ✕ in the box, or `Backspace` / Y). A result row shows the title and what you already know about it: **In library**, **On your list**, **Tracking** or **Auto-grab**. Clicking a row opens the title, where every act lives — **Play** for one your library has, **Download** for a released one you don't, the bookmark that puts it on your [Watchlist](Watchlist), and **Review**. Chips above the results narrow them to upcoming or released titles.
 2. **Hero** — the most notable new release, over its backdrop, with **Add to watchlist** (filled, *On your watchlist*, once it is), **Download** and **More info**. It rotates every seven hours among the shelf's first five that you do not already have, as Home's hero does.
 3. **Out Now** — the titles on your watchlist that can be watched at home now: a movie's digital or disc release; a tracked series with an aired episode you are not caught up to and do not have, whether or not your library holds its earlier seasons, the tile naming the season; a series on your list but not tracked once its first episode has aired, while your library has none of it. A title set to Auto-grab is left off, because the app is already getting it; a download that fails shows on the Downloads page. First because it is the shelf you can act on.
 4. **New Releases** — movies that recently became available at home in the US: digital releases of the last two weeks, by popularity, forty at most. The list refreshes once a day and when the app starts. A title you own or listed stays on the shelf with its marker.

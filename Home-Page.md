@@ -23,23 +23,23 @@ Each row hides itself when there's nothing to show. When the whole page is empty
 
 ## How it relates to other pages
 
-Home is one of the app's two **assembled** pages. A title's life in Media Centaur has three stages — *choose*, *get*, *watch* — and each has a page: [Discovery](Discovery) is where you choose what you do not own yet, [Downloads](Searching-and-Downloading) is where it is fetched, and Home is where you watch what you own. The other pages each do one thing well:
+Home is one of the app's two **assembled** pages. A title's life in Media Centaur has three stages — *choose*, *get*, *watch* — and each has a page: [Search](Search) is where you choose what you do not own yet, [Downloads](Searching-and-Downloading) is where it is fetched, and Home is where you watch what you own. The other pages each do one thing well:
 
 | Page | Does |
 |---|---|
 | [Library](Browsing-Your-Library) | Catalog browse (filters, sort, type tabs) |
-| [Discovery](Discovery) | New releases, friends' reviews and your [Watchlist](Watchlist) by release stage, with title search — built like Home |
+| [Search](Search) | New releases, friends' reviews and your [Watchlist](Watchlist) by release stage, with title search — built like Home |
 | [Downloads](Searching-and-Downloading) | Release search, download plans, live downloads, what recently landed |
 | [Watch History](Watch-History) | Stats + heatmap + activity log |
 | Status, Review, Settings | Operator surfaces |
 
-Think of Home as the Netflix-style front door, Discovery as the same front door for what you do not have yet, and the other Watch pages as the focused tools you reach for when you know what you want to do.
+Think of Home as the Netflix-style front door, Search as the same front door for what you do not have yet, and the other Watch pages as the focused tools you reach for when you know what you want to do.
 
 ## Sidebar grouping
 
 The sidebar splits links into two groups:
 
-- **Watch** — Home, Library, Discovery, Watchlist, Downloads, Social, Apps (the surfaces for using your library)
+- **Watch** — Home, Library, Search, Watchlist, Downloads, Social, Apps (the surfaces for using your library)
 - **System** — your profile (with more than one), Status, Review, Settings (the operator surfaces, dimmer and pinned to the bottom of the rail)
 
 This visual split makes it clear which side of the app you're on at a glance. The entry for the page you are on is washed in its colour. A small blue count on an entry means items are waiting for you there; the red dot on **Status** alone means something is wrong right now.
@@ -53,7 +53,7 @@ Bookmarks pointing at old URLs still work — they redirect:
 | `/?zone=continue` | `/` (Home) |
 | `/?zone=library` | `/library` |
 
-As of v1.8.0, `/upcoming` and `/download` no longer redirect and return not found. As of v2.4.0, neither does `/incoming` — the page is [Downloads](Searching-and-Downloading) at `/downloads`, and the watchlist it carried is on [Discovery](Discovery); `/?zone=upcoming` no longer redirects either. Update bookmarks to the new pages.
+As of v1.8.0, `/upcoming` and `/download` no longer redirect and return not found. As of v2.4.0, neither does `/incoming` — the page is [Downloads](Searching-and-Downloading) at `/downloads`, and the watchlist it carried is on [Search](Search); `/?zone=upcoming` no longer redirects either. Update bookmarks to the new pages.
 
 ## Related
 

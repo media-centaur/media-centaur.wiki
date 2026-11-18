@@ -17,7 +17,7 @@ The critical link: **your download client must save completed downloads to a dir
 
 ## What you unlock
 
-- **Media search** — search TMDB from [Discovery](Discovery), pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
+- **Media search** — search TMDB from [Search](Search), pick a title, and get a **download plan** (episodes vs. season packs, weighed automatically) to approve. See [Searching & Downloading](Searching-and-Downloading).
 - **Automatic downloads** — release tracking plans and grabs new episodes of tracked shows as they air. See [Release Tracking → Automatic downloads](Release-Tracking#automatic-downloads).
 - **Download queue view** — with a client that has a direct driver (qBittorrent, SABnzbd), the Downloads page (`/downloads`) shows live download progress and lets you cancel. Other clients are one driver away — see [Download Clients](Download-Clients).
 
@@ -135,7 +135,7 @@ Saving any field in a section clears the stored test result, so you have to re-t
 
 ## Once it's working
 
-- The Downloads page grows its full surface: release search, download plans, and grab buttons; Download appears on titles across Discovery, the Library and Social.
+- The Downloads page grows its full surface: release search, download plans, and grab buttons; Download appears on titles across Search, the Library and Social.
 - Release Tracking starts planning and grabbing released items (per your [auto-acquisition defaults](Settings-Reference#acquisition)).
 - Downloads' **In flight** section shows live queue status (qBittorrent and SABnzbd today).
 
@@ -176,7 +176,7 @@ another, or **Cancel download** to drop it.
 
 When Prowlarr (or the download client) is not configured or its test failed:
 
-- The Downloads page stays in the sidebar but shows only a notice to connect Prowlarr — no release search, no plans, no downloads. Discovery and the watchlist work without it.
+- The Downloads page stays in the sidebar but shows only a notice to connect Prowlarr — no release search, no plans, no downloads. Search and the watchlist work without it.
 - Release Tracking cards show no grab buttons.
 - All other features (library, playback, metadata) work normally.
 

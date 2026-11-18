@@ -15,7 +15,7 @@ That cuts both ways:
 
 ## Where it appears
 
-A tracked title is on your [Watchlist](Watchlist), so it sits on [Discovery](Discovery) by release stage: on the **Out Now** shelf once it can be watched at home, under **In Theaters** with its opening date, under **Coming Up** with its release month. Home's **Coming Up** marquee shows the tracked releases landing in the next three months — tonight's episode, this week's movie — with a live status badge. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — have no next release; their tile carries **Tracking** or **Auto-grab** as the marker.
+A tracked title is on your [Watchlist](Watchlist), so it sits on [Search](Search) by release stage: on the **Out Now** shelf once it can be watched at home, under **In Theaters** with its opening date, under **Coming Up** with its release month. Home's **Coming Up** marquee shows the tracked releases landing in the next three months — tonight's episode, this week's movie — with a live status badge. Titles TMDB hasn't dated yet — a show on hiatus, a movie with no announced date — have no next release; their tile carries **Tracking** or **Auto-grab** as the marker.
 
 The release itself is on the title's page: open the title from any tile or card and its release dates sit beside the two switches — the date, which gets more explicit with distance (Tonight → Tue → Fri Jul 17 → Aug 6), the release (S02E04; a whole season dropping on one day collapses into one "all N episodes at once" line; a film's digital or disc date) and a status pill. The page has its own URL (`/discovery?title=…`), so refresh and back/forward keep it open or closed as you left it.
 
@@ -45,7 +45,7 @@ To ask sooner, open the title and press **Refresh from TMDB** — on the **Manag
 
 Nothing starts tracking on its own. Adding a series to your library, downloading one, or accepting a lower quality on a plan board all leave the title where you put it.
 
-To track a title you don't have — an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). A show you own has no switches on its page: bookmark it there, or find it under **Series you've watched** on the [Watchlist](Watchlist) page, and pick **Tracking** or **Auto-grab** from its row. Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from Discovery's search box or shelves, from the Social page, or from a friend's recommendation. Turning tracking on for a series takes you as caught up as of now — the latest aired episode becomes your caught-up point, and only what airs after it counts as new; if that is not where you are, press **Caught up** on its Watchlist row to jump to the latest aired episode, or press the row's state line to open the caught-up panel and move the point anywhere (see [Where you are in a series](Watchlist#where-you-are-in-a-series)).
+To track a title you don't have — an upcoming movie, something a friend recommended — open it, add it to your [Watchlist](Watchlist), and turn on **Track release dates** (or **Auto-grab**). A show you own has no switches on its page: bookmark it there, or find it under **Series you've watched** on the [Watchlist](Watchlist) page, and pick **Tracking** or **Auto-grab** from its row. Your list and the titles Media Centaur watches for are one record, at different strengths. Reach a title from Search's search box or shelves, from the Social page, or from a friend's recommendation. Turning tracking on for a series takes you as caught up as of now — the latest aired episode becomes your caught-up point, and only what airs after it counts as new; if that is not where you are, press **Caught up** on its Watchlist row to jump to the latest aired episode, or press the row's state line to open the caught-up panel and move the point anywhere (see [Where you are in a series](Watchlist#where-you-are-in-a-series)).
 
 To stop, turn the switch off, or remove the title from your list with the bookmark. Either deletes its release calendar; there is no "off but remembered" state, because nothing except you can start it again.
 
@@ -84,7 +84,7 @@ If Prowlarr is not configured (or its connection test hasn't passed), tracking i
 ## Related
 
 - **[Watchlist](Watchlist)** — the list of titles you want, and where you set tracking.
-- **[Discovery](Discovery)** — where your watchlist is drawn by release stage.
+- **[Search](Search)** — where your watchlist is drawn by release stage.
 - **[Searching & Downloading](Searching-and-Downloading)** — plans, downloads, and the rest of the Downloads page.
 - **[Prowlarr Integration](Prowlarr-Integration)** — required for automatic downloads.
 - **[Settings Reference](Settings-Reference)** — auto-acquisition quality settings.
