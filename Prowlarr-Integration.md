@@ -41,7 +41,18 @@ When it finishes:
 
 To update later: `~/prowlarr-stack/update`. To remove cleanly: `~/prowlarr-stack/uninstall`. To re-run setup (e.g. rotate VPN credentials): `./setup --reconfigure && ./scripts/restart`.
 
-After the stack is up, jump straight to [Configure Media Centaur](#configure-media-centaur) below — the stack pre-registers qBittorrent inside Prowlarr, so you only need to plug Prowlarr's URL + API key into Media Centaur.
+### Connect the stack to Media Centaur
+
+With the stack and Media Centaur on the same computer and under the same user, nothing is typed or pasted:
+
+1. Open **Settings → Acquisition** in Media Centaur. A **prowlarr-stack** card at the top lists Prowlarr, qBittorrent and SABnzbd with their addresses.
+2. Press **Accept and test**. Media Centaur saves all three connections and tests each one.
+
+The order of installation does not matter, and the first-run setup tour shows the same card on its Prowlarr step. The card returns whenever the stack's settings differ from the ones saved, for example after `./setup --reconfigure` changes a credential or after `./restore` on another computer. **Decline** hides it until the stack's settings change again.
+
+The card also says whether the stack's completed directory is inside one of your media directories. If it is not, finished downloads are not imported: add the directory under **Settings → Library**.
+
+The stack hands these settings over in a file only your user can read (`~/.local/state/prowlarr-stack/wiring.json`), rewritten on every `./setup` run. Media Centaur on another computer, or under another user, cannot read it: follow [Configure Media Centaur](#configure-media-centaur) below instead.
 
 > **Older "contrib stack" reference:** earlier versions of this wiki pointed at `media-centaur/contrib`'s `prowlarr-stack/` template. That template has been removed; **prowlarr-stack** is its successor and supersedes it on every dimension (signed releases, VPN routing, kill-switch, install/update/uninstall lifecycle, manifest tracking).
 

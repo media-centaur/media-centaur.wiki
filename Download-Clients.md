@@ -101,7 +101,9 @@ If you want Downloads' live queue and in-app cancel, give Media Centaur direct c
 - **URL:** e.g. `http://localhost:8085`
 - **API Key:** SABnzbd → **Config → General → API Key**
 
-Press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
+If you run [prowlarr-stack](Prowlarr-Integration#connect-the-stack-to-media-centaur) on this computer, skip this: the **prowlarr-stack** card at the top of Settings → Acquisition saves both clients with their credentials in one press.
+
+Otherwise press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
 
 Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Downloads' features appear once Prowlarr plus at least one client have passing tests.
 

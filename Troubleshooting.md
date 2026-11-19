@@ -187,6 +187,21 @@ The TV app decodes audio to PCM and hands it to the TV, which plays it through i
 
 See **[Prowlarr Integration](Prowlarr-Integration)** and **[Download Clients](Download-Clients)**.
 
+### The prowlarr-stack card says its settings cannot be used
+
+Nothing was changed in any of these cases.
+
+- **"a format this version of Media Centaur does not read"**: the stack is newer than Media Centaur. Update Media Centaur (**Settings → System → Update now**) and open the page again.
+- **"cannot be read"** or **"can be changed by other users of this computer"**: run `./setup` in the stack's directory. It rewrites the file with the right contents and permissions.
+- **"a download client Media Centaur has no driver for"**: the stack names a client other than qBittorrent or SABnzbd. Set the connections up by hand under **Settings → Acquisition**.
+
+### I installed prowlarr-stack and no card appears
+
+- The card appears only when the stack's settings differ from the saved ones. If the connections are already saved and match, there is nothing to offer.
+- You pressed **Decline** before. The card returns when the stack's settings change; until then, set a connection with **Set up** or **Edit** on its row.
+- The stack predates the wiring file. Run `~/prowlarr-stack/update`.
+- The stack and Media Centaur run under different users or on different computers. The file is readable only by the user who installed the stack; set the connections up by hand.
+
 ## Release Tracking isn't showing anything
 
 - Release Tracking only tracks *follow-ups* to titles already in your library. If you haven't added anything yet, it's empty by design.

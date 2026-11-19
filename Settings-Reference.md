@@ -157,6 +157,15 @@ Shown while the **Social** feature is on ([Feature Flags](#feature-flags)). Your
 
 Five cards. The first two hold **connection rows**; the other three hold settings that save the moment you change them (there is no Save button outside a row's form).
 
+#### The prowlarr-stack card
+
+Shown at the top of the section while [prowlarr-stack](Prowlarr-Integration#quickest-start-prowlarr-stack) on this computer has connection settings that differ from the ones saved here. It lists each connection that would change with its address, marked **New** or **Changes** (with the fields that change; a credential is never shown), and says whether the stack's completed directory is inside a media directory.
+
+- **Accept and test** saves Prowlarr and both download clients and tests each connection.
+- **Decline** saves nothing and hides the card until the stack's settings change.
+
+If the stack's file cannot be used, the card states why and offers no action; see [Troubleshooting](Troubleshooting#the-prowlarr-stack-card-says-its-settings-cannot-be-used).
+
 #### Connection rows
 
 Prowlarr, the torrent client and the usenet client are each one row: a state dot, the name, the address (a link to that service's own web UI), what credential is stored ("API key set", "admin · password set"), the state, and the row's actions. The form only appears when you open it.
