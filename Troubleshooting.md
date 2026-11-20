@@ -202,6 +202,18 @@ Nothing was changed in any of these cases.
 - The stack predates the wiring file. Run `~/prowlarr-stack/update`.
 - The stack and Media Centaur run under different users or on different computers. The file is readable only by the user who installed the stack; set the connections up by hand.
 
+### Status says "Finished downloads directory is missing"
+
+Media Centaur is using prowlarr-stack's connection settings, and the directory the stack puts finished downloads in does not exist. Usually its drive is not mounted. Mount it; the report clears within five minutes.
+
+### Status says "Finished downloads land outside the media directories"
+
+The stack's completed directory is not inside any media directory, so Media Centaur never sees the finished files and each download stays at "Verifying". Add the directory, or a directory that contains it, under **Settings → Library**.
+
+### A VPN-tunneled qBittorrent shows as unreachable
+
+When qBittorrent runs through the stack's VPN tunnel and the tunnel drops, the stack stops qBittorrent until the tunnel is healthy again, and Media Centaur reports "Download client unreachable" for that time. Downloads resume on their own when the tunnel returns. `journalctl --user -u prowlarr-stack-tunnel-watch` shows each stop and start; `docker logs gluetun` shows why the tunnel dropped.
+
 ## Release Tracking isn't showing anything
 
 - Release Tracking only tracks *follow-ups* to titles already in your library. If you haven't added anything yet, it's empty by design.
