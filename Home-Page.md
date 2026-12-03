@@ -39,8 +39,8 @@ Think of Home as the Netflix-style front door, Search as the same front door for
 
 The sidebar splits links into two groups:
 
-- **Watch** — Home, Library, Search, Watchlist, Downloads, Social, Apps (the surfaces for using your library)
-- **System** — your profile (with more than one), Status, Review, Settings (the operator surfaces, dimmer and pinned to the bottom of the rail)
+- **Watch** — Home, Library, Watchlist, Search, Apps, Social (the surfaces for using your library)
+- **System** — Review (while files wait on you), Downloads, your profile (with more than one), Status, Settings, pinned to the bottom of the rail; Review and Downloads at full weight, the rest dimmer
 
 This visual split makes it clear which side of the app you're on at a glance. The entry for the page you are on is washed in its colour. A small blue count on an entry means items are waiting for you there; the red dot on **Status** alone means something is wrong right now.
 
