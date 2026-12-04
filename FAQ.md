@@ -100,6 +100,18 @@ No. A cam, telesync, telecine, screener or workprint is a copy made before the r
 
 Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. It does not start tracking the show — the acceptance is kept against the title itself. Reverse it with **Undo** on the plan board. Once the board is gone, **Reset** clears it: for a title in your library it sits in the Manage sheet behind the gear, above the file list; for one you don't own yet it sits with the tracking controls on the title's page.
 
+## How are anime releases with no season in their name matched?
+
+Fansub groups name a release `[Group] Show Name - 05 [1A2B3C4D]`: an episode number counted through the whole show, and no season. A whole-show pack is named with the title alone, `[Group] Show Name (BD 1080p)`.
+
+Media Centaur reads such a name only for a show TMDB lists with exactly one season (specials aside). There, `- 05` is season 1, episode 5, and a pack named with the title alone is the complete series. A number past the season's last episode (a group numbering the specials 14, 15, 16 after a 13-episode season) is treated as a different episode and not downloaded.
+
+For a show with more than one season the name does not say which season it means, so these releases are left out: the plan board counts them as "didn't match this title". Releases named with a season (`S02E05`, `Season 2`) are matched the same way for every show.
+
+The same rule applies to a file you add yourself: on a one-season show, `[Group] Show Name - 05.mkv` is filed as season 1, episode 5. On any other show it goes to [Episode Mapping](Episode-Mapping) for you to place.
+
+A resolution written as `1920x1080` counts as 1080p, and `3840x2160` as 4K.
+
 ## Why didn't my season pack finish the show?
 
 Some shows air in multiple runs (cours) months apart, but TMDB numbers them as one continuous season — while the release world packages each run separately. A "Season 01 COMPLETE" pack is often just the first run, encoded before the later episodes aired, so it physically can't contain them.
