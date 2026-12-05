@@ -16,14 +16,16 @@ This is a separate step from the [Review Queue](Review-Queue). The Review Queue 
 
 Open **Review** in the sidebar and switch to the **Episode mapping** tab. (The Review entry only appears when files are waiting somewhere — if only mapping work exists, it takes you straight here.) The left list shows every show with files waiting and how many. Select one to see its mapping.
 
-The detail pane shows Media Centaur's recommended mapping, with a one-line rationale (for example, *"Fills the missing E29–E37, in order."*). Each file is a row: the filename, the season/episode the release labelled it, and a picker for the episode it should map to. The recommended episode is pre-selected.
+The detail pane names the show and, under it, why its files are waiting (for example, *"Season 1 has 13 episodes, and these file names number past it."*). When Media Centaur has a recommended mapping it adds a one-line rationale (for example, *"Fills the missing E29–E37, in order."*) and pre-selects the recommended episode for each file.
+
+Each file is a row: the file name (hover it for the full path), what the name says ("The name says episode 14, no season"), and a picker for the episode it belongs to. The picker lists the show's episodes under a heading per season, with **Specials** first, and marks an episode the library already has a file for with "(has a file)".
 
 For each show you can:
 
 - **Accept the recommendation** — if the pre-filled mapping is right, click **Confirm matches**.
 - **Change one file** — pick a different episode in that file's picker, then confirm.
 - **Use a different interpretation** — under *Other interpretations*, Media Centaur lists other ways it could read the batch (by gap-fill order, by episode titles, by the year in an episode's title or the year it aired), each with a confidence percentage. Click **Use these** to fill every picker from that interpretation, then confirm.
-- **Leave a file for later** — set its picker to **— don't map yet —**. Confirming maps the rest and leaves that file waiting. Use this when only part of a batch is clear.
+- **Leave a file for later** — leave its picker on **Choose an episode**. Confirming maps the rest and leaves that file waiting. Use this when only part of a batch is clear. **Confirm matches** is available once at least one file has an episode chosen.
 - **Dismiss all** — if none of these files belong to this show, **Dismiss all** clears them from the queue. Press it twice: the first press arms it, the second clears. Dismissed files are listed under **Dismissed** below the list of shows; **Restore** puts one back.
 
 ## What confirming does
