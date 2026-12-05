@@ -108,7 +108,7 @@ Media Centaur reads such a name only for a show TMDB lists with exactly one seas
 
 For a show with more than one season the name does not say which season it means, so these releases are left out: the plan board counts them as "didn't match this title". Releases named with a season (`S02E05`, `Season 2`) are matched the same way for every show.
 
-The same rule applies to a file you add yourself: on a one-season show, `[Group] Show Name - 05.mkv` is filed as season 1, episode 5. On any other show it goes to [Episode Mapping](Episode-Mapping) for you to place.
+The same rule applies to a file you add yourself: on a one-season show, `[Group] Show Name - 05.mkv` is filed as season 1, episode 5. A number past the season's last episode (`- 14` on a 13-episode show, usually a special) goes to [Episode Mapping](Episode-Mapping) for you to place, and so does any such file on a show with more than one season.
 
 A resolution written as `1920x1080` counts as 1080p, and `3840x2160` as 4K.
 
