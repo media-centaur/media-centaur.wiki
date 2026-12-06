@@ -170,6 +170,14 @@ The TV app's player outputs video straight to the panel for native resolution an
 
 The TV app decodes audio to PCM and hands it to the TV, which plays it through its speakers or passes PCM on to whatever is connected. Bitstream passthrough of DTS or Dolby to a receiver is not offered.
 
+### Status shows "two connections are open as this player"
+
+The full warning reads "its channel was replaced moments after it connected — two connections are open as this player and cut each other off". Two copies of the app are connected to the install as the same device, and each cuts the other off as it reconnects, so play, seek, Back and subtitles work only about half the time. Close the app on that device (swipe it away from the recent apps) and open it again. App version 0.4.3 and later cannot get into this state by themselves; update an older app.
+
+### The log shows lines starting "player … app (…)"
+
+These are the app's own log lines, sent to the install by app version 0.4.3 and later, with the time on the device's clock. A line written while the device could not reach the install arrives when it next connects.
+
 ## Acquisition (Prowlarr / Download client) not working
 
 - **No download features on the Downloads page** (no release search, no plans, no grab buttons — the page only shows a notice to connect Prowlarr) — Prowlarr or the download client isn't configured *and tested green*. Fill in **Settings → Acquisition** and press **Test connection** for each. Saving any field clears the prior test result, so re-test after every change.

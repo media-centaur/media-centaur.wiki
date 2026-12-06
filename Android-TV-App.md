@@ -59,6 +59,14 @@ Starting a title turns the phone to landscape for the length of the viewing; it 
 
 A TV shows none of these touch controls; a tablet browses as you hold it.
 
+## When the install can't be reached
+
+From version 0.4.3, if the computer running Media Centaur does not answer (it is off, or the device is on another network or has its Wi-Fi off), the app shows **Can't reach Media Centaur** with the address it tried. It keeps trying by itself and opens as soon as the install answers. **Try again** retries at once. **Change address** goes back to the address screen with the current address filled in, for an address that was mistyped or has changed.
+
+## Leaving the app during a film
+
+From version 0.4.3 the device is a player only while the app is in front. Pressing Home, switching to another app or turning the screen off pauses what is playing, and the install shows the device as disconnected straight away. Come back and the film is where you left it, paused. After a minute away the install stops treating the film as playing; coming back later still finds it paused on the device, and the install picks it up again.
+
 ## Updates
 
 The app does not update itself. Install the new release's APK the same way; it replaces the installed app and keeps the pairing. The install's own updates (Settings → **Update now**) do not touch the TV.
