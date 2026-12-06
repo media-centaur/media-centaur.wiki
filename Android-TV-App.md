@@ -54,7 +54,7 @@ Starting a title turns the phone to landscape for the length of the viewing; it 
 | The button in the middle | Pauses or plays |
 | **10** on either side of it | Ten seconds back or forward |
 | The progress bar | A tap jumps to that point; press and drag to scrub, with the time over the thumb, and the film seeks when you let go |
-| **Audio, subtitles & picture** (while paused) | Opens the player's menu |
+| The sliders button at the top right | Opens the player's menu: audio, subtitles and picture |
 | Outside the menu | Closes it |
 
 A TV shows none of these touch controls; a tablet browses as you hold it.
