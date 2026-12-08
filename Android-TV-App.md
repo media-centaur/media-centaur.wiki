@@ -63,6 +63,16 @@ A TV shows none of these touch controls; a tablet browses as you hold it.
 
 From version 0.4.3, if the computer running Media Centaur does not answer (it is off, or the device is on another network or has its Wi-Fi off), the app shows **Can't reach Media Centaur** with the address it tried. It keeps trying by itself and opens as soon as the install answers. **Try again** retries at once. **Change address** goes back to the address screen with the current address filled in, for an address that was mistyped or has changed.
 
+From version 0.4.5 the same screen appears, with *certificate not trusted* as the reason, when the address leads to a site whose certificate the device does not trust, such as a router's own page.
+
+## When the address belongs to something else
+
+From version 0.4.5, with Media Centaur 2.20.7 or newer on the computer, the app checks that the page it loaded is Media Centaur's. If the address reaches another device or program, the app shows **This address isn't Media Centaur** with the address it tried; choose **Change address** and correct it, including the number after the colon. Against Media Centaur older than 2.20.7 the app shows this screen for the right address too: update Media Centaur first.
+
+## Links to other sites
+
+From version 0.4.5 a link that leads off Media Centaur, such as one to GitHub, opens in the device's browser. On a TV with no browser the link does nothing.
+
 ## Leaving the app during a film
 
 From version 0.4.3 the device is a player only while the app is in front. Pressing Home, switching to another app or turning the screen off pauses what is playing, and the install shows the device as disconnected straight away. Come back and the film is where you left it, paused. After a minute away the install stops treating the film as playing; coming back later still finds it paused on the device, and the install picks it up again.
