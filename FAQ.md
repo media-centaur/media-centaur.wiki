@@ -150,6 +150,14 @@ A position under 60 seconds does not count. Play still starts from the beginning
 
 You are at least a minute into playing it again. The watched mark is kept and its check stays on the row, beside the time remaining. The replay position goes away when you finish the episode or finish a later one; to drop it by hand, press **Mark unwatched** and then **Mark watched**.
 
+## I added a subtitle file next to a video. When does it show up?
+
+Within a few seconds, with nothing to click. A subtitle file counts for a video when it sits in the same folder and starts with the video's file name: `Sample.Movie.2020.mkv` is matched by `Sample.Movie.2020.srt` and by `Sample.Movie.2020.en.srt`. The part between the name and the extension is read as the language. Recognised extensions are `.srt`, `.vtt`, `.ass`, `.ssa` and `.sub`.
+
+The title's subtitle languages update, and a [paired TV](Playback#on-a-paired-tv) or phone gets the file the next time you press play. Deleting or renaming the file is followed the same way. Files added while Media Centaur was not running, or while their drive was unplugged, are picked up by the scan that runs at startup and when the drive comes back.
+
+This also covers subtitles a download stack fetches after a release has finished: they arrive after the import, and are picked up when they land.
+
 ## Who can see my activity?
 
 Anyone who can read the relays you publish to. A review — and, if you turn those on, a watched or listing message — is a signed message pushed to the relays configured under **Settings → Social**; whoever can read a relay can read what you put on it. On a relay with a pubkey allowlist that is your group and nobody else. On a public relay it is everyone. Nothing leaves your machine until you add a relay, and nothing is sent to any server we operate — there isn't one. What any [profile](Profiles) on the install finishes goes out under the install's one identity; friends see one person. See [Social](Social).
