@@ -150,6 +150,12 @@ A position under 60 seconds does not count. Play still starts from the beginning
 
 You are at least a minute into playing it again. The watched mark is kept and its check stays on the row, beside the time remaining. The replay position goes away when you finish the episode or finish a later one; to drop it by hand, press **Mark unwatched** and then **Mark watched**.
 
+## I have two files for the same episode or movie. Which one plays?
+
+The one with the highest resolution. Between two files of the same resolution it is the larger one, and between two of the same size, the one that was imported first. The title's page shows the same file that plays.
+
+Deleting one of the two files from the title's page removes that file only. The episode or movie stays in your library with the other file, and your watch progress is kept.
+
 ## I added a subtitle file next to a video. When does it show up?
 
 Within a few seconds, with nothing to click. A subtitle file counts for a video when it sits in the same folder and starts with the video's file name: `Sample.Movie.2020.mkv` is matched by `Sample.Movie.2020.srt` and by `Sample.Movie.2020.en.srt`. The part between the name and the extension is read as the language. Recognised extensions are `.srt`, `.vtt`, `.ass`, `.ssa` and `.sub`.
