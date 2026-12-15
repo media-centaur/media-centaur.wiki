@@ -10,6 +10,18 @@ Media Centaur is TMDB-only — it has no external mapping database (TheTVDB, XEM
 
 A file whose name gives no episode number at all lands here too: a yearly special named for its year (`Show.Name.2025.1080p.mkv`), or a file named for its season only. If the year in the name identifies exactly one episode — by the episode's title, or else by the year it aired — that episode is the recommendation.
 
+A file can also land here when its name gives a season and episode the show has, and something says the file is not that episode:
+
+| What Media Centaur found | Example |
+|---|---|
+| The file runs under 60% or over 150% of the episode's length on TMDB | A 42-minute special numbered as episode 1 of a show with 21-minute episodes |
+| The file name carries the title of a different episode | `S01E01` followed by the title of episode 2 |
+| The episode number is past the end of the season's list | `S01E08` for a season of 7 episodes |
+
+A release that numbers its episodes differently than TMDB does (a special counted as episode 1, for instance) usually shows up this way. A file whose length could not be read, or an episode with no length on TMDB, is not checked: it is filed by its name.
+
+An episode that has aired but that TMDB has not listed yet also waits here. Confirm it once TMDB lists it; the picker shows the show's current episode list.
+
 This is a separate step from the [Review Queue](Review-Queue). The Review Queue answers **which show** a file is — settled before a file ever reaches here. Episode Mapping answers **which episode**, given the show is already known.
 
 ## Working the page
@@ -18,7 +30,7 @@ Open **Review** in the sidebar and switch to the **Episode mapping** tab. (The R
 
 The detail pane names the show and, under it, why its files are waiting (for example, *"Season 1 has 13 episodes, and these file names number past it."*). When Media Centaur has a recommended mapping it adds a one-line rationale (for example, *"Fills the missing E29–E37, in order."*) and pre-selects the recommended episode for each file.
 
-Each file is a row: the file name (hover it for the full path), what the name says ("The name says episode 14, no season"), and a picker for the episode it belongs to. The picker lists the show's episodes under a heading per season, with **Specials** first, and marks an episode the library already has a file for with "(has a file)".
+Each file is a row: the file name (hover it for the full path), what the name says ("The name says episode 14, no season"), what contradicts that when something does ("It runs 42 min, and that episode runs 21 min."), and a picker for the episode it belongs to. An episode the file's length rules out is never the recommendation. The picker lists the show's episodes under a heading per season, with **Specials** first, and marks an episode the library already has a file for with "(has a file)".
 
 For each show you can:
 
