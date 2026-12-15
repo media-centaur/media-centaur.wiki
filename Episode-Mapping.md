@@ -18,7 +18,7 @@ A file can also land here when its name gives a season and episode the show has,
 | The file name carries the title of a different episode | `S01E01` followed by the title of episode 2 |
 | The episode number is past the end of the season's list | `S01E08` for a season of 7 episodes |
 
-A release that numbers its episodes differently than TMDB does (a special counted as episode 1, for instance) usually shows up this way. A file whose length could not be read, or an episode with no length on TMDB, is not checked: it is filed by its name.
+A release that numbers its episodes differently than TMDB does (a special counted as episode 1, for instance) usually shows up this way. A file whose length could not be read, or an episode with no length on TMDB, is not checked: it is filed by its name. A file named for several episodes (`S01E05-06`) is filed under the first and checked against the length of all of them together.
 
 ## Files already in your library
 
@@ -31,7 +31,7 @@ A file whose place no longer holds up is listed here and stays in your library, 
 
 Only files that sit on the episode their name gives are checked. A file you placed by hand is left alone.
 
-When a move leaves an episode with no file, that episode is removed from your library, as it would be if you had deleted its file. Watch progress stays with the episode number, not with the file: after a shift, check what is marked watched.
+When a move leaves an episode with no file, that episode is removed from your library, as it would be if you had deleted its file. Watch progress moves with the file: an episode you watched under its old number is marked watched under its new one, for every profile, and Continue Watching picks up from there. This applies to a file that was its episode's only file.
 
 An episode that has aired but that TMDB has not listed yet also waits here. Confirm it once TMDB lists it; the picker shows the show's current episode list.
 
