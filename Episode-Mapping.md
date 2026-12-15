@@ -20,6 +20,19 @@ A file can also land here when its name gives a season and episode the show has,
 
 A release that numbers its episodes differently than TMDB does (a special counted as episode 1, for instance) usually shows up this way. A file whose length could not be read, or an episode with no length on TMDB, is not checked: it is filed by its name.
 
+## Files already in your library
+
+A file can look right when it arrives and turn out wrong once the rest of its release is there. The usual case is a release numbered one episode later than TMDB's list, because its source counts a special as episode 1: every file sits one episode late, and each has a plausible length for the episode it is on. Media Centaur checks a show's files again each time one of them is imported, and once for the whole library when it starts.
+
+A file whose place no longer holds up is listed here and stays in your library, playable, where it is. Its row says "In your library as S1 E2." For each show:
+
+- **A shifted release** is named in one sentence under the show's title ("These 7 files are numbered one episode later than the episode list.") and the pickers are filled in with each file moved by that count. **Confirm matches** moves them all. A file the shift leaves without an episode (the special) keeps waiting; choose its episode under **Specials**.
+- **Keep a file where it is** by pressing **Keep as they are** twice, or by confirming it on the episode it is already on. It is not questioned again. It then appears under **Dismissed**, where **Restore** brings the question back.
+
+Only files that sit on the episode their name gives are checked. A file you placed by hand is left alone.
+
+When a move leaves an episode with no file, that episode is removed from your library, as it would be if you had deleted its file. Watch progress stays with the episode number, not with the file: after a shift, check what is marked watched.
+
 An episode that has aired but that TMDB has not listed yet also waits here. Confirm it once TMDB lists it; the picker shows the show's current episode list.
 
 This is a separate step from the [Review Queue](Review-Queue). The Review Queue answers **which show** a file is — settled before a file ever reaches here. Episode Mapping answers **which episode**, given the show is already known.
