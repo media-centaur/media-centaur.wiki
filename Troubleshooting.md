@@ -357,7 +357,7 @@ is genuinely the title you wanted, matching it there files it normally.
 
 ## A torrent was cancelled moments after it started
 
-Soon after a torrent that Media Centaur chose starts, it reads the torrent's file list from qBittorrent. A torrent that contains no video file (an archive-only upload, which Media Centaur cannot unpack) or that contains an executable is treated as a dead release: the download is cancelled with its files, and the next release is tried. The download's timeline states which of the two it was. A torrent whose file list qBittorrent does not have yet is checked later, and each torrent is checked once. Usenet downloads are not checked this way, and torrents you added to qBittorrent yourself are never touched.
+Soon after a torrent that Media Centaur chose starts, it reads the torrent's file list from qBittorrent. A torrent that contains no video file (an archive-only upload, which Media Centaur cannot unpack) or that contains an executable (a program, installer, script or shortcut: `.exe`, `.scr`, `.bat`, `.cmd`, `.msi`, `.com`, `.lnk`, `.apk`, `.vbs`, `.js`, `.ps1`, `.pif`, `.hta`) is treated as a dead release: the download is cancelled with its files as soon as the list is read, and the next release is tried. The download's timeline states which of the two it was. A torrent whose file list qBittorrent does not have yet is checked later, and each torrent is checked once. Usenet downloads are not checked this way, and torrents you added to qBittorrent yourself are never touched.
 
 ## A tracked title downloads the same release over and over
 

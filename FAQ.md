@@ -96,6 +96,12 @@ When the match gets one wrong, the gap banner's **Show them anyway** lists every
 
 No. A cam, telesync, telecine, screener or workprint is a copy made before the retail release, and the resolution in its name (`CAM-Rip.1080p`) describes the encode, not the picture. Automatic grabs never take one, even for a title set to take lower quality. When such a copy is the only release, the plan board reports the movie as available only in lower quality, with the copy labelled *Cam*, *Telesync* and so on. You can still choose it from there by hand.
 
+## Why isn't a movie that is in theaters grabbed automatically?
+
+Between a film's cinema opening and its home release (digital or disc), the only genuine copies are ones made in a theater. A release posted in that time whose name claims anything else — `1080p WEB`, `BluRay` — is not what it says, and such uploads commonly carry malware beside a short decoy video. Automatic grabs turn down every release posted before the film's home release date as TMDB lists it for the US. When TMDB lists a cinema opening and no home date, the film is treated as in theaters for 180 days from the opening.
+
+The plan board says so: *In theaters since …*, with the home release date when TMDB has one. A film released for the home earlier in another country, or one whose home date TMDB never received, waits for that reason; the gap banner's **Show them anyway** lists the releases that were turned down, and you can choose one by hand.
+
 ## Why does the board say a show is only available in lower quality?
 
 Older shows often exist on indexers only as SD or 720p rips — nothing at a 1080p quality preference, and nothing better is coming. The plan board counts those releases per episode and says so, instead of reporting the episodes as unfindable. **Take lower quality for this show** grabs the best of what exists and remembers the acceptance for that title only; your global quality preference is unchanged. It does not start tracking the show — the acceptance is kept against the title itself. Reverse it with **Undo** on the plan board. Once the board is gone, **Reset** clears it: for a title in your library it sits in the Manage sheet behind the gear, above the file list; for one you don't own yet it sits with the tracking controls on the title's page.
