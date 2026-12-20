@@ -27,7 +27,7 @@ The queue is one list of files, sorted by the title each file was read as, then 
 - The title and year the file was read as, and its season and episode.
 - The file name (hover for the full path).
 - TMDB's best guess, when it has one.
-- Why it waits: **No TMDB results**, **Unsure** with the confidence score, **Tied match**, **Grab wanted** with the title a download asked for, or **Not added**.
+- Why it waits: **No TMDB results**, **Unsure** with the confidence score, **Tied match**, **Grab wanted** with the title a download asked for, **Plays …, the film runs …** when the file is far shorter or longer than the film it matched, or **Not added**.
 
 Above the list, **Waiting**, **Importing** and **Dismissed** switch what the list shows, and the filter narrows it to files whose title or file name contains what you type.
 
@@ -41,6 +41,18 @@ Tick the files you want to decide together: click a row, click a divider to tick
 - **Delete** — remove the ticked files from disk when they're junk. Each file's own download folder goes with it when nothing else in your library lives there. Media Centaur names how many files and folders it will remove and asks you to press once more to confirm.
 
 If the parser read one show two ways — say `Sample Show Signed` and `Sample Show Signed (2005)` — type part of the name in the filter, tick the header, and match them all at once.
+
+### A file far shorter or longer than its film
+
+A file whose name matches a film is compared with the film's runtime on TMDB before it is imported. A file that plays for less than 60% or more than 150% of the runtime waits here, marked with both lengths, for example **Plays 24m, the film runs 2h 30m**. A fake download often holds a short video named for a new film; this is where it stops.
+
+| The file is | What to do |
+|---|---|
+| Not the film (a fake, a sample, a trailer) | Tick it and press **Delete**. |
+| A different title | Search for the right one and match it. |
+| The film after all (TMDB lists the wrong runtime, or it is a much longer cut) | Tick it and press **Accept best guess**. It is added as matched. |
+
+Bonus features are not compared, and neither is a file whose length could not be read. Episodes are compared with their own runtime when they are imported; see [[Episode-Mapping]].
 
 ### Remembered matches
 
