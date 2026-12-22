@@ -81,7 +81,7 @@ Files are identified with TMDB before they join the library, so importing waits 
 
 1. Open **Settings → TMDB**.
 2. If the row reads *Not configured*, press **Set up**, paste your key and press **Save**.
-3. If it reads *Not tested* (a key set through the environment, or saved by a version before v2.23.0), press **Test**.
+3. If it reads *Not tested* (a key set through the environment, or saved by a version before v2.22.1), press **Test**.
 4. If it reads *Unreachable*, press **Edit**, correct the key and press **Save**.
 
 When the row reads *Connected*, the files found so far are imported with no scan or restart. The same happens after a TMDB outage: files found while TMDB was not answering are imported when it answers again.
