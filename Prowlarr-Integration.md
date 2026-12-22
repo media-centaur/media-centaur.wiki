@@ -133,16 +133,16 @@ Open **Settings → Acquisition** in the UI and, in the **Prowlarr** subform, en
 - **URL** — e.g. `http://localhost:9696`
 - **API Key** — Prowlarr's **Settings → General → Security → API Key**
 
-Press **Save and test**. The row reads *Connected* when the test passes.
+Press **Save**. It stores the values and tests them; the row reads *Connected* when the test passes.
 
 ## Capability gating
 
 Acquisition features stay hidden until two conditions are met for each integration:
 
 1. The credentials are filled in.
-2. The most recent test for that integration passed — from the row's **Test** or **Save and test** on Settings, or from the setup tour.
+2. The most recent test for that integration passed — from **Save** or the row's **Test** on Settings, or from the setup tour.
 
-Saving any field in a section clears the stored test result, so you have to re-test after any change. Downloads' features — release search, plans, the queue panel, and the per-release Grab buttons — all follow this rule. If something doesn't appear after configuring it, run the test.
+Saving a form tests the new values, so a change needs no separate test. Downloads' features — release search, plans, the queue panel, and the per-release Grab buttons — all follow this rule. If something doesn't appear after configuring it, run the test.
 
 ## Once it's working
 

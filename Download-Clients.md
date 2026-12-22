@@ -105,7 +105,7 @@ If you run [prowlarr-stack](Prowlarr-Integration#connect-the-stack-to-media-cent
 
 Otherwise press **Detect from Prowlarr** on the Download clients card: each client Prowlarr knows lands on its own row as *Detected from Prowlarr, not saved*. Press **Review** on a row to open its form pre-filled, check the address (Prowlarr often reports Docker-internal hostnames that don't resolve from your machine), and enter the password / API key by hand; Prowlarr never returns credentials.
 
-Press **Save and test** in each form when you're done, or **Test** on the row later. Each slot needs its own passing test — Downloads' features appear once Prowlarr plus at least one client have passing tests.
+Press **Save** in each form when you're done; it stores the values and tests them. **Test** on the row runs the test again later. Each slot needs its own passing test — Downloads' features appear once Prowlarr plus at least one client have passing tests.
 
 SABnzbd handles verification, repair, and unpacking itself; the queue shows those phases (Verifying, Repairing, Extracting) instead of a stalled bar, and the finished file imports like any other download. A download SABnzbd reports as unrecoverable (repair failed, unpack failed) is cancelled automatically and the search pivots to another release — SABnzbd's exact message (e.g. "Repair failed, not enough repair blocks") is shown on the download and kept in its History, and the download's window offers an **Open SABnzbd** link to the client's own job log. See [Troubleshooting → SABnzbd says "Repair failed, not enough blocks"](Troubleshooting#sabnzbd-says-repair-failed-not-enough-blocks).
 

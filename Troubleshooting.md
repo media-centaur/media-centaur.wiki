@@ -75,6 +75,19 @@ If a file was added while the TMDB metadata service was briefly unreachable, old
 
 Both are fixed in **v0.72.9 and later**. After updating, press **Scan now** in **Settings → Library** — any previously stranded files are re-checked and imported automatically. Nothing on disk is lost; this only re-runs detection for files that were never linked.
 
+### My media directories are set, but nothing is imported
+
+Files are identified with TMDB before they join the library, so importing waits until a TMDB key is stored and its connection test has passed. Until then Home and Library read *Connect TMDB to import your media*, and the **Media import** tile on Status reads *Not configured*.
+
+1. Open **Settings → TMDB**.
+2. If the row reads *Not configured*, press **Set up**, paste your key and press **Save**.
+3. If it reads *Not tested* (a key set through the environment, or saved by a version before v2.23.0), press **Test**.
+4. If it reads *Unreachable*, press **Edit**, correct the key and press **Save**.
+
+When the row reads *Connected*, the files found so far are imported with no scan or restart. The same happens after a TMDB outage: files found while TMDB was not answering are imported when it answers again.
+
+In **v2.22.0 and earlier**, files found before a working key existed failed one by one and stayed out of the library until a restart or a key save in Settings. A key entered in the setup tour did not retry them.
+
 ### I confirmed a file in the Review Queue and it never showed up in the library
 
 In **v1.46.0 and earlier**, a confirmed file left the queue before it was added to the library. If adding it then failed, the file was in neither place, and it came back to the queue after the next restart without the match you chose. The usual cause is a TV match for a file whose name has no season and episode number.
@@ -103,7 +116,7 @@ Caveats: a file you *renamed* or re-encoded no longer matches and is imported as
 
 ## TMDB isn't matching / metadata is wrong
 
-- Confirm the API key in **Settings → TMDB**; the **Test connection** button is honest.
+- Confirm the API key in **Settings → TMDB**: the row reads *Connected* after a passing test, and **Test** runs it again.
 - Filter the Console to `:tmdb` and look for rate-limit or auth errors.
 - Files with generic names (`video.mkv`) won't match — rename them to something like `Sample Movie (1999).mkv`, or add them to the [Review Queue](Review-Queue) and pick manually.
 - Low-confidence matches wait in the [Review Queue](Review-Queue) — they don't go to the library until you confirm.
@@ -262,7 +275,7 @@ Drill into the tile for the live details — current version, when it last check
 
 Most tiles stay calm and only colour when something needs attention — but you can drill into any of them for a live readout of what that part of Media Centaur is doing.
 
-A tile reads one of three ways. **Green** means the subsystem is set up and nothing has gone wrong. **Amber or red** means something has. **Grey — "Not configured"** means the subsystem can't do anything yet because a prerequisite is missing: File watching and Media import need a media directory, Metadata needs a TMDB key, Downloads needs Prowlarr or a download client, Social needs a relay. Drill in and the tile names the one setting that starts it. On a fresh install most tiles are grey, which is the honest reading — green would say everything is fine when in fact nothing is running yet.
+A tile reads one of three ways. **Green** means the subsystem is set up and nothing has gone wrong. **Amber or red** means something has. **Grey — "Not configured"** means the subsystem can't do anything yet because a prerequisite is missing: File watching needs a media directory, Media import needs a media directory and a TMDB key with a passing test, Metadata needs a TMDB key, Downloads needs Prowlarr or a download client, Social needs a relay. Drill in and the tile names the one setting that starts it. On a fresh install most tiles are grey, which is the honest reading — green would say everything is fine when in fact nothing is running yet.
 
 Per-tile detail:
 

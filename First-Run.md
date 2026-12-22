@@ -33,7 +33,7 @@ Open the listed URL in any browser. You'll land on the library page — empty on
 
 ## 2. Set your TMDB API key
 
-Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and save. Click **Test connection** to confirm the key works — TMDB-dependent features (Search's search and shelves, Rematch, Review → Search TMDB) only appear once the test passes.
+Click **Settings** in the sidebar, then **TMDB**. Paste the API key from [themoviedb.org](https://www.themoviedb.org/settings/api) and press **Save**, which stores the key and tests it. Importing your files, Search's search and shelves, Rematch and Review → Search TMDB all wait for a passing test. Files found before then are imported as soon as it passes.
 
 See [TMDB API Key](TMDB-API-Key) if you don't have one yet.
 

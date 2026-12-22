@@ -173,7 +173,7 @@ Prowlarr, the torrent client and the usenet client are each one row: a state dot
 | State | Meaning | Actions |
 |---|---|---|
 | **Not configured** | Nothing stored for this connection. | **Set up** opens the form. |
-| **Not tested** | Stored, but not tested since it was last saved. | **Test**, **Edit** |
+| **Not tested** | Stored, with no test result: a key set through the environment, or one saved by a version before Save ran the test. | **Test**, **Edit** |
 | **Testing…** | A test is running. | **Edit** |
 | **Connected · tested N ago** | The last test passed. | **Test**, **Edit** |
 | **Unreachable** (Prowlarr, TMDB) · **Unreachable or auth failed** (torrent) · **Unreachable or bad API key** (usenet) | The last test failed. | **Test**, **Edit** |
@@ -181,7 +181,7 @@ Prowlarr, the torrent client and the usenet client are each one row: a state dot
 
 **Test** re-runs the connection test on the stored values. A test started from the setup tour counts the same way.
 
-Inside the form: **Cancel** (or Escape) closes it unchanged; **Save** stores the fields and closes it, and the row reads *Not tested* until you test again; **Save and test** stores the fields first, then tests — if the test fails the form stays open with what you typed. A client slot's form also has **Remove client**, which empties the slot. Opening one row's form closes any other.
+Inside the form: **Cancel** (or Escape) closes it unchanged; **Save** stores the fields, then tests them. The form closes when the test passes; if the test fails it stays open with what you typed, and the values are stored either way. A client slot's form also has **Remove client**, which empties the slot. Opening one row's form closes any other.
 
 **Search**
 

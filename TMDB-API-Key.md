@@ -14,11 +14,11 @@ Media Centaur uses [The Movie Database](https://www.themoviedb.org/) for all its
 
 ## Add it to Media Centaur
 
-In the app: **Settings → TMDB → API Key**. Paste and save.
+In the app: **Settings → TMDB**, open the row's form, paste the key and press **Save**. Save stores the key and tests it; the row reads *Connected* when the test passes.
 
-Then click **Test connection** to verify the key works. **TMDB-dependent UI surfaces only appear once the test passes** — Search's search box and shelves, Rematch in detail view, and Review's Search TMDB button all stay hidden until you have a green test result. Saving a new key automatically clears the prior test, so re-test after any change.
+**Everything that needs TMDB waits for a passing test**: importing files from your media directories, Search's search box and shelves, Rematch in the detail view, and Review's Search TMDB button.
 
-The key takes effect immediately. The next import run will use it to match files and download artwork.
+Files found in your media directories before the test passes are not lost. They are imported as soon as it passes, with no scan or restart.
 
 The auto-approve confidence threshold (default 0.85) lives under **Settings → Media Import** — see [Review Queue](Review-Queue) for what it controls.
 
