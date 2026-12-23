@@ -7,7 +7,7 @@
 
 [![Home page](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/home.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/home.png)
 
-Welcome. Media Centaur is a self-hosted Linux media centre — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
+Welcome. Media Centaur is a self-hosted media centre for Linux and macOS — library management and playback for your personal movie and TV collection, the \*ARR stack and a couch-ready mpv player in one app.
 
 This wiki is the end-user documentation. If you're a contributor, the [repository README](https://github.com/media-centaur/media-centaur) is your entry point.
 

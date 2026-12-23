@@ -19,6 +19,7 @@ needs.
 
 - A Mac with **Apple Silicon** (M1 or later). Intel Macs are not built — see
   [What's not done](#whats-not-done-yet) below.
+- **macOS 15 (Sequoia) or later.**
 - **[mpv](https://mpv.io/)** — playback is handed off to mpv (same as on
   Linux). **[ffmpeg](https://ffmpeg.org/)** provides `ffprobe`, used to
   detect embedded subtitle tracks.
@@ -84,7 +85,7 @@ sudo chown -R "$(id -un):staff" ~/.local/lib/media-centaur
 
 ## What works
 
-Everything below has a macOS implementation and passes CI on a `macos-14`
+Everything below has a macOS implementation and passes CI on a GitHub macOS
 runner with warnings-as-errors:
 
 - The **`darwin-arm64` release** is built on every version tag, alongside the
