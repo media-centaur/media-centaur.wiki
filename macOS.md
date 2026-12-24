@@ -19,7 +19,7 @@ needs.
 
 - A Mac with **Apple Silicon** (M1 or later). Intel Macs are not built — see
   [What's not done](#whats-not-done-yet) below.
-- **macOS 15 (Sequoia) or later.**
+- **macOS 15 (Sequoia) or later.** The installer stops with a message on an older version.
 - **[mpv](https://mpv.io/)** — playback is handed off to mpv (same as on
   Linux). **[ffmpeg](https://ffmpeg.org/)** provides `ffprobe`, used to
   detect embedded subtitle tracks.
