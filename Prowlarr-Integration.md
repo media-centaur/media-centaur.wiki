@@ -4,7 +4,7 @@
 
 **Prowlarr is entirely optional** — Media Centaur is a full library manager without it. If you don't need to search or download, skip this page.
 
-[![Prowlarr settings](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-prowlarr.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-prowlarr.png)
+[![Acquisition settings: Prowlarr and the download clients](https://raw.githubusercontent.com/media-centaur/media-centaur/main/docs-site/assets/screenshots/settings-download-clients.png)](https://cdn.jsdelivr.net/gh/media-centaur/media-centaur-assets@main/screenshots/settings-download-clients.png)
 
 ## Architecture
 
