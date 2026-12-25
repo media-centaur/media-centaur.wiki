@@ -23,23 +23,39 @@ The critical link: **your download client must save completed downloads to a dir
 
 ## Quickest start: prowlarr-stack
 
-If you don't already run a Prowlarr stack, the supported way to get one is the dedicated **[media-centaur/prowlarr-stack](https://github.com/media-centaur/prowlarr-stack)** repo. It's a one-command installer for **Prowlarr + qBittorrent + FlareSolverr + a VPN gateway** (gluetun), wired together so search and Cloudflare-bypass traffic runs through your VPN while qBittorrent downloads run at full ISP speed.
+If you don't already run Prowlarr and a download client, **[prowlarr-stack](https://github.com/media-centaur/prowlarr-stack)** installs them for you, already connected: Prowlarr for searching, qBittorrent for torrents and SABnzbd for Usenet. Torrent searches go through your VPN; you choose whether the downloads do too. It needs a computer running Linux.
 
-**One-liner install:**
+Open a terminal and paste this:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/media-centaur/prowlarr-stack/main/install.sh | sh
 ```
 
-The installer downloads the latest release, verifies its SHA256, extracts to `~/prowlarr-stack`, and runs an interactive setup that asks for your VPN provider and credentials, picks LAN-reachable ports, brings the stack up, and verifies VPN isolation before exiting.
+The installer asks a few questions, one at a time:
 
-When it finishes:
+- **How you want to download:** torrents, Usenet or both.
+- **Your VPN,** for torrents. Drag the WireGuard file from your VPN provider into the terminal window. The [VPN guide](https://github.com/media-centaur/prowlarr-stack/blob/main/docs/providers.md) shows where to find it.
+- **Your Usenet account,** for Usenet: the server address, username and password.
+- **Where downloads go.** Choose a folder inside one of your media directories.
+- **Subtitles:** the languages you want, or none.
 
-- **Prowlarr** is at `http://localhost:9696` — add indexers there.
-- **qBittorrent** is at `http://localhost:8080` — watch downloads there.
-- **MANIFEST** at `~/prowlarr-stack/MANIFEST` lists exactly what was installed (containers, networks, systemd unit, install dir).
+If Docker is missing, it offers to install it. You see your answers together before anything is installed. If you stop halfway, paste the same command again to continue.
 
-To update later: `~/prowlarr-stack/update`. To remove cleanly: `~/prowlarr-stack/uninstall`. To re-run setup (e.g. rotate VPN credentials): `./setup --reconfigure && ./scripts/restart`.
+When it says **Ready**:
+
+- **Prowlarr** is at `http://localhost:9696`. Add indexers there. After adding torrent indexers, run `~/prowlarr-stack/scripts/tag-vpn-indexers` so that their searches use your VPN.
+- **qBittorrent** is at `http://localhost:8080`, for torrents.
+- **SABnzbd** is at `http://localhost:8085`, for Usenet.
+
+If one of these ports was already in use, the installer chose the next free one and told you.
+
+| To | Run |
+|---|---|
+| Change your answers, such as the VPN key | `~/prowlarr-stack/setup` |
+| Check that everything works | `~/prowlarr-stack/check` |
+| Update | `~/prowlarr-stack/update` |
+| Save a backup | `~/prowlarr-stack/backup` |
+| Remove it, keeping your downloads | `~/prowlarr-stack/uninstall` |
 
 ### Connect the stack to Media Centaur
 
@@ -48,13 +64,11 @@ With the stack and Media Centaur on the same computer and under the same user, n
 1. Open **Settings → Acquisition** in Media Centaur. A **prowlarr-stack** card at the top lists Prowlarr, qBittorrent and SABnzbd with their addresses.
 2. Press **Accept and test**. Media Centaur saves all three connections and tests each one.
 
-The order of installation does not matter, and the first-run setup tour shows the same card on its Prowlarr step. The card returns whenever the stack's settings differ from the ones saved, for example after `./setup --reconfigure` changes a credential or after `./restore` on another computer. **Decline** hides it until the stack's settings change again.
+The order of installation does not matter, and the first-run setup tour shows the same card on its Prowlarr step. The card returns whenever the stack's settings differ from the ones saved, for example after `./setup` changes a password or after `./restore` on another computer. **Decline** hides it until the stack's settings change again.
 
 The card also says whether the stack's completed directory is inside one of your media directories. If it is not, finished downloads are not imported: add the directory under **Settings → Library**.
 
 The stack hands these settings over in a file only your user can read (`~/.local/state/prowlarr-stack/wiring.json`), rewritten on every `./setup` run. Media Centaur on another computer, or under another user, cannot read it: follow [Configure Media Centaur](#configure-media-centaur) below instead.
-
-> **Older "contrib stack" reference:** earlier versions of this wiki pointed at `media-centaur/contrib`'s `prowlarr-stack/` template. That template has been removed; **prowlarr-stack** is its successor and supersedes it on every dimension (signed releases, VPN routing, kill-switch, install/update/uninstall lifecycle, manifest tracking).
 
 Prefer rolling your own? Keep reading.
 
@@ -105,7 +119,7 @@ For a deeper guide — picking a sensible set, why "more isn't better," diagnosi
 
 **Settings → Download Clients → Add.** Pick your client and fill in its host, port, and credentials. See [Download Clients](Download-Clients) for the per-client fields.
 
-> If you used the [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) installer, qBittorrent is already registered in Prowlarr — skip this step.
+> If you used the [prowlarr-stack](https://github.com/media-centaur/prowlarr-stack) installer, qBittorrent and SABnzbd are already registered in Prowlarr. Skip this step.
 
 ### 3. Set the completion directory
 
@@ -199,6 +213,6 @@ No warnings — acquisition is simply inactive.
 - **Grab succeeds but download never starts** — check Prowlarr's **System → Logs** for the grab event; problems usually live in the Prowlarr → download-client hop.
 - **Download completes but doesn't appear in library** — the completion directory isn't inside a media directory. Fix the download client's save path.
 - **Connection error** — confirm Prowlarr is running and the URL in Settings is reachable from the Media Centaur host.
-- **prowlarr-stack: VPN-isolation check failed** — `docker logs gluetun` will tell you why; usually a wrong VPN credential. Re-run `./setup --reconfigure` to enter new values.
+- **prowlarr-stack: "The VPN didn't connect"** — the key is usually wrong or has expired. Download a new WireGuard file from your VPN provider, run `~/prowlarr-stack/setup vpn` and use the new file.
 
 More: [Troubleshooting](Troubleshooting).
